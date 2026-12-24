@@ -1,10 +1,12 @@
 // DANH SÁCH DỰ ÁN. Mỗi khối { ... } là một dự án.
+// hocKy: "1A" hoặc "1B". tomTat: tóm tắt của sinh viên, lấy nguyên văn từ sheet.
 // anh / anhNho: ảnh lớn và ảnh nhỏ trong thư mục img/. Để "" nếu chưa có poster.
-// video: dán link YouTube vào giữa hai dấu nháy, video sẽ tự hiện trong trang dự án.
+// video: dán link YouTube vào giữa hai dấu nháy.
 // loai: app, game, tour, craft, device, campus (một hoặc nhiều loại).
 window.PROJECTS = [
   {
     id: "a02",
+    hocKy: "1A",
     lop: "A02",
     nhom: "Nhóm 3",
     ten: "Heritage Trust",
@@ -14,13 +16,12 @@ window.PROJECTS = [
     anhNho: "img/a02-nho.jpg",
     video: "",
     phu: "Tai nghe tích hợp AI kèm ứng dụng hỗ trợ kiến thức du lịch",
-    tomTat: "Heritage Trust là tai nghe AI một bên dạng móc tai, đi kèm ứng dụng cho hướng dẫn viên, du khách và doanh nghiệp lữ hành. Thiết bị đồng bộ kiến thức lịch sử theo từng tour, nhắc bài kín đáo, cảnh báo khi thuyết minh sai và phiên dịch đa ngôn ngữ. Nhờ hoạt động được cả khi không có mạng, sản phẩm giúp hướng dẫn viên tự tin hơn, còn du khách nhận thông tin chuẩn xác về di tích Việt Nam.",
-    vanDe: "Du khách thiếu kênh tra cứu chuẩn, còn công ty lữ hành thiếu công cụ giám sát chất lượng thuyết minh theo thời gian thực.",
-    noiBat: ["Nhắc bài và cảnh báo bằng rung hoặc âm nhẹ để hướng dẫn viên tự sửa", "AI chạy trên thiết bị, dùng được khi không có mạng", "Micro cảm biến xương lọc tạp âm đám đông, pin 24 giờ", "Ứng dụng ba phân hệ: doanh nghiệp, hướng dẫn viên, du khách"],
-    en: {"phu": "AI-integrated earpiece with a companion app for travel knowledge", "tomTat": "Heritage Trust is a single-ear, ear-hook AI earpiece with a companion app for tour guides, travelers and tour operators. It syncs historical knowledge for each tour, prompts guides discreetly, alerts them when a commentary is wrong and interprets between languages. Because it also works without a network connection, it helps guides speak with confidence while travelers receive accurate information about Vietnam's heritage sites.", "vanDe": "Travelers lack a reliable reference source, and tour operators lack a tool to monitor the quality of commentary in real time.", "noiBat": ["Prompts and gentle vibration or sound alerts let guides correct themselves", "On-device AI that works without a network connection", "Bone-conduction microphone that filters crowd noise, with a 24-hour battery", "One app with three modules: operators, guides and travelers"]}
+    tomTat: "Dự án phát triển sản phẩm tai nghe hiện đại nhỏ gọn thời trang tích hợp AI chuyển ngữ và giọng nói kèm bộ kiến thức du lịch Việt dành cho các hướng dẫn viên hoặc khách du lịch một mình có nhu cầu khám phá các điểm di tích tại Việt Nam. Tai nghe có kết hợp mic và loa rời dành cho các hướng dẫn viên phục vụ khách đoàn. Thiết bị có thể hoạt động online và offline theo nhu cầu sử dụng.",
+    en: {"phu": "AI-integrated earpiece with a companion app for travel knowledge", "tomTat": "Heritage Trust is a single-ear, ear-hook AI earpiece with a companion app for tour guides, travelers and tour operators. It syncs historical knowledge for each tour, prompts guides discreetly, alerts them when a commentary is wrong and interprets between languages. Because it also works without a network connection, it helps guides speak with confidence while travelers receive accurate information about Vietnam's heritage sites."}
   },
   {
     id: "a05",
+    hocKy: "1A",
     lop: "A05",
     nhom: "Nhóm 4",
     ten: "Culture Quest",
@@ -30,13 +31,12 @@ window.PROJECTS = [
     anhNho: "img/a05-nho.jpg",
     video: "",
     phu: "Khám phá văn hóa Việt Nam bằng trải nghiệm số",
-    tomTat: "Culture Quest là ứng dụng giúp người trẻ tìm hiểu lịch sử, văn hóa Việt Nam qua bản đồ tương tác, trò chơi và hoạt động thực tế. Người dùng khám phá nguồn gốc, câu chuyện và giá trị của từng địa danh, còn ban quản lý di tích có thêm kênh tiếp cận khách trẻ.",
-    vanDe: "Thông tin di sản nằm rải rác và khô khan, trong khi Gen Z quen với trải nghiệm trực quan.",
-    noiBat: ["Bản đồ số các di tích, lễ hội và địa điểm văn hóa", "Quét QR/AR để khám phá di sản", "Nhiệm vụ và workshop có tính tương tác"],
-    en: {"phu": "Exploring Vietnamese culture through digital experiences", "tomTat": "Culture Quest is an app that helps young people learn Vietnamese history and culture through an interactive map, games and real-life activities. Users discover the origins, stories and value of each place, while heritage site managers gain a new channel to reach young visitors.", "vanDe": "Heritage information is scattered and dry, while Gen Z is used to visual experiences.", "noiBat": ["Digital map of heritage sites, festivals and cultural places", "QR/AR scanning to explore heritage", "Interactive missions and workshops"]}
+    tomTat: "Cultural Web là dự án ứng dụng công nghệ nhằm giúp người trẻ dễ dàng khám phá và tìm hiểu\nlịch sử, văn hóa Việt Nam một cách trực quan, thú vị và gần gũi hơn. Thông qua bản đồ\ntương tác, trò chơi và các hoạt động trải nghiệm thực tế, người dùng có thể tìm hiểu nguồn gốc,\ncâu chuyện và giá trị văn hóa của các địa danh, từ đó nâng cao hiểu biết và thêm trân trọng\nnhững nét đẹp văn hóa Việt Nam.",
+    en: {"phu": "Exploring Vietnamese culture through digital experiences", "tomTat": "Culture Quest is an app that helps young people learn Vietnamese history and culture through an interactive map, games and real-life activities. Users discover the origins, stories and value of each place, while heritage site managers gain a new channel to reach young visitors."}
   },
   {
     id: "a06",
+    hocKy: "1A",
     lop: "A06",
     nhom: "Nhóm 6",
     ten: "Phù Sa Ký",
@@ -46,13 +46,12 @@ window.PROJECTS = [
     anhNho: "img/a06-nho.jpg",
     video: "",
     phu: "Hành trình xuôi dòng Cửu Long",
-    tomTat: "Phù Sa Ký là bộ cờ lấy cảm hứng từ Cờ tỷ phú, dùng trong tour miền Tây hoặc chơi cùng gia đình sau chuyến đi. Người chơi mua di sản, xây công trình, trả lời câu hỏi và vượt thử thách, nhờ đó vừa chơi vừa hiểu hơn về văn hóa sông nước Tây Nam Bộ.",
-    vanDe: "Khách tham quan miền Tây chủ yếu nghe thuyết minh, khó ghi nhớ và ít hứng thú.",
-    noiBat: ["Bàn cờ 40 ô với 28 điểm di sản khắp miền Tây", "Các ô Vựa Hỏi Đáp, Thử Thách và Nhiệm Vụ Di Sản", "Dùng được cả trong tour lẫn tại nhà"],
-    en: {"phu": "A journey down the Mekong", "tomTat": "Phù Sa Ký is a board game inspired by property-trading games, played during Mekong Delta tours or with family afterwards. Players buy heritage sites, build, answer questions and take on challenges, learning about the river culture of Southwestern Vietnam as they play.", "vanDe": "Visitors to the Mekong Delta mostly listen to commentary, which is hard to remember and rarely exciting.", "noiBat": ["A 40-space board with 28 heritage sites across the delta", "Question, Challenge and Heritage Mission spaces", "Works on tour and at home"]}
+    tomTat: "Dự án được phát triển dựa trên cảm hứng từ bộ cờ Tỷ Phú kết hợp với các hoạt động, trải nghiệm như \"Vựa Hỏi - Đáp , Thử Thách, Nhiệm vụ Di Sản \" kết hợp với tour nhằm giúp các bạn sinh viên hay các khách du lịch có thể vừa tham quan vừa học hỏi và cũng như là hiểu rõ hơn về Miền Tây thay vì nghe thuyết minh như trước đây.Dự án nhóm còn có thể giúp các bạn sinh viên hay khách du lịch có thể sử dụng cùng gia đình sau chuyến du lịch giúp mọi người có thể vừa chơi vừa học và hiểu hơn về Miền Tây. Bộ \"Phù Sa Ký\" bao gồm 40 ô bàn cờ, 28 điểm di sản khắp Miền Tây. Cơ chế vận hành là người chơi cần mua di sản, xây dựng công trình, trả lời câu hỏi, vượt qua thử thách, nhiệm vụ để sở hữu nhiều tài sản/di sản nhất có thể. Qua đó giúp các tour du lich trở nên hấp dẫn hơn không nhằm chán và tăng khả năng học hỏi cũng như ghi nhớ về Miền Tây. Phù Sa ký giúp tour du lịch thêm hấp dẫn tăng tính tiếp cận nền văn hoá miền sông nước Tây Nam Bộ",
+    en: {"phu": "A journey down the Mekong", "tomTat": "Phù Sa Ký is a board game inspired by property-trading games, played during Mekong Delta tours or with family afterwards. Players buy heritage sites, build, answer questions and take on challenges, learning about the river culture of Southwestern Vietnam as they play."}
   },
   {
     id: "a07",
+    hocKy: "1A",
     lop: "A07",
     nhom: "Nhóm 4",
     ten: "Tiếng đờn bên khung dệt",
@@ -62,13 +61,12 @@ window.PROJECTS = [
     anhNho: "img/a07-nho.jpg",
     video: "",
     phu: "Bộ DIY dệt chiếu mini Cà Mau và bộ thẻ bài trao duyên",
-    tomTat: "Dự án biến nghề dệt chiếu Cà Mau thành bộ DIY nhỏ gọn cho người trẻ 18–25 tuổi. Người dùng tự tay dệt một tấm chiếu mini, đồng thời quét mã QR trên thẻ bài để nghe những câu chuyện tình duyên và đời sống miền Tây.",
-    vanDe: "Nghề dệt chiếu Cà Mau ít được người trẻ biết đến, còn chiếu truyền thống cồng kềnh và ít tương tác.",
-    noiBat: ["Khung dệt gỗ, sợi và dụng cụ trong một hộp", "12 thẻ bài kể chuyện tích hợp mã QR", "Hoàn thành trong khoảng 45–60 phút"],
-    en: {"phu": "A mini Cà Mau mat-weaving DIY kit with storytelling cards", "tomTat": "This project turns Cà Mau mat weaving into a compact DIY kit for people aged 18–25. Users weave a mini mat by hand and scan QR codes on the cards to hear stories of love and life in the Mekong Delta.", "vanDe": "Few young people know Cà Mau mat weaving, and traditional mats are bulky and offer little interaction.", "noiBat": ["Wooden loom, fibres and tools in one box", "12 storytelling cards with QR codes", "Finished in about 45–60 minutes"]}
+    tomTat: "Dự án phát triển bộ sản phẩm DIY dệt chiếu mini lấy cảm hứng từ nghề dệt chiếu truyền thống tại Cà Mau, kết hợp trải nghiệm thủ công với khám phá văn hóa địa phương qua bộ thẻ bài trao duyên. Bộ sản phẩm bao gồm khung dệt gỗ, sợi len màu, dụng cụ dệt và 12 thẻ bài kể chuyện tích hợp mã QR, giúp người dùng tự tay tạo ra sản phẩm lưu niệm và tìm hiểu những câu chuyện văn hóa miền Tây. Hướng đến khách hàng trẻ từ 18–25 tuổi, dự án góp phần quảng bá nghề thủ công truyền thống, khuyến khích du lịch trải nghiệm, nâng cao nhận thức về bảo tồn di sản và tạo ra sản phẩm sáng tạo mang bản sắc địa phương.",
+    en: {"phu": "A mini Cà Mau mat-weaving DIY kit with storytelling cards", "tomTat": "This project turns Cà Mau mat weaving into a compact DIY kit for people aged 18–25. Users weave a mini mat by hand and scan QR codes on the cards to hear stories of love and life in the Mekong Delta."}
   },
   {
     id: "a08",
+    hocKy: "1A",
     lop: "A08",
     nhom: "Nhóm 1",
     ten: "Đồng hồ phi tiêu",
@@ -78,13 +76,12 @@ window.PROJECTS = [
     anhNho: "img/a08-nho.jpg",
     video: "",
     phu: "Xạ thủ diệt Chằn Tinh",
-    tomTat: "Sản phẩm kết hợp đồng hồ treo tường với bảng phi tiêu, lấy cảm hứng từ truyện Thạch Sanh. Người chơi ném phi tiêu, rút thẻ nhiệm vụ và diễn lại các tình tiết cổ tích để ghi điểm, vừa vận động vừa gắn kết gia đình, bạn bè.",
-    vanDe: "Trẻ em và gia đình dành nhiều thời gian cho thiết bị điện tử, ít trò chơi chung gắn với văn hóa Việt.",
-    noiBat: ["Vừa là đồng hồ, vừa là trò chơi", "Bộ thẻ nhiệm vụ với nhiều mức điểm thưởng", "Phi tiêu giác hút, chơi theo hai đội"],
-    en: {"phu": "The marksman versus the ogre Chằn Tinh", "tomTat": "This product combines a wall clock with a dartboard, inspired by the folk tale of Thạch Sanh. Players throw darts, draw mission cards and act out scenes from the tale to score, staying active while bonding with family and friends.", "vanDe": "Children and families spend long hours on screens and have few shared games rooted in Vietnamese culture.", "noiBat": ["A clock and a game in one", "Mission cards with different bonus scores", "Suction darts, played in two teams"]}
+    tomTat: "Dự án phát triển sản phẩm đồng hồ phi tiêu kết hợp trò chơi vận động, giải trí và khám phá văn hóa dân gian Việt Nam. Sản phẩm sử dụng bảng phi tiêu tích hợp đồng hồ cùng bộ thẻ nhiệm vụ có mức điểm thưởng khác nhau, tạo nên trải nghiệm tương tác, thử thách và cạnh tranh giữa người chơi. Dự án hướng đến trẻ em, thanh thiếu niên và các gia đình, góp phần giảm thời gian sử dụng thiết bị điện tử, tăng cường giao tiếp, kết nối cộng đồng và quảng bá các yếu tố văn hóa truyền thống thông qua hình thức giải trí sáng tạo.",
+    en: {"phu": "The marksman versus the ogre Chằn Tinh", "tomTat": "This product combines a wall clock with a dartboard, inspired by the folk tale of Thạch Sanh. Players throw darts, draw mission cards and act out scenes from the tale to score, staying active while bonding with family and friends."}
   },
   {
     id: "a09",
+    hocKy: "1A",
     lop: "A09",
     nhom: "Nhóm 2",
     ten: "Xưởng Di Sản Sống Sa Pa",
@@ -94,13 +91,12 @@ window.PROJECTS = [
     anhNho: "img/a09-nho.jpg",
     video: "",
     phu: "Du lịch trải nghiệm nghề dệt của người H’Mông và Dao Đỏ",
-    tomTat: "Đây là mô hình doanh nghiệp xã hội kết hợp du lịch với bảo tồn nghề dệt tại Tả Phìn và Cát Cát. Trong 150 phút, du khách tự tay chấm sáp ong, nhuộm chàm, dệt vải lanh rồi thưởng trà và nghe nghệ nhân kể chuyện di sản.",
-    vanDe: "Thổ cẩm dệt máy nhái tràn lan, trong khi du khách mong muốn trải nghiệm chân thực.",
-    noiBat: ["Trải nghiệm nhập vai 150 phút, gồm 4 bước", "Tem QR giúp phân biệt thổ cẩm thủ công với hàng dệt máy", "80% doanh thu trả trực tiếp cho nghệ nhân"],
-    en: {"phu": "Hands-on weaving tourism with H’Mông and Red Dao artisans", "tomTat": "This social enterprise combines tourism with preserving the weaving craft in Tả Phìn and Cát Cát. Over 150 minutes, visitors apply beeswax, dye with indigo and weave linen by hand, then enjoy tea while artisans share their heritage stories.", "vanDe": "Machine-made imitations of brocade are widespread, while visitors want authentic experiences.", "noiBat": ["A 150-minute immersive experience in 4 steps", "QR tags that tell handmade brocade from machine-made", "80% of revenue goes directly to artisans"]}
+    tomTat: "Xưởng Di Sản Sống Sa Pa là mô hình doanh nghiệp xã hội kết hợp du lịch trải nghiệm văn hóa với bảo tồn nghề dệt thủ công truyền thống của đồng bào H’Mông và Dao Đỏ tại bản Tả Phìn và Cát Cát.\nPhân biệt sản phẩm dệt máy và thổ cẩm thủ công, trải nghiệm nhập vai 150 phút (4 bước). Du khách không chỉ xem mà tự tay làm: chấm sáp ong, nhuộm chàm tự nhiên, dệt vải lanh, rồi thưởng trà và nghe nghệ nhân kể chuyện di sản. Du khách xem được hồ sơ nghệ nhân, nhật ký 21 ngày dệt lanh và clip 15 giây ghi lại quá trình mình thực hiện để làm kỷ niệm",
+    en: {"phu": "Hands-on weaving tourism with H’Mông and Red Dao artisans", "tomTat": "This social enterprise combines tourism with preserving the weaving craft in Tả Phìn and Cát Cát. Over 150 minutes, visitors apply beeswax, dye with indigo and weave linen by hand, then enjoy tea while artisans share their heritage stories."}
   },
   {
     id: "a10",
+    hocKy: "1A",
     lop: "A10",
     nhom: "Nhóm 2",
     ten: "Historic Night Pass",
@@ -110,13 +106,12 @@ window.PROJECTS = [
     anhNho: "img/a10-nho.jpg",
     video: "",
     phu: "Trải nghiệm di tích đêm thông minh",
-    tomTat: "Historic Night Pass đưa du khách khám phá di tích về đêm, tiêu biểu là Hoàng thành Thăng Long, giữa không gian ánh sáng và trò chơi tương tác. Khách đặt vé qua ứng dụng, quét mã QR để nghe thuyết minh, xem hình ảnh 3D rồi cùng nhóm giải thử thách.",
-    vanDe: "Cách tham quan di tích truyền thống dễ gây nhàm chán vì thiếu tương tác và công nghệ.",
-    noiBat: ["Đặt vé và chọn khung giờ trên ứng dụng", "Thuyết minh và hình ảnh 3D theo từng điểm", "Thử thách theo nhóm để mở khóa cốt truyện"],
-    en: {"phu": "A smart way to experience heritage sites at night", "tomTat": "Historic Night Pass takes visitors through heritage sites after dark, notably the Imperial Citadel of Thăng Long, with lighting and interactive games. Guests book in the app, scan QR codes for audio guides and 3D visuals, then solve challenges as a team.", "vanDe": "Traditional heritage visits can feel dull because they lack interaction and technology.", "noiBat": ["Book tickets and time slots in the app", "Audio guides and 3D visuals at each stop", "Team challenges that unlock the storyline"]}
+    tomTat: "Dự án là tour du lịch khám phá thành hoàng Thăng Long về đêm với lung linh ánh đèn và nhiều trò chơi tương tác nhận những phần quà văn hóa thú vị. Dự án mở ra một hình thức du lịch mới mẻ và ấn tượng cho giới trẻ",
+    en: {"phu": "A smart way to experience heritage sites at night", "tomTat": "Historic Night Pass takes visitors through heritage sites after dark, notably the Imperial Citadel of Thăng Long, with lighting and interactive games. Guests book in the app, scan QR codes for audio guides and 3D visuals, then solve challenges as a team."}
   },
   {
     id: "a11",
+    hocKy: "1A",
     lop: "A11",
     nhom: "Nhóm 6",
     ten: "VieQuest",
@@ -126,13 +121,12 @@ window.PROJECTS = [
     anhNho: "img/a11-nho.jpg",
     video: "",
     phu: "Ứng dụng khám phá văn hóa Việt Nam",
-    tomTat: "VieQuest biến việc tìm hiểu văn hóa, lịch sử thành cuộc phiêu lưu nối từ online đến di tích thật. Người chơi khám phá không gian 360°, giải câu đố, rồi đến tận nơi để mở thử thách bằng GPS, tìm hiện vật và giải mật thư. Ứng dụng còn kết nối với các làng nghề truyền thống.",
-    vanDe: "Cách học lịch sử truyền thống nặng về đọc và ghi nhớ, khó tạo hứng thú cho người trẻ.",
-    noiBat: ["Không gian 360° vẽ theo phong cách hoạt hình", "Thử thách tại di tích, xác nhận bằng GPS", "Đặt lịch tự tay làm sản phẩm cùng nghệ nhân"],
-    en: {"phu": "An app for exploring Vietnamese culture", "tomTat": "VieQuest turns culture and history into an adventure that runs from online to real heritage sites. Players explore 360° scenes and solve puzzles, then go on site to unlock GPS challenges, find artefacts and crack secret letters. The app also connects users with traditional craft villages.", "vanDe": "Traditional history learning relies on reading and memorising, which rarely excites young people.", "noiBat": ["360° scenes drawn in an animated style", "On-site challenges verified by GPS", "Bookings for hands-on sessions with artisans"]}
+    tomTat: "VieQuest là ứng dụng khám phá văn hoá - lịch sử Việt Nam theo kiểu trò chơi mà nhóm chúng em xây dựng, giúp các bạn trẻ học về di sản một cách sinh động, trực quan và gần gũi hơn. Người chơi có thể trải nghiệm các địa điểm văn hoá qua không gian 360° vẽ theo phong cách hoạt hình, tìm hiểu lịch sử qua câu chuyện, câu đố và tìm hiện vật online. Những gì khám phá online sẽ trở thành tấm bản đồ dẫn người chơi đến di tích thật: Khi đến nơi, ứng dụng xác nhận vị trí bằng GPS (trong phạm vi 200m) để mở thử thách , người chơi đi tìm và chụp lại hiện vật, ứng dụng chấm kết quả, rồi ghép các chữ cái thu được để giải mật thư và nhận quà. Mỗi câu đố hay thử thách hoàn thành đều được thưởng xu và huy hiệu, người chơi có thể dùng xu để trang trí ngôi nhà riêng của mình trong ứng dụng. Bên cạnh đó, VieQuest còn kết nối người dùng với các làng nghề truyền thống, nơi các bạn có thể nghe nghệ nhân kể chuyện, đặt lịch tự tay làm sản phẩm hoặc đặt làm sản phẩm theo ý muốn. Sau mỗi chuyến đi, người chơi có thể chia sẻ khoảnh khắc và rủ bạn đồng hành trên cộng đồng CultureLink. Dự án hướng đến học sinh, sinh viên, các bạn trẻ thích khám phá và du khách muốn hiểu thêm về văn hoá Việt. Nhóm chúng em mong VieQuest sẽ biến lịch sử thành một cuộc phiêu lưu mà ai cũng muốn tự mình bước vào, thay vì chỉ đọc và ghi nhớ theo cách truyền thống.",
+    en: {"phu": "An app for exploring Vietnamese culture", "tomTat": "VieQuest turns culture and history into an adventure that runs from online to real heritage sites. Players explore 360° scenes and solve puzzles, then go on site to unlock GPS challenges, find artefacts and crack secret letters. The app also connects users with traditional craft villages."}
   },
   {
     id: "a12",
+    hocKy: "1A",
     lop: "A12",
     nhom: "Nhóm 5",
     ten: "Việt Hồn - Khởi Nguyên",
@@ -142,13 +136,12 @@ window.PROJECTS = [
     anhNho: "img/a12-nho.jpg",
     video: "",
     phu: "Game 3D di sản kết hợp lớp học ảo",
-    tomTat: "Trò chơi đưa người chơi vào thế giới 3D, dạo phố cổ Hội An và thử những bộ cổ phục. Điểm nhấn là lớp học ảo: giáo viên biến bài kiểm tra thành nhiệm vụ khám phá, hệ thống tự chấm và gửi kết quả cho thầy cô.",
-    vanDe: "Bài học lịch sử khô khan khiến nhiều học sinh khó yêu thích môn học.",
-    noiBat: ["Thế giới 3D với cổ phục và hiện vật", "Lớp học ảo tự chấm và báo cáo kết quả", "Có tính năng trợ năng cho người khuyết tật"],
-    en: {"phu": "A 3D heritage game with a virtual classroom", "tomTat": "The game drops players into a 3D world where they can stroll through Hội An Ancient Town and try on historical costumes. Its highlight is a virtual classroom: teachers turn tests into exploration missions, and the system grades them and reports the results.", "vanDe": "Dry history lessons make it hard for many students to enjoy the subject.", "noiBat": ["A 3D world of costumes and artefacts", "A virtual classroom with automatic grading", "Accessibility features for people with disabilities"]}
+    tomTat: "\"Việt Hồn - Khởi Nguyên\" ra đời từ mong muốn biến những bài học lịch sử khô khan thành một thế giới 3D rực rỡ, nơi bất kỳ ai cũng có thể hóa thân dạo bước giữa phố cổ Hội An hay tự tay ướm thử những bộ cổ phục tuyệt đẹp. Không chỉ dừng lại ở một tựa game giải trí tự do, điểm nhấn sáng giá nhất của dự án là việc đưa \"Lớp học ảo\" vào môi trường học đường một cách đầy tinh tế. Thay vì gượng ép nhét một bục giảng nhàm chán vào game, hệ thống này giúp giáo viên biến các bài kiểm tra căng thẳng thành những \"nhiệm vụ khám phá\". Học sinh cứ thế vô tư dạo chơi, ngắm nhìn di sản để hoàn thành nhiệm vụ, trong khi hệ thống sẽ tự động đo lường và gửi điểm số về cho thầy cô. Với cách tiếp cận nhẹ nhàng này, dự án vừa là một không gian giải trí hấp dẫn, vừa là công cụ đắc lực giúp người trẻ yêu lại lịch sử và văn hóa Việt Nam một cách tự nhiên nhất.",
+    en: {"phu": "A 3D heritage game with a virtual classroom", "tomTat": "The game drops players into a 3D world where they can stroll through Hội An Ancient Town and try on historical costumes. Its highlight is a virtual classroom: teachers turn tests into exploration missions, and the system grades them and reports the results."}
   },
   {
     id: "a13",
+    hocKy: "1A",
     lop: "A13",
     nhom: "Nhóm 2",
     ten: "VeriAd",
@@ -158,13 +151,12 @@ window.PROJECTS = [
     anhNho: "",
     video: "",
     phu: "Nền tảng AI kiểm duyệt lời quảng cáo trong livestream",
-    tomTat: "VeriAd dùng AI tiếng Việt chuyển lời nói trong phiên live thành chữ, rồi đối chiếu với hồ sơ chứng cứ doanh nghiệp đã nộp. AI gắn cờ, kiểm duyệt viên quyết định, còn người xem thấy phụ đề kiểm chứng và nhãn đánh giá kèm lý do.",
-    vanDe: "Người xem livestream bán hàng khó kiểm chứng kịp những lời quảng cáo quá mức, nhất là với hàng làm đẹp và sức khỏe.",
-    noiBat: ["Kiểm từng câu ngay trong phiên live", "Nhãn A đến E kèm lý do rõ ràng", "KOL/KOC có 3 phút để chứng minh hoặc đính chính"],
-    en: {"phu": "An AI platform that checks advertising claims in livestreams", "tomTat": "VeriAd uses Vietnamese-language AI to transcribe livestreams and compare claims with evidence filed by the business. The AI flags, human moderators decide, and viewers see verified captions and a rating label with reasons.", "vanDe": "Livestream shoppers cannot verify exaggerated claims in time, especially for beauty and health products.", "noiBat": ["Checks each claim during the live session", "A-to-E labels with clear reasons", "Hosts get 3 minutes to prove or correct a claim"]}
+    tomTat: "N (Need): Mỗi tháng có khoảng 2,5 triệu phiên livestream bán hàng; nhóm làm đẹp, sức khỏe có tỷ lệ chuyển đổi khoảng 75% nhưng dễ bị nói quá công dụng. Người xem chỉ có vài phút nên không kiểm chứng kịp, còn doanh nghiệp làm thật bị lẫn với các shop nói quá.\nA (Approach): VeriAd dùng AI tiếng Việt chuyển lời nói trong phiên live thành chữ, rồi đối chiếu với hồ sơ chứng cứ doanh nghiệp đã nộp. AI gắn cờ, kiểm duyệt viên quyết định; người xem thấy phụ đề kiểm chứng và nhãn A đến E kèm lý do; KOL/KOC có 3 phút để chứng minh hoặc đính chính.\nB (Benefits): Người xem biết câu nào chưa có chứng cứ và có bằng chứng lưu 1 năm để khiếu nại. Doanh nghiệp có bộ hồ sơ tuân thủ Luật Quảng cáo 2025 và huy hiệu tạo niềm tin. KOL/KOC có Trust Score để nhận thêm hợp đồng. Gói dịch vụ 990.000đ/tháng, chi phí khoảng 400.000đ, lợi nhuận gộp khoảng 60%.\nC (Competition): TikTok Shop và Shopee Live chủ yếu xử lý khi có báo cáo, thông tin sản phẩm do người bán tự khai. VeriAd kiểm từng câu ngay trong phiên; khi mở sàn, phí mỗi đơn 5%, thấp hơn khoảng 50% so với TikTok Shop và 69% so với Shopee.",
+    en: {"phu": "An AI platform that checks advertising claims in livestreams", "tomTat": "VeriAd uses Vietnamese-language AI to transcribe livestreams and compare claims with evidence filed by the business. The AI flags, human moderators decide, and viewers see verified captions and a rating label with reasons."}
   },
   {
     id: "a14",
+    hocKy: "1A",
     lop: "A14",
     nhom: "Nhóm 2",
     ten: "ChainVibe Cinema",
@@ -174,13 +166,12 @@ window.PROJECTS = [
     anhNho: "img/a14-nho.jpg",
     video: "",
     phu: "Giải pháp bảo mật phòng chiếu và chống quay lén phim",
-    tomTat: "ChainVibe Cinema bảo vệ bản quyền phim qua ba giai đoạn. Trước khi chiếu, phim được nhúng thủy vân số. Tại rạp, camera hồng ngoại kết hợp AI phát hiện hành vi quay lén và báo rung đến đồng hồ của nhân viên. Sau đó, hệ thống truy vết nguồn rò rỉ.",
-    vanDe: "Nạn quay lén và phát tán phim lậu gây thiệt hại doanh thu và quyền sở hữu trí tuệ của ngành điện ảnh.",
-    noiBat: ["Thủy vân số riêng cho từng suất chiếu", "Báo vị trí ghế đến đồng hồ nhân viên", "Khán giả không cần cài ứng dụng"],
-    en: {"phu": "Secure screening and anti-piracy for cinemas", "tomTat": "ChainVibe Cinema protects film copyright in three stages. Before screening, films receive a digital watermark. In the cinema, infrared cameras with AI detect recording and send a vibration alert to staff watches. Afterwards, the system traces the source of any leak.", "vanDe": "Camcording and film piracy damage the revenue and intellectual property of the film industry.", "noiBat": ["A unique watermark for every screening", "Seat location sent to staff smartwatches", "No app needed for the audience"]}
+    tomTat: "ChainVibe Cinema cung cấp hệ sinh thái phần mềm và hạ tầng giám sát an ninh toàn diện khép kín qua 3 giai đoạn:\nTrước rạp: Nhúng mã Thủy vân số pháp y (Forensic Watermarking) trực tiếp vào file gốc DCP của nhà phát hành trước khi phân phối tới các rạp.\nTại rạp: Sử dụng hệ thống Camera hồng ngoại AI (Camera IR + AI) gắn trần phòng chiếu để phát hiện góc quay lén và truyền cảnh báo rung kèm vị trí ghế về Smartwatch của nhân viên rạp.\nSau rạp: Giải mã lớp thủy vân số ẩn trong video lậu lọt ra mạng internet để xuất bằng chứng số chính xác (rạp, phòng, suất chiếu).",
+    en: {"phu": "Secure screening and anti-piracy for cinemas", "tomTat": "ChainVibe Cinema protects film copyright in three stages. Before screening, films receive a digital watermark. In the cinema, infrared cameras with AI detect recording and send a vibration alert to staff watches. Afterwards, the system traces the source of any leak."}
   },
   {
     id: "a15",
+    hocKy: "1A",
     lop: "A15",
     nhom: "Nhóm 1",
     ten: "CultureLink",
@@ -190,13 +181,12 @@ window.PROJECTS = [
     anhNho: "img/a15-nho.jpg",
     video: "",
     phu: "Bản đồ văn hóa dành cho sinh viên TP.HCM",
-    tomTat: "CultureLink gom các hoạt động văn hóa, sáng tạo tại TP.HCM về một ứng dụng dành cho sinh viên. Người dùng xem bản đồ sự kiện gần mình, nhận gợi ý theo sở thích, so sánh thông tin và đặt vé ngay trên cùng một nền tảng.",
-    vanDe: "Thông tin về triển lãm, workshop và hoạt động sáng tạo tại TP.HCM phân tán trên nhiều nền tảng.",
-    noiBat: ["Culture Map: bản đồ hoạt động gần bạn", "Culture Match: gợi ý theo sở thích", "Đặt vé và gói combo trực tuyến"],
-    en: {"phu": "A cultural map for students in Ho Chi Minh City", "tomTat": "CultureLink gathers cultural and creative events in Ho Chi Minh City into one app for students. Users browse a map of nearby events, get suggestions based on their interests, compare details and book tickets in the same place.", "vanDe": "Information on exhibitions, workshops and creative events in Ho Chi Minh City is spread across many platforms.", "noiBat": ["Culture Map of events near you", "Culture Match suggestions by interest", "Online tickets and combo packages"]}
+    tomTat: "Thông tin về triển lãm, workshop và các hoạt động văn hóa – sáng tạo tại TP.HCM còn phân tán trên nhiều nền tảng, khiến sinh viên gặp khó khăn trong việc tìm kiếm và lựa chọn hoạt động phù hợp. Giải pháp App CultureLink giúp tập trung thông tin, cá nhân hóa việc tìm kiếm và hỗ trợ đăng ký, đặt vé các hoạt động văn hóa – sáng tạo. Tập trung thông tin văn hóa – sáng tạo tại TP.HCM, cá nhân hóa theo sở thích, chuẩn hóa dữ liệu để dễ so sánh và tích hợp đặt vé trên cùng một nền tảng: https://culturelink-9l3.pages.dev/\n• Culture Map: Bản đồ các hoạt động văn hóa gần người dùng.\n• Culture Match: Gợi ý hoạt động theo sở thích.\n• CActivity Card: Cung cấp thông tin chi tiết về từng hoạt động.\n• Ticketing: Hỗ trợ đặt và bán vé trực tuyến.\n• Gói Combo: Kết hợp nhiều hoạt động thành gói trải nghiệm.\n• CultureLink Pro: Gói dịch vụ nâng cao.",
+    en: {"phu": "A cultural map for students in Ho Chi Minh City", "tomTat": "CultureLink gathers cultural and creative events in Ho Chi Minh City into one app for students. Users browse a map of nearby events, get suggestions based on their interests, compare details and book tickets in the same place."}
   },
   {
     id: "a18",
+    hocKy: "1A",
     lop: "A18",
     nhom: "Nhóm 1",
     ten: "Chí Phèo",
@@ -206,13 +196,12 @@ window.PROJECTS = [
     anhNho: "img/a18-nho.jpg",
     video: "",
     phu: "Bộ trải nghiệm du lịch – văn học",
-    tomTat: "Bộ trải nghiệm giúp học sinh THCS và THPT khám phá tác phẩm Chí Phèo của Nam Cao qua nhập vai và giải đố. Bàn đồ 3D tái hiện làng Vũ Đại, đi kèm thẻ nhân vật và thẻ lời thoại, gắn việc học Ngữ văn với du lịch văn hóa.",
-    vanDe: "Học sinh cần cách tiếp cận tác phẩm văn học trực quan và chủ động hơn.",
-    noiBat: ["Bàn đồ 3D mô phỏng làng Vũ Đại", "Thẻ nhân vật và thẻ lời thoại", "Hoạt động nhập vai và giải đố"],
-    en: {"phu": "A literary travel experience kit", "tomTat": "This kit lets secondary and high school students explore Nam Cao’s story Chí Phèo through role play and puzzles. A 3D board recreates Vũ Đại village, with character and dialogue cards that link literature lessons to cultural travel.", "vanDe": "Students need a more visual and active way into literary works.", "noiBat": ["A 3D board of Vũ Đại village", "Character and dialogue cards", "Role play and puzzle activities"]}
+    tomTat: "Dự án phát triển bộ trải nghiệm giáo dục kết hợp du lịch văn hóa và văn học thông qua tác phẩm Chí Phèo của Nam Cao. Sản phẩm bao gồm bàn đồ 3D mô phỏng không gian làng Vũ Đại, thẻ nhân vật, thẻ lời thoại và hướng dẫn tương tác, giúp học sinh khám phá tác phẩm thông qua hoạt động nhập vai, giải đố và trải nghiệm trực quan. Dự án hướng đến học sinh THCS và THPT, góp phần đổi mới phương pháp học Ngữ văn, nâng cao khả năng ghi nhớ, phát triển tư duy sáng tạo và quảng bá giá trị văn học Việt Nam gắn với du lịch văn hóa.",
+    en: {"phu": "A literary travel experience kit", "tomTat": "This kit lets secondary and high school students explore Nam Cao’s story Chí Phèo through role play and puzzles. A 3D board recreates Vũ Đại village, with character and dialogue cards that link literature lessons to cultural travel."}
   },
   {
     id: "a19",
+    hocKy: "1A",
     lop: "A19",
     nhom: "Nhóm 2",
     ten: "Hộp mứt Tết Giao Thừa",
@@ -222,13 +211,12 @@ window.PROJECTS = [
     anhNho: "img/a19-nho.jpg",
     video: "",
     phu: "Quà Tết kết hợp trải nghiệm nghệ thuật Tuồng",
-    tomTat: "Giao Thừa là hộp mứt Tết kết hợp nghệ thuật Tuồng truyền thống. Gia đình cùng thưởng thức mứt, tô màu mặt nạ và chơi thẻ bài để hiểu tính cách từng nhân vật, biến món quà Tết thành dịp gắn kết các thế hệ.",
-    vanDe: "Nghệ thuật Tuồng ngày càng xa lạ với người trẻ, còn quà Tết thường thiếu trải nghiệm.",
-    noiBat: ["7 loại mứt đi cùng 7 mặt nạ Tuồng để tô màu", "Thẻ bài giới thiệu nhân vật", "Ưu tiên bao bì thân thiện môi trường"],
-    en: {"phu": "A Tết gift box with a Tuồng theatre experience", "tomTat": "Giao Thừa is a box of Tết candied treats paired with traditional Tuồng theatre. Families enjoy the sweets, colour masks and play cards to learn about each character, turning a New Year gift into time shared across generations.", "vanDe": "Tuồng theatre is increasingly unfamiliar to young people, and Tết gifts often lack an experience.", "noiBat": ["7 kinds of treats with 7 Tuồng masks to colour", "Cards introducing each character", "Eco-friendly packaging preferred"]}
+    tomTat: "Dự án “Giao Thừa” phát triển hộp mứt Tết sáng tạo kết hợp trải nghiệm nghệ thuật Tuồng truyền thống Việt Nam. Sản phẩm gồm 7 loại mứt Tết, bộ 7 mặt nạ Tuồng tô màu, thẻ bài giới thiệu các nhân vật và trò chơi tương tác, giúp người dùng vừa thưởng thức ẩm thực ngày Tết vừa khám phá ý nghĩa, tính cách nhân vật và giá trị văn hóa của nghệ thuật Tuồng. Với thiết kế bao bì mang đậm bản sắc dân tộc, dự án hướng đến người trẻ và gia đình, góp phần đổi mới hình thức quà Tết, tăng cường sự gắn kết giữa các thế hệ, đồng thời bảo tồn và quảng bá nghệ thuật sân khấu truyền thống thông qua trải nghiệm sáng tạo.",
+    en: {"phu": "A Tết gift box with a Tuồng theatre experience", "tomTat": "Giao Thừa is a box of Tết candied treats paired with traditional Tuồng theatre. Families enjoy the sweets, colour masks and play cards to learn about each character, turning a New Year gift into time shared across generations."}
   },
   {
     id: "a20",
+    hocKy: "1A",
     lop: "A20",
     nhom: "Nhóm 6",
     ten: "Heritage Rhythm",
@@ -238,13 +226,12 @@ window.PROJECTS = [
     anhNho: "img/a20-nho.jpg",
     video: "",
     phu: "Du lịch di sản cá nhân hóa bằng AI",
-    tomTat: "Heritage Rhythm dùng AI để gợi ý điểm đến di sản và xây dựng lịch trình theo sở thích, ngân sách, thời gian của từng người. Dữ liệu văn hóa, trò chơi tương tác và bản đồ ký ức cá nhân giúp chuyến đi đáng nhớ hơn, đồng thời đưa khách đến với làng nghề và nghệ nhân.",
-    vanDe: "Du khách khó tìm những điểm di sản ít được biết đến và phù hợp với mình.",
-    noiBat: ["Lịch trình cá nhân hóa bằng AI", "Bản đồ ký ức cá nhân", "Kết nối làng nghề và nghệ nhân địa phương"],
-    en: {"phu": "AI-personalised heritage travel", "tomTat": "Heritage Rhythm uses AI to suggest heritage destinations and build itineraries around each person’s interests, budget and time. Cultural data, interactive games and a personal memory map make trips more memorable while bringing visitors to craft villages and artisans.", "vanDe": "Travellers struggle to find lesser-known heritage sites that suit them.", "noiBat": ["AI-personalised itineraries", "A personal memory map", "Links to local craft villages and artisans"]}
+    tomTat: "Dự án mang đến cho nhóm du khách trong và ngoài nước cùng giới trẻ yêu thích khám phá văn hóa một giải pháp du lịch cá nhân hóa bằng công nghệ AI, giúp tìm kiếm các điểm đến di sản ít được biết đến và xây dựng lịch trình phù hợp với sở thích, ngân sách và thời gian. Nền tảng kết hợp dữ liệu văn hóa chuyên sâu, trò chơi tương tác và bản đồ ký ức cá nhân, biến việc tìm hiểu di sản thành hành trình khám phá thú vị và đáng nhớ. Đồng thời, dự án tạo cơ hội để các làng nghề, nghệ nhân và cơ sở văn hóa địa phương tiếp cận đúng đối tượng du khách, mở rộng cơ hội phát triển kinh tế cộng đồng và góp phần bảo tồn, phát huy giá trị di sản văn hóa Việt Nam theo hướng bền vững.",
+    en: {"phu": "AI-personalised heritage travel", "tomTat": "Heritage Rhythm uses AI to suggest heritage destinations and build itineraries around each person’s interests, budget and time. Cultural data, interactive games and a personal memory map make trips more memorable while bringing visitors to craft villages and artisans."}
   },
   {
     id: "a21",
+    hocKy: "1A",
     lop: "A21",
     nhom: "Nhóm 5",
     ten: "Kinetic Heritage",
@@ -254,13 +241,12 @@ window.PROJECTS = [
     anhNho: "img/a21-nho.jpg",
     video: "",
     phu: "Trang phục 2 trong 1, chuyển đổi giữa đường phố và cổ phục",
-    tomTat: "Kinetic Heritage tạo ra trang phục chuyển nhanh giữa phong cách đường phố và cổ phục nhờ cơ chế gấp gọn cùng khóa ẩn dưới vải. Sản phẩm dùng vải sinh học thoáng mát, giặt máy được và họa tiết in mực UV nổi màu dưới nắng.",
-    vanDe: "Cổ phục truyền thống cồng kềnh, khó mặc hằng ngày và bất tiện khi di chuyển.",
-    noiBat: ["Hai chế độ Urban và Heritage", "Vải từ sợi lá dứa, bã cà phê, sợi tre", "Họa tiết mực UV nổi màu ngoài nắng"],
-    en: {"phu": "2-in-1 clothing that shifts between streetwear and historical dress", "tomTat": "Kinetic Heritage creates clothing that switches quickly between streetwear and historical dress using folds and fasteners hidden under the fabric. It uses breathable, machine-washable bio-based textiles with UV-ink patterns that come alive in sunlight.", "vanDe": "Traditional costumes are bulky, hard to wear daily and awkward for getting around.", "noiBat": ["Urban and Heritage modes", "Fabric from pineapple leaf, coffee grounds and bamboo", "UV-ink patterns that show in sunlight"]}
+    tomTat: "Dự án mang đến cho những người trẻ đô thị, những người có sở thích đam mê về thời trang, giải pháp trang phục chuyển đổi linh hoạt giữa phong cách đường phố năng động và cổ phục truyền thống chỉ trong vài giây nhờ cơ chế gấp gọn thông minh kết hợp hệ thống khóa ẩn dưới vải tinh tế. Sản phẩm ứng dụng chất liệu dệt sinh học thân thiện với môi trường thoáng mát, ít nhăn, giặt máy tiện lợi cùng công nghệ mực in UV giúp các họa tiết hoa văn lên màu thêm đặc sắc khi ra ngoài ánh nắng. Ngoài ra, dự án còn hướng đến sự ổn định các hoạt động nghệ nhân làng nghề truyền thống và đóng góp thiết thực cho các mục tiêu phát triển bền vững.",
+    en: {"phu": "2-in-1 clothing that shifts between streetwear and historical dress", "tomTat": "Kinetic Heritage creates clothing that switches quickly between streetwear and historical dress using folds and fasteners hidden under the fabric. It uses breathable, machine-washable bio-based textiles with UV-ink patterns that come alive in sunlight."}
   },
   {
     id: "a22",
+    hocKy: "1A",
     lop: "A22",
     nhom: "Nhóm 2",
     ten: "Nhịp Di Sản",
@@ -270,13 +256,12 @@ window.PROJECTS = [
     anhNho: "img/a22-nho.jpg",
     video: "",
     phu: "Chạm để gìn giữ",
-    tomTat: "Nhịp Di Sản đồng hành cùng du khách trước, trong và sau chuyến tham quan. AI dự báo lượng khách và gợi ý khung giờ phù hợp; tại di tích có thuyết minh đa ngôn ngữ và AR phục dựng không gian. Ban quản lý nhận dữ liệu thời gian thực để điều phối khách.",
-    vanDe: "Ban quản lý khó cân bằng giữa khai thác du lịch và bảo tồn di sản.",
-    noiBat: ["AI dự báo lượng khách, ưu đãi giờ thấp điểm", "Thuyết minh đa ngôn ngữ, chatbot và AR", "5% giá vé đóng góp vào quỹ bảo tồn"],
-    en: {"phu": "Touch to preserve", "tomTat": "Nhịp Di Sản accompanies visitors before, during and after a visit. AI forecasts crowds and suggests good time slots; on site there are multilingual audio guides and AR reconstructions. Managers receive real-time data to direct visitor flow.", "vanDe": "Site managers find it hard to balance tourism with heritage conservation.", "noiBat": ["AI crowd forecasts and off-peak offers", "Multilingual audio guide, chatbot and AR", "5% of each ticket goes to a conservation fund"]}
+    tomTat: "Nhịp Di Sản là ứng dụng đồng hành cùng du khách trước, trong và sau chuyến tham quan, đồng thời hỗ trợ Ban quản lý cân bằng giữa khai thác du lịch và bảo tồn di sản. Ứng dụng sử dụng AI để dự báo lượng khách, gợi ý khung giờ tham quan phù hợp và cung cấp ưu đãi giờ thấp điểm. Tại di tích, du khách được trải nghiệm Audio Guide đa ngôn ngữ, Chatbot AI, AR nhận diện hiện vật và phục dựng không gian 3D. Sau chuyến đi, ứng dụng tạo thử thách ghi nhớ kiến thức, trao huy hiệu và lưu nhật ký tham quan. Với Ban quản lý, hệ thống cung cấp dữ liệu vé và lượng khách theo thời gian thực, hỗ trợ điều phối khi có nguy cơ quá tải. Đặc biệt, 5% giá vé được tự động đóng góp vào Quỹ bảo tồn và công khai minh bạch trên ứng dụng, góp phần nâng cao trải nghiệm du khách và gìn giữ di sản bền vững.",
+    en: {"phu": "Touch to preserve", "tomTat": "Nhịp Di Sản accompanies visitors before, during and after a visit. AI forecasts crowds and suggests good time slots; on site there are multilingual audio guides and AR reconstructions. Managers receive real-time data to direct visitor flow."}
   },
   {
     id: "a23",
+    hocKy: "1A",
     lop: "A23",
     nhom: "Nhóm 6",
     ten: "Thủy Đình",
@@ -286,13 +271,12 @@ window.PROJECTS = [
     anhNho: "img/a23-nho.jpg",
     video: "",
     phu: "Múa rối nước, cầu nối di sản cùng Gen Z",
-    tomTat: "Dự án xây dựng tổ hợp trải nghiệm múa rối nước cho Gen Z tại TP.HCM, kéo dài 75–90 phút. Khách xem biểu diễn trên sân khấu kết hợp LED, học điều khiển rối, tham quan triển lãm, check-in và mang quà lưu niệm về.",
-    vanDe: "Múa rối nước đối mặt nguy cơ thiếu khán giả trẻ và thiếu người kế cận.",
-    noiBat: ["Rối nước truyền thống kết hợp sân khấu LED", "Workshop tự tay lắp ráp và điều khiển rối", "Hành trình một chiều gồm 6 bước"],
-    en: {"phu": "Water puppetry connecting heritage with Gen Z", "tomTat": "This project designs a 75–90 minute water puppetry experience for Gen Z in Ho Chi Minh City. Guests watch a show on a stage with LED visuals, learn to control puppets, visit an exhibition, take photos and bring home a souvenir.", "vanDe": "Water puppetry risks losing young audiences and the next generation of performers.", "noiBat": ["Traditional puppetry with an LED stage", "Workshops to assemble and control puppets", "A one-way journey in 6 steps"]}
+    tomTat: "Tổ hợp trải nghiệm văn hóa múa rối nước dành cho Gen Z tại TP.HCM, kết hợp biểu diễn nghệ thuật, workshop điều khiển rối, triển lãm, check-in và quà lưu niệm trong thời lượng trải nghiệm từ 75 đến 90 phút. Mô hình vận hành theo quy trình một chiều gồm 6 bước: từ truy cập số, đặt vé trực tuyến đến trải nghiệm và lan tỏa sau chương trình. Điểm mới là kết hợp nghệ thuật rối nước truyền thống với sân khấu LED, giúp đưa Cô Kim gần hơn với đời sống người trẻ và workshop mô-đun cho phép khách tự tay lắp ráp trải nghiệm, góp phần đưa di sản đến gần Gen Z theo cách hiện đại và tương tác hơn.",
+    en: {"phu": "Water puppetry connecting heritage with Gen Z", "tomTat": "This project designs a 75–90 minute water puppetry experience for Gen Z in Ho Chi Minh City. Guests watch a show on a stage with LED visuals, learn to control puppets, visit an exhibition, take photos and bring home a souvenir."}
   },
   {
     id: "a24",
+    hocKy: "1A",
     lop: "A24",
     nhom: "Nhóm 5",
     ten: "Heritage",
@@ -302,13 +286,12 @@ window.PROJECTS = [
     anhNho: "img/a24-nho.jpg",
     video: "",
     phu: "Tour di sản vệ tinh, kết nối dấu chân bền vững",
-    tomTat: "Heritage là nền tảng du lịch thông minh đưa du khách đến các điểm di sản vệ tinh, làng nghề và cộng đồng địa phương. Ứng dụng gợi ý hành trình, cảnh báo quá tải, hỗ trợ đặt vé và hướng dẫn trải nghiệm qua mã QR, góp phần tạo thêm sinh kế cho người dân.",
-    vanDe: "Các điểm du lịch nổi tiếng quá tải, trong khi làng nghề và di sản lân cận ít được biết đến.",
-    noiBat: ["Bản đồ và gợi ý hành trình thông minh", "Cảnh báo quá tải tại điểm đến", "Đặt vé và thanh toán trực tuyến"],
-    en: {"phu": "Satellite heritage tours for sustainable travel", "tomTat": "Heritage is a smart travel platform that brings visitors to satellite heritage sites, craft villages and local communities. The app suggests routes, warns of overcrowding, handles tickets and guides visits by QR code, helping create livelihoods for residents.", "vanDe": "Famous sites are overcrowded while nearby craft villages and heritage places remain little known.", "noiBat": ["Smart map and route suggestions", "Overcrowding alerts at destinations", "Online booking and payment"]}
+    tomTat: "Heritage là nền tảng du lịch thông minh kết nối du khách với các điểm di sản vệ tinh, làng nghề truyền thống và cộng đồng địa phương, hướng đến phát triển du lịch bền vững. Dự án giải quyết tình trạng quá tải tại các điểm du lịch nổi tiếng, đồng thời khắc phục sự thiếu kết nối giữa du khách với những trải nghiệm văn hóa bản địa. Ứng dụng tích hợp bản đồ và gợi ý hành trình thông minh, cảnh báo quá tải, đặt vé và thanh toán trực tuyến, hướng dẫn trải nghiệm qua mã QR và chia sẻ hành trình. Mô hình kết hợp với các đơn vị vận chuyển, hướng dẫn viên địa phương và dịch vụ lưu trú nhằm phân bổ khách du lịch hợp lý, gia tăng cơ hội sinh kế cho cộng đồng, góp phần bảo tồn giá trị di sản và thúc đẩy du lịch xanh.",
+    en: {"phu": "Satellite heritage tours for sustainable travel", "tomTat": "Heritage is a smart travel platform that brings visitors to satellite heritage sites, craft villages and local communities. The app suggests routes, warns of overcrowding, handles tickets and guides visits by QR code, helping create livelihoods for residents."}
   },
   {
     id: "a25",
+    hocKy: "1A",
     lop: "A25",
     nhom: "Nhóm 5",
     ten: "Chạm Nghề",
@@ -318,13 +301,12 @@ window.PROJECTS = [
     anhNho: "img/a25-nho.jpg",
     video: "",
     phu: "Kết nối làng nghề với thế hệ trẻ",
-    tomTat: "Chạm Nghề kết hợp nền tảng số với trải nghiệm thực tế để đưa Gen Z đến gần nghệ nhân. Ứng dụng giới thiệu làng nghề qua hình ảnh, video ngắn và câu chuyện; người dùng tìm địa điểm, đăng ký workshop rồi chia sẻ trải nghiệm.",
-    vanDe: "Nhiều làng nghề khó tiếp cận khách hàng trẻ vì cách quảng bá chưa phù hợp.",
-    noiBat: ["Bản đồ làng nghề trên cả nước", "Video ngắn kể chuyện nghệ nhân", "Đặt lịch workshop ngay trong ứng dụng"],
-    en: {"phu": "Connecting craft villages with the younger generation", "tomTat": "Chạm Nghề combines a digital platform with real-life experiences to bring Gen Z closer to artisans. The app introduces craft villages through photos, short videos and stories; users find places, sign up for workshops and share their experiences.", "vanDe": "Many craft villages struggle to reach young customers with outdated promotion.", "noiBat": ["A nationwide map of craft villages", "Short videos telling artisans’ stories", "Workshop booking inside the app"]}
+    tomTat: "Chạm Nghề là dự án kết hợp nền tảng số với trải nghiệm thực tế nhằm kết nối thế hệ trẻ, đặc biệt là Gen Z, với các làng nghề và nghệ nhân truyền thống Việt Nam. Dự án hướng đến giải quyết tình trạng nhiều làng nghề còn hạn chế trong việc tiếp cận khách hàng trẻ, trong khi những câu chuyện văn hóa và giá trị thủ công chưa được truyền tải hấp dẫn trên môi trường số. Ứng dụng Chạm Nghề giới thiệu làng nghề, nghệ nhân và sản phẩm thông qua hình ảnh, video ngắn và nội dung kể chuyện; đồng thời hỗ trợ khám phá địa điểm, đăng ký workshop và chia sẻ trải nghiệm. Mô hình kết hợp truyền thông trên mạng xã hội với các hoạt động trải nghiệm trực tiếp, góp phần mở rộng thị trường tiêu thụ sản phẩm, tạo thêm cơ hội phát triển sinh kế cho nghệ nhân và gìn giữ, phát huy giá trị văn hóa làng nghề Việt Nam.",
+    en: {"phu": "Connecting craft villages with the younger generation", "tomTat": "Chạm Nghề combines a digital platform with real-life experiences to bring Gen Z closer to artisans. The app introduces craft villages through photos, short videos and stories; users find places, sign up for workshops and share their experiences."}
   },
   {
     id: "a26",
+    hocKy: "1A",
     lop: "A26",
     nhom: "Nhóm 4",
     ten: "Vieture",
@@ -334,13 +316,12 @@ window.PROJECTS = [
     anhNho: "img/a26-nho.jpg",
     video: "",
     phu: "Nền tảng số về Việt phục",
-    tomTat: "Vieture hỗ trợ nghiên cứu, kiểm chứng và ứng dụng Việt phục. Nền tảng có thư viện trang phục lịch sử, dịch vụ thẩm định bởi chuyên gia và khu chợ kết nối nhà thiết kế với khách hàng, làm cầu nối giữa văn hóa, sáng tạo và thương mại.",
-    vanDe: "Tư liệu về Việt phục còn phân tán và khó kiểm chứng.",
-    noiBat: ["Thư viện trang phục lịch sử", "Thẩm định bởi chuyên gia", "Kết nối mua, bán và cho thuê trang phục"],
-    en: {"phu": "A digital platform for Vietnamese historical dress", "tomTat": "Vieture supports the research, verification and use of Vietnamese historical dress. It offers a costume library, expert appraisal and a marketplace linking designers with customers, bridging culture, creativity and commerce.", "vanDe": "Sources on Vietnamese historical dress are scattered and hard to verify.", "noiBat": ["A library of historical costumes", "Appraisal by experts", "A place to buy, sell and rent costumes"]}
+    tomTat: "VIETURE là nền tảng số hỗ trợ nghiên cứu, kiểm chứng và ứng dụng Việt phục. Ứng dụng cung cấp thư viện trang phục lịch sử, dịch vụ thẩm định bởi chuyên gia, kết nối nhà thiết kế với khách hàng qua marketplace và kho dữ liệu chuyên sâu dành cho nghiên cứu, thiết kế, sản xuất. Qua đó, VIETURE góp phần bảo tồn, chuẩn hóa và lan tỏa giá trị trang phục truyền thống Việt Nam, đồng thời tạo cầu nối giữa văn hóa, sáng tạo và thương mại trong thời đại số",
+    en: {"phu": "A digital platform for Vietnamese historical dress", "tomTat": "Vieture supports the research, verification and use of Vietnamese historical dress. It offers a costume library, expert appraisal and a marketplace linking designers with customers, bridging culture, creativity and commerce."}
   },
   {
     id: "a27",
+    hocKy: "1A",
     lop: "A27",
     nhom: "Nhóm 4",
     ten: "Trăng Ký",
@@ -350,13 +331,12 @@ window.PROJECTS = [
     anhNho: "",
     video: "",
     phu: "Móc khóa lồng đèn Karigami 3D",
-    tomTat: "Trăng Ký thu nhỏ lồng đèn giấy kính Trung thu thành móc khóa hình cá dài 10–12 cm. Bên trong là cảnh Karigami 3D nhiều lớp, xoay nút phía sau thì nhân vật chuyển động, quét mã QR thì nghe được câu chuyện văn hóa phía sau thiết kế.",
-    vanDe: "Người trẻ dần ít hứng thú với lồng đèn truyền thống vì khó dùng lâu dài và ít mẫu mã.",
-    noiBat: ["Cảnh Karigami 5 lớp, thay được theo sở thích", "Nút xoay làm nhân vật chuyển động", "Khung nhựa sinh học PHA"],
-    en: {"phu": "A 3D Karigami lantern keychain", "tomTat": "Trăng Ký shrinks the Mid-Autumn cellophane lantern into a fish-shaped keychain 10–12 cm long. Inside is a layered 3D Karigami scene; turning a knob makes the characters move, and scanning a QR code reveals the cultural story behind the design.", "vanDe": "Young people are losing interest in traditional lanterns, which do not last and come in few designs.", "noiBat": ["A 5-layer Karigami scene that can be swapped", "A knob that sets the characters in motion", "A frame made of PHA bioplastic"]}
+    tomTat: "Trăng Ký là sản phẩm quà tặng văn hóa lấy cảm hứng từ đèn lồng giấy kính truyền thống Việt Nam, kết hợp nghệ thuật thủ công và công nghệ hiện đại. Sản phẩm gồm mô hình Karigami 3D, cơ chế chuyển động tương tác và mã QR giúp người dùng khám phá câu chuyện, ý nghĩa văn hóa phía sau mỗi thiết kế. Không chỉ là món quà lưu niệm sáng tạo, Trăng Ký còn góp phần lan tỏa giá trị di sản Việt, hỗ trợ nghệ nhân, khuyến khích sử dụng vật liệu thân thiện môi trường và mang đến trải nghiệm văn hóa hấp dẫn cho giới trẻ.",
+    en: {"phu": "A 3D Karigami lantern keychain", "tomTat": "Trăng Ký shrinks the Mid-Autumn cellophane lantern into a fish-shaped keychain 10–12 cm long. Inside is a layered 3D Karigami scene; turning a knob makes the characters move, and scanning a QR code reveals the cultural story behind the design."}
   },
   {
     id: "a28",
+    hocKy: "1A",
     lop: "A28",
     nhom: "Nhóm 4",
     ten: "HeritageShield",
@@ -366,13 +346,12 @@ window.PROJECTS = [
     anhNho: "img/a28-nho.jpg",
     video: "",
     phu: "Xác thực sản phẩm thủ công bằng Micro-QR ẩn",
-    tomTat: "HeritageShield bảo vệ sản phẩm như gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ bằng mã Micro-QR in mực UV tàng hình, không ảnh hưởng vẻ đẹp dưới ánh sáng thường. Người mua quét mã để xác thực, đồng thời khám phá câu chuyện nghệ nhân trên cổng di sản số.",
-    vanDe: "Hàng giả làm tổn hại các sản phẩm thủ công truyền thống và sinh kế của nghệ nhân.",
-    noiBat: ["Mã Micro-QR in bằng mực UV tàng hình", "Quét để xác thực nguồn gốc", "Cổng di sản số kể chuyện nghệ nhân"],
-    en: {"phu": "Authenticating crafts with hidden Micro-QR codes", "tomTat": "HeritageShield protects crafts such as Bát Tràng ceramics, Vạn Phúc silk and Đông Hồ prints with Micro-QR codes in invisible UV ink that do not affect how they look in normal light. Buyers scan to authenticate and explore the artisan’s story on a digital heritage portal.", "vanDe": "Counterfeits harm traditional crafts and the livelihoods of artisans.", "noiBat": ["Micro-QR codes in invisible UV ink", "Scan to verify origin", "A digital portal with artisans’ stories"]}
+    tomTat: "Dự án HeritageShield được xây dựng nhằm giải quyết triệt để bài toán bảo tồn và chống giả mạo cho các sản phẩm di sản thủ công truyền thống Việt Nam (như gốm Bát Tràng, lụa Vạn Phúc, tranh Đông Hồ...). Giải pháp cốt lõi của dự án là công nghệ mã hóa Micro-QR ẩn bằng mực UV tàng hình, giúp bảo vệ nguồn gốc sản phẩm tuyệt đối mà vẫn bảo toàn nguyên vẹn 100% tính thẩm mỹ tinh xảo của tác phẩm dưới ánh sáng thường. Không dừng lại ở lớp bảo mật vật lý, HeritageShield còn tích hợp Cổng di sản số (Exclusive Heritage Hub), cho phép người dùng quét mã để xác thực chính hãng, khám phá câu chuyện nghệ nhân và tìm hiểu lịch sử văn hóa của từng sản phẩm. Thông qua việc số hóa và kết nối đồng bộ các làng nghề trên một nền tảng duy nhất, HeritageShield kỳ vọng sẽ tạo ra một hệ sinh thái bền vững, vừa bảo vệ sinh kế cho nghệ nhân, vừa lan tỏa tình yêu văn hóa dân tộc đến thế hệ trẻ trong kỷ nguyên số.",
+    en: {"phu": "Authenticating crafts with hidden Micro-QR codes", "tomTat": "HeritageShield protects crafts such as Bát Tràng ceramics, Vạn Phúc silk and Đông Hồ prints with Micro-QR codes in invisible UV ink that do not affect how they look in normal light. Buyers scan to authenticate and explore the artisan’s story on a digital heritage portal."}
   },
   {
     id: "a30",
+    hocKy: "1A",
     lop: "A30",
     nhom: "Nhóm 3",
     ten: "UEF OneTouch",
@@ -382,13 +361,12 @@ window.PROJECTS = [
     anhNho: "img/a30-nho.jpg",
     video: "",
     phu: "Mọi thông tin học vụ trong một chạm",
-    tomTat: "UEF OneTouch gom thời khóa biểu, lịch thi, học phí và thông báo của trường về một ứng dụng. Sinh viên hỏi trợ lý AI bất cứ lúc nào, tìm phòng học trên bản đồ 3D có yếu tố trò chơi, và xem lại dữ liệu đã lưu khi mất mạng.",
-    vanDe: "Tân sinh viên gặp khó khi cập nhật thông tin học vụ nằm rải rác trên nhiều hệ thống.",
-    noiBat: ["Trợ lý AI hỗ trợ 24/7", "Bản đồ campus 3D và Campus Quest", "Xem dữ liệu đã lưu khi không có mạng"],
-    en: {"phu": "All academic information in one touch", "tomTat": "UEF OneTouch brings timetables, exam schedules, tuition and school announcements into one app. Students can ask an AI assistant at any time, find rooms on a gamified 3D map and view saved data when offline.", "vanDe": "New students struggle to keep up with academic information spread across several systems.", "noiBat": ["A 24/7 AI assistant", "A 3D campus map with Campus Quest", "Saved data available offline"]}
+    tomTat: "UEF OneTouch được định hướng phát triển thành ứng dụng tích hợp thông tin học tập dành cho sinh viên UEF, giúp tập trung thời khóa biểu, lịch thi, hạn nộp học phí và thông báo từ nhà trường trên cùng một nền tảng. Ứng dụng tích hợp AI Chatbot hỗ trợ giải đáp các câu hỏi thường gặp 24/7 và bản đồ campus 3D tích hợp tính năng mở khóa khuôn viên trườngtích điểm giúp sinh viên dễ dàng tìm kiếm phòng học, khu vực chức năng trong khuôn viên trường một cách thú vị hơn, mang tính tương tác giúp tăng kết nối với trường học. Ngoài ra,chế độ offline cho phép sinh viên xem lại một số dữ liệu đã lưu khi không có kết nối Internet.Về mô hình vận hành, nhà trường hoặc đối tác tài trợ sẽ chi trả chi phí triển khai và duy trì hệ thống, trong khi sinh viên được sử dụng miễn phí. Nhóm dự kiến chi phí triển khai ban đầu là30 triệu đồng, bao gồm thiết kế giao diện, lập trình, tích hợp dữ liệu, AI Chatbot, kiểm thử vàthiết lập hệ thống.",
+    en: {"phu": "All academic information in one touch", "tomTat": "UEF OneTouch brings timetables, exam schedules, tuition and school announcements into one app. Students can ask an AI assistant at any time, find rooms on a gamified 3D map and view saved data when offline."}
   },
   {
     id: "a31",
+    hocKy: "1A",
     lop: "A31",
     nhom: "Nhóm 3",
     ten: "Culture Corner UEF",
@@ -398,13 +376,12 @@ window.PROJECTS = [
     anhNho: "img/a31-nho.jpg",
     video: "",
     phu: "Góc kết nối và trải nghiệm văn hóa",
-    tomTat: "Culture Corner UEF tạo không gian để sinh viên Việt Nam và sinh viên quốc tế gặp gỡ. Dự án kết hợp workshop văn hóa, giao lưu ngoại ngữ, trải nghiệm ẩm thực với nền tảng kết nối online, giúp các bạn kết bạn và rèn kỹ năng.",
-    vanDe: "Sinh viên UEF còn ít cơ hội giao lưu văn hóa với sinh viên quốc tế.",
-    noiBat: ["Ghép bạn theo sở thích chung", "Workshop, giao lưu ngoại ngữ, ẩm thực", "Kết hợp online và offline"],
-    en: {"phu": "A corner for cultural connection and experience", "tomTat": "Culture Corner UEF creates a space where Vietnamese and international students can meet. It combines cultural workshops, language exchange and food experiences with an online platform, helping students make friends and build skills.", "vanDe": "UEF students have few chances for cultural exchange with international students.", "noiBat": ["Matches students by shared interests", "Workshops, language exchange and food", "Combines online and in-person activities"]}
+    tomTat: "Culture Corner UEF là dự án tạo ra không gian kết nối văn hóa giữa sinh viên Việt Nam và sinh viên quốc tế tại UEF. Để giải quyết vấn đề, nhóm đề xuất mô hình kết hợp workshop văn hóa, giao lưu ngoại ngữ, trải nghiệm ẩm thực và nền tảng kết nối online. Dự án không chỉ giúp sinh viên kết bạn, phát triển kỹ năng mà còn góp phần xây dựng môi trường đại học đa văn hóa, năng động và hội nhập. Với chi phí hợp lý và chiến lược hợp tác cùng nhà trường, nhóm hướng đến phát triển một cộng đồng kết nối văn hóa bền vững.",
+    en: {"phu": "A corner for cultural connection and experience", "tomTat": "Culture Corner UEF creates a space where Vietnamese and international students can meet. It combines cultural workshops, language exchange and food experiences with an online platform, helping students make friends and build skills."}
   },
   {
     id: "a32",
+    hocKy: "1A",
     lop: "A32",
     nhom: "Nhóm 1",
     ten: "CreativeTrace",
@@ -414,13 +391,12 @@ window.PROJECTS = [
     anhNho: "img/a32-nho.jpg",
     video: "",
     phu: "Ghi nhận dấu ấn sáng tạo, tôn vinh con người",
-    tomTat: "CreativeTrace giúp người sáng tạo ghi lại quá trình làm việc với AI thành hồ sơ có cấu trúc do chính họ xác nhận. Người dùng tải sản phẩm lên, trả lời câu hỏi gợi ý, đính kèm bằng chứng rồi xuất hồ sơ PDF.",
-    vanDe: "Sản phẩm làm cùng AI trải qua nhiều công cụ và bản nháp, nên khó kể lại mình đã đóng góp gì.",
-    noiBat: ["Quy trình 5 bước, từ tải lên đến xuất PDF", "Gom thông tin từ nhiều công cụ AI", "Hướng tới việc dùng AI minh bạch"],
-    en: {"phu": "Recording the creative journey, honouring people", "tomTat": "CreativeTrace helps creators record how they worked with AI in a structured file that they confirm themselves. Users upload their work, answer guided questions, attach evidence and export a PDF record.", "vanDe": "Work made with AI passes through many tools and drafts, so it is hard to show what you contributed.", "noiBat": ["A 5-step process from upload to PDF", "Gathers information from several AI tools", "Encourages transparent use of AI"]}
+    tomTat: "Giúp nhà sáng tạo ghi nhận quá trình làm việc với AI một cách đơn giản",
+    en: {"phu": "Recording the creative journey, honouring people", "tomTat": "CreativeTrace helps creators record how they worked with AI in a structured file that they confirm themselves. Users upload their work, answer guided questions, attach evidence and export a PDF record."}
   },
   {
     id: "a33",
+    hocKy: "1A",
     lop: "A33",
     nhom: "Nhóm 4",
     ten: "SkillBridge",
@@ -430,13 +406,12 @@ window.PROJECTS = [
     anhNho: "img/a33-nho.jpg",
     video: "",
     phu: "Kết nối kỹ năng, kiến tạo tương lai",
-    tomTat: "SkillBridge đồng hành cùng sinh viên UEF suốt bốn năm đại học qua bốn phần: CLUB, SKILLS, CV và JOB. Sinh viên tìm hoạt động phù hợp, nhận gợi ý kỹ năng từ AI, tích lũy minh chứng thành hồ sơ năng lực và kết nối với cơ hội thực tập, việc làm.",
-    vanDe: "Sinh viên thiếu minh chứng năng lực và khó tiếp cận doanh nghiệp.",
-    noiBat: ["Lộ trình kỹ năng do AI gợi ý", "Hồ sơ năng lực xác thực ba lớp", "Kết nối thực tập và việc làm"],
-    en: {"phu": "Connecting skills, building futures", "tomTat": "SkillBridge supports UEF students through four years of university in four parts: CLUB, SKILLS, CV and JOB. Students find suitable activities, get AI skill suggestions, build a verified portfolio and connect with internships and jobs.", "vanDe": "Students lack proof of their abilities and find it hard to reach employers.", "noiBat": ["AI-suggested skill roadmap", "A portfolio with three layers of verification", "Links to internships and jobs"]}
+    tomTat: "SKILLBRIDGE là nền tảng Campus & Career OS được phát triển nhằm kết nối cơ hội, phát triển năng lực và xây dựng hồ sơ nghề nghiệp cho sinh viên UEF xuyên suốt bốn năm đại học. Dự án gồm bốn cấu phần chính: CLUB – SKILLS – CV – JOB, tạo thành một hành trình phát triển từ khám phá bản thân đến tiếp cận thị trường lao động. CLUB giúp sinh viên dễ dàng tìm kiếm thông tin về câu lạc bộ, cuộc thi, sự kiện và các hoạt động trải nghiệm trong hệ sinh thái UEF. SKILLS ứng dụng AI để gợi ý kỹ năng cần cải thiện, đề xuất hoạt động phù hợp và xây dựng lộ trình phát triển năng lực cá nhân. CV hỗ trợ tổng hợp trải nghiệm, dự án, chứng chỉ và thành tích thành hồ sơ năng lực chuyên nghiệp, hướng đến việc xác thực minh chứng về những gì sinh viên thực sự đã làm và đạt được. JOB kết nối sinh viên với cơ hội thực tập, việc làm từ doanh nghiệp, đồng thời ứng dụng AI để đề xuất vị trí phù hợp với năng lực và định hướng nghề nghiệp. Trong những năm đầu đại học, sinh viên có thể khám phá sở thích, chủ động tham gia hoạt động và tích lũy kinh nghiệm; đến năm ba, năm tư, các bạn có thể chuyển hóa những trải nghiệm đó thành hồ sơ năng lực có minh chứng để chuẩn bị ứng tuyển. Thông qua việc kết nối cơ hội, kỹ năng, trải nghiệm và việc làm trên cùng một nền tảng, SKILLBRIDGE hướng đến thu hẹp khoảng cách giữa kiến thức đại học và yêu cầu thực tiễn của doanh nghiệp, giúp sinh viên phát triển có định hướng và tự tin hơn khi bước vào thị trường lao động.",
+    en: {"phu": "Connecting skills, building futures", "tomTat": "SkillBridge supports UEF students through four years of university in four parts: CLUB, SKILLS, CV and JOB. Students find suitable activities, get AI skill suggestions, build a verified portfolio and connect with internships and jobs."}
   },
   {
     id: "a34",
+    hocKy: "1A",
     lop: "A34",
     nhom: "Nhóm 6",
     ten: "Hồn Việt Xứ Trầm",
@@ -446,13 +421,12 @@ window.PROJECTS = [
     anhNho: "img/a34-nho.jpg",
     video: "",
     phu: "Đổi mới sáng tạo trong văn hóa Khánh Hòa",
-    tomTat: "Dự án là phòng thí nghiệm sáng tạo quy mô nhỏ, kết nối nghệ nhân, nhà thiết kế, đơn vị công nghệ và doanh nghiệp du lịch. Các bên cùng nghiên cứu nhu cầu, làm mẫu thử, bán thử rồi cải tiến, tạo ra sản phẩm thủ công có mã QR kể chuyện văn hóa.",
-    vanDe: "Nghệ nhân Khánh Hòa gặp khó khi chuyển giá trị truyền thống thành sản phẩm hợp nhu cầu hiện đại.",
-    noiBat: ["Nghệ nhân xác nhận tính xác thực văn hóa", "Mã QR kể chuyện trên sản phẩm", "Quy trình từ nghiên cứu đến bán thử"],
-    en: {"phu": "Creative innovation in the culture of Khánh Hòa", "tomTat": "The project is a small creative lab linking artisans, designers, technology partners and tourism businesses. Together they research needs, prototype, test sales and refine, producing crafts with QR codes that tell their cultural story.", "vanDe": "Artisans in Khánh Hòa struggle to turn tradition into products that suit modern needs.", "noiBat": ["Cultural authenticity confirmed by artisans", "Storytelling QR codes on products", "A process from research to trial sales"]}
+    tomTat: "Các nghệ nhân và cộng đồng văn hóa tại Khánh Hòa đang gặp khó khăn trong việc chuyển hóa truyền thống thành sản phẩm/dịch vụ phù hợp với đời sống và nhu cầu của thị trường hiện đại.",
+    en: {"phu": "Creative innovation in the culture of Khánh Hòa", "tomTat": "The project is a small creative lab linking artisans, designers, technology partners and tourism businesses. Together they research needs, prototype, test sales and refine, producing crafts with QR codes that tell their cultural story."}
   },
   {
     id: "a35",
+    hocKy: "1A",
     lop: "A35",
     nhom: "Nhóm 2",
     ten: "Culture-in-a-Box",
@@ -462,13 +436,12 @@ window.PROJECTS = [
     anhNho: "img/a35-nho.jpg",
     video: "",
     phu: "Khăn choàng kèm thẻ hướng dẫn văn hóa",
-    tomTat: "Culture-in-a-Box gộp khăn choàng hoặc áo khoác nhẹ với bộ thẻ gập giải thích văn hóa. Du khách mua hoặc thuê ngay tại quầy để ăn mặc phù hợp ở không gian tâm linh, đồng thời quét mã QR nghe hướng dẫn và hiểu hơn về phong tục Việt Nam.",
-    vanDe: "Nhiều du khách nước ngoài chưa biết cách ăn mặc phù hợp khi vào đền, chùa.",
-    noiBat: ["Khăn cotton hoặc lụa, gọn nhẹ", "Hướng dẫn âm thanh, AR qua mã QR", "Có cả hình thức mua và thuê"],
-    en: {"phu": "A shawl with a cultural guide card", "tomTat": "Culture-in-a-Box pairs a shawl or light cover-up with folding cards that explain the culture. Visitors buy or rent it on site to dress suitably in sacred spaces, and scan a QR code for an audio guide to Vietnamese customs.", "vanDe": "Many foreign visitors do not know how to dress appropriately at temples and pagodas.", "noiBat": ["A light cotton or silk shawl", "Audio and AR guide by QR code", "Available to buy or rent"]}
+    tomTat: "Culture-in-a-Box mang đến giải pháp 2 trong 1, kết hợp trang phục khoác nhẹ/khăn choàng tiện lợi với thẻ hướng dẫn văn hóa, giúp du khách nước ngoài vừa ăn mặc phù hợp tại không gian tâm linh, vừa dễ dàng hiểu và tôn trọng văn hóa Việt Nam.",
+    en: {"phu": "A shawl with a cultural guide card", "tomTat": "Culture-in-a-Box pairs a shawl or light cover-up with folding cards that explain the culture. Visitors buy or rent it on site to dress suitably in sacred spaces, and scan a QR code for an audio guide to Vietnamese customs."}
   },
   {
     id: "a36",
+    hocKy: "1A",
     lop: "A36",
     nhom: "Nhóm 2",
     ten: "Sắc Ngàn Thổ Cẩm",
@@ -478,13 +451,12 @@ window.PROJECTS = [
     anhNho: "img/a36-nho.jpg",
     video: "",
     phu: "Bộ kit tự tay làm phụ kiện thổ cẩm",
-    tomTat: "Bộ kit kết hợp vải thổ cẩm dệt tay nguyên bản với dụng cụ may thêu, để giới trẻ và du khách tự làm phụ kiện mang dấu ấn riêng. Dự án hướng đến tạo sinh kế cho nghệ nhân dệt và khuyến khích tiêu dùng có trách nhiệm.",
-    vanDe: "Giới trẻ chưa thật sự hứng thú với các sản phẩm từ vải thổ cẩm truyền thống.",
-    noiBat: ["Vải thổ cẩm dệt tay nguyên bản", "Đủ kim, chỉ, khung thêu và phôi túi", "Video hướng dẫn từng bước"],
-    en: {"phu": "A DIY kit for brocade accessories", "tomTat": "The kit pairs original hand-woven brocade with sewing and embroidery tools, so young people and travellers can make accessories of their own. It aims to create livelihoods for weavers and encourage responsible consumption.", "vanDe": "Young people are not yet drawn to products made from traditional brocade.", "noiBat": ["Original hand-woven brocade", "Needles, thread, hoop and bag blank included", "Step-by-step video guide"]}
+    tomTat: "Bộ Kit Sắc Ngàn Thổ Cẩm kết hợp giữa vải thổ cẩm dệt tay nguyên bản và dụng cụ may thêu giúp giới trẻ dễ dàng tự tay chế tác phụ kiện mang đậm nét di sản.",
+    en: {"phu": "A DIY kit for brocade accessories", "tomTat": "The kit pairs original hand-woven brocade with sewing and embroidery tools, so young people and travellers can make accessories of their own. It aims to create livelihoods for weavers and encourage responsible consumption."}
   },
   {
     id: "a37",
+    hocKy: "1A",
     lop: "A37",
     nhom: "Nhóm 1",
     ten: "Di Sản GenZ",
@@ -494,13 +466,12 @@ window.PROJECTS = [
     anhNho: "img/a37-nho.jpg",
     video: "",
     phu: "Biến bao bì thành bảo tàng số thu nhỏ",
-    tomTat: "Dự án thiết kế bao bì thông minh giúp thương hiệu truyền thống trẻ hóa. Khách quét mã trên hộp để xem di sản tái hiện bằng mô hình 3D trên nền web, không cần tải ứng dụng, rồi nhận voucher mua hàng trên sàn thương mại điện tử.",
-    vanDe: "Có khoảng cách giữa Gen Z và các thương hiệu truyền thống.",
-    noiBat: ["Bao bì tích hợp QR và AR", "Xem 3D ngay trên trình duyệt", "Voucher nối sang sàn thương mại điện tử"],
-    en: {"phu": "Turning packaging into a miniature digital museum", "tomTat": "The project designs smart packaging that refreshes traditional brands. Customers scan the box to see heritage as 3D models on the web, with no app to download, then receive vouchers for online shops.", "vanDe": "There is a gap between Gen Z and traditional brands.", "noiBat": ["Packaging with built-in QR and AR", "3D viewing right in the browser", "Vouchers that lead to e-commerce shops"]}
+    tomTat: "Dự án phát triển giải pháp bao bì Phygital tích hợp công nghệ AR Marker nhằm tái định vị và trẻ hóa các thương hiệu truyền thống Việt Nam. Sản phẩm sử dụng bao bì thông minh tích hợp mã QR/AR Marker kết nối với nền tảng WebAR kể câu chuyện di sản qua mô hình 3D sinh động, đồng thời tự động phát voucher ưu đãi nối liền hành vi chốt đơn trên các sàn thương mại điện tử như TikTok Shop và Shopee Mall. Dự án hướng đến thế hệ trẻ Gen Z và các doanh nghiệp, hợp tác xã làng nghề truyền thống, góp phần khơi dậy lòng tự hào dân tộc, thúc đẩy chuyển đổi số sản phẩm di sản và tối ưu hóa hiệu quả kinh doanh thông qua hình thức tiếp thị số sáng tạo.",
+    en: {"phu": "Turning packaging into a miniature digital museum", "tomTat": "The project designs smart packaging that refreshes traditional brands. Customers scan the box to see heritage as 3D models on the web, with no app to download, then receive vouchers for online shops."}
   },
   {
     id: "a38",
+    hocKy: "1A",
     lop: "A38",
     nhom: "Nhóm 6",
     ten: "HeritageVerse",
@@ -510,13 +481,12 @@ window.PROJECTS = [
     anhNho: "img/a38-nho.jpg",
     video: "",
     phu: "Trạm trải nghiệm di sản số và không gian sáng tạo làng nghề",
-    tomTat: "HeritageVerse đưa công nghệ vào làng nghề qua hành trình năm bước. Du khách nghe nghệ nhân ảo kể chuyện, cùng AI thiết kế hoa văn, khắc laser lên gốm, gỗ, tre để mang về, sưu tầm dấu ấn số và lưu kỷ niệm qua mã QR/NFC.",
-    vanDe: "Du khách trẻ thấy việc tham quan làng nghề còn thụ động và rời đi sớm.",
-    noiBat: ["Nghệ nhân ảo kể chuyện bằng hologram", "Tự thiết kế hoa văn cùng AI", "Hộ chiếu di sản số để sưu tầm"],
-    en: {"phu": "A digital heritage station and craft village creative space", "tomTat": "HeritageVerse brings technology into craft villages through a five-step journey. Visitors hear a virtual artisan’s story, design patterns with AI, laser-engrave them on ceramic, wood or bamboo to take home, collect digital stamps and keep memories by QR/NFC.", "vanDe": "Young visitors find craft village tours passive and leave early.", "noiBat": ["A hologram artisan as storyteller", "Design your own pattern with AI", "A collectable digital heritage passport"]}
+    tomTat: "Dự án kết hợp không gian thực địa với hành trình Phygital 5 bước: Kể chuyện đa giác quan với hologram nghệ nhân ảo, đồng sáng tạo hoa văn bằng AI, chế tác sản phẩm \"Made by Me\" qua khắc laser, hộ chiếu di sản số (Gamification) và lưu giữ kỷ niệm qua mã QR/NFC. Mô hình này giúp nâng cao trải nghiệm, kéo dài thời gian lưu trú, gia tăng thu nhập và chia sẻ 15–20% doanh thu vé cho nghệ nhân, đồng thời thúc đẩy phát triển văn hóa và kinh tế bền vững.",
+    en: {"phu": "A digital heritage station and craft village creative space", "tomTat": "HeritageVerse brings technology into craft villages through a five-step journey. Visitors hear a virtual artisan’s story, design patterns with AI, laser-engrave them on ceramic, wood or bamboo to take home, collect digital stamps and keep memories by QR/NFC."}
   },
   {
     id: "a39",
+    hocKy: "1A",
     lop: "A39",
     nhom: "Nhóm 1",
     ten: "Tò He DIY",
@@ -526,13 +496,12 @@ window.PROJECTS = [
     anhNho: "img/a39-nho.jpg",
     video: "",
     phu: "Chạm vào văn hóa Việt",
-    tomTat: "Tò He DIY kết hợp nghề nặn tò he với hình thức blind box. Mỗi hộp là một nhân vật văn hóa bí ẩn cùng dụng cụ để người chơi tự nặn, thẻ thông tin và mã QR hướng dẫn, vừa giải trí vừa tìm hiểu văn hóa ba miền.",
-    vanDe: "Nghệ nhân tò he khó đưa giá trị của nghề đến giới trẻ TP.HCM.",
-    noiBat: ["Hộp bí ẩn với 6 nhân vật văn hóa ba miền", "Đủ dụng cụ để tự nặn", "Thẻ nhân vật và video hướng dẫn"],
-    en: {"phu": "A touch of Vietnamese culture", "tomTat": "Tò He DIY combines traditional dough figurines with the blind box format. Each box holds a mystery cultural character with tools to sculpt it, an information card and a QR guide, mixing fun with learning about Vietnam’s three regions.", "vanDe": "Tò he artisans struggle to bring the value of their craft to young people in Ho Chi Minh City.", "noiBat": ["Mystery boxes with 6 cultural characters", "All the tools to sculpt your own", "Character cards and video guides"]}
+    tomTat: "Dự án “TÒ HE DIY - CHẠM VÀO VĂN HÓA VIỆT”hướng đến việc gìn giữ và lan tỏa nghệ thuật nặn tò he truyền thống đến gần với giới trẻ thông qua bộ Kit DIY kết hợp hình thức Blindbox. Sản phẩm giúp người dùng tự tay sáng tạo tò he, khám phá các nhân vật bí ẩn và tìm hiểu những giá trị văn hóa Việt Nam. Qua đó, dự án tạo ra trải nghiệm vừa giải trí, vừa học hỏi, mang tính giáo dục cao.",
+    en: {"phu": "A touch of Vietnamese culture", "tomTat": "Tò He DIY combines traditional dough figurines with the blind box format. Each box holds a mystery cultural character with tools to sculpt it, an information card and a QR guide, mixing fun with learning about Vietnam’s three regions."}
   },
   {
     id: "a40",
+    hocKy: "1A",
     lop: "A40",
     nhom: "Nhóm 6",
     ten: "Hồn Phố",
@@ -542,13 +511,12 @@ window.PROJECTS = [
     anhNho: "img/a40-nho.jpg",
     video: "",
     phu: "Kết nối du khách với nghệ nhân phố cổ Hội An",
-    tomTat: "Hồn Phố kết nối trực tiếp du khách với nghệ nhân và người dân Hội An, không qua đại lý. Năm gói trải nghiệm chuẩn hóa đi cùng hệ thống đặt lịch theo thời gian thực và quản lý sức chứa, giúp phân bổ khách và tăng phần thu nhập cho người làm nghề.",
-    vanDe: "Khu lõi phố cổ quá tải, còn thu nhập của nghệ nhân bị chia qua nhiều khâu trung gian.",
-    noiBat: ["5 gói: Chạm Nghề, Vị Phố, Nếp Nhà, Chuyện Phố, Sắc Đêm", "80–85% doanh thu dự kiến về tay nghệ nhân", "Đặt lịch theo thời gian thực"],
-    en: {"phu": "Connecting travellers with artisans in Hội An", "tomTat": "Hồn Phố links travellers directly with artisans and residents of Hội An, without agents. Five standard experience packages come with real-time booking and capacity management, spreading visitors out and raising artisans’ share of income.", "vanDe": "The old town core is overcrowded and artisans’ income is split among intermediaries.", "noiBat": ["5 packages covering crafts, food, homes, stories and nightlife", "A planned 80–85% of revenue goes to artisans", "Real-time booking"]}
+    tomTat: "HỒN PHỐ là nền tảng ứng dụng di sản số Hyper-Local kết nối trực tiếp 1-1 du khách với nghệ nhân và cộng đồng bản địa tại Phố cổ Hội An. Dự án loại bỏ 100% các bên trung gian (OTA/đại lý lữ hành), chuyển giao trực tiếp 80–85% doanh thu về tay nghệ nhân và giúp du khách tiết kiệm 15–20% chi phí. Thông qua hệ thống 5 gói trải nghiệm chuẩn hóa (Chạm Nghề, Vị Phố, Nếp Nhà, Chuyện Phố, Sắc Đêm) kết hợp thuật toán quản lý sức chứa và đặt lịch real-time, Hồn Phố minh bạch hóa thông tin di sản, giải quyết triệt để bài toán quá tải vùng lõi Phố cổ và thúc đẩy phát triển du lịch địa phương bền vững.",
+    en: {"phu": "Connecting travellers with artisans in Hội An", "tomTat": "Hồn Phố links travellers directly with artisans and residents of Hội An, without agents. Five standard experience packages come with real-time booking and capacity management, spreading visitors out and raising artisans’ share of income."}
   },
   {
     id: "a41",
+    hocKy: "1A",
     lop: "A41",
     nhom: "Nhóm 2",
     ten: "Hành Trình Cội Nguồn",
@@ -558,13 +526,12 @@ window.PROJECTS = [
     anhNho: "img/a41-nho.jpg",
     video: "",
     phu: "Board game khám phá 6 vùng văn hóa Việt Nam",
-    tomTat: "Hành Trình Cội Nguồn là board game giáo dục cho 3–4 người chơi và một quản trò. Người chơi thảy xúc xắc, rút thẻ và đoán nét văn hóa qua gợi ý; gom đủ 5 thẻ của một vùng thì chinh phục vùng đó trên bản đồ.",
-    vanDe: "Tiếp cận văn hóa qua đọc và ghi nhớ còn khô khan với người trẻ.",
-    noiBat: ["60 thẻ bài về ẩm thực, trang phục, phong tục, lễ hội", "Bản đồ 6 vùng văn hóa", "Không cần Internet, chơi lại nhiều lần"],
-    en: {"phu": "A board game across six cultural regions of Vietnam", "tomTat": "Hành Trình Cội Nguồn is an educational board game for 3–4 players and a game master. Players roll dice, draw cards and guess cultural traits from clues; collecting 5 cards from a region conquers it on the map.", "vanDe": "Learning culture by reading and memorising feels dry to young people.", "noiBat": ["60 cards on food, dress, customs and festivals", "A map of 6 cultural regions", "No Internet needed, replayable"]}
+    tomTat: "Dự án Hành Trình Cội Nguồn là board game giáo dục tương tác giúp người trẻ khám phá văn hóa truyền thống Việt Nam thay vì học kiến thức từ sách, vở thì thông qua trò chơi sẽ giúp người trẻ chủ động tìm hiểu kiến thức hơn. Với 60 thẻ bài kết hợp xúc xắc, quân cờ và các câu hỏi thử thách, người chơi vừa giải trí vừa tìm hiểu kiến thức văn hóa. Qua đó, dự án góp phần khắc phục sự nhàm chán khi tiếp cận văn hóa qua phương pháp truyền thống, khuyến khích người trẻ tìm hiểu, ghi nhớ và lan tỏa những giá trị văn hóa dân tôc",
+    en: {"phu": "A board game across six cultural regions of Vietnam", "tomTat": "Hành Trình Cội Nguồn is an educational board game for 3–4 players and a game master. Players roll dice, draw cards and guess cultural traits from clues; collecting 5 cards from a region conquers it on the map."}
   },
   {
     id: "a42",
+    hocKy: "1A",
     lop: "A42",
     nhom: "Nhóm 2",
     ten: "UEF ComTech Journey",
@@ -574,13 +541,12 @@ window.PROJECTS = [
     anhNho: "img/a42-nho.jpg",
     video: "",
     phu: "Hành trình khám phá ngành Công nghệ Truyền thông",
-    tomTat: "Dự án giúp học sinh THPT hiểu ngành Công nghệ Truyền thông của UEF trước khi quyết định. Các bạn xem video, podcast về việc học thật, đến trường thử viết kịch bản, quay dựng, rồi trò chuyện với sinh viên và giảng viên để tự đánh giá sự phù hợp.",
-    vanDe: "Học sinh THPT thiếu trải nghiệm thực tế trước khi chọn ngành.",
-    noiBat: ["Nội dung số trên TikTok, Facebook, YouTube", "Thử viết kịch bản và quay dựng tại trường", "Giao lưu cùng sinh viên và giảng viên"],
-    en: {"phu": "A journey into the Communication Technology major", "tomTat": "The project helps high school students understand UEF’s Communication Technology major before deciding. They watch videos and podcasts about real coursework, visit to try scriptwriting and filming, then talk with students and lecturers to judge the fit.", "vanDe": "High school students lack hands-on experience before choosing a major.", "noiBat": ["Digital content on TikTok, Facebook and YouTube", "Try scriptwriting and filming on campus", "Meet students and lecturers"]}
+    tomTat: "UEF ComTech Journey là hành trình khám phá ngành Công nghệ Truyền thông, được phát triển nhằm đưa trải nghiệm thực tế của ngành đến gần học sinh THPT và lan tỏa văn hóa ngành của UEF. Dự án gồm ba cấu phần chính: Nội dung số - Trải nghiệm trực tiếp - Kết nối tư vấn , tạo thành một hành trình từ tìm hiểu ngành đến tự đánh giá sự phù hợp của bản thân. Nội dung số giúp học sinh hình dung việc học qua video ngắn, podcast, hậu trường học tập và sản phẩm thật của sinh viên, phân phối trên TikTok, Facebook, YouTube. Trải nghiệm trực tiếp tạo cơ hội để học sinh tham gia workshop, tham quan và thử viết kịch bản hoặc quay dựng cơ bản ngay tại trường. Kết nối tư vấn giúp học sinh giao lưu cùng sinh viên, giảng viên và được giải đáp thắc mắc về ngành, về nghề nghiệp và thông tin tuyển sinh. Các hoạt động được kết nối bằng mã QR và biểu mẫu đăng ký, đồng thời có vòng thu thập phản hồi để liên tục cải tiến nội dung và hoạt động tiếp theo. Với học sinh, dự án giúp xem sinh viên học gì trước khi chọn ngành , với sinh viên, đây là sân chơi để thể hiện sản phẩm và kỹ năng của mình. Thông qua việc kết nối nội dung online với trải nghiệm offline, UEF ComTech Journey hướng đến giúp học sinh có thêm căn cứ để chọn ngành, đồng thời tăng nhận diện ngành và góp phần hỗ trợ tuyển sinh của UEF.",
+    en: {"phu": "A journey into the Communication Technology major", "tomTat": "The project helps high school students understand UEF’s Communication Technology major before deciding. They watch videos and podcasts about real coursework, visit to try scriptwriting and filming, then talk with students and lecturers to judge the fit."}
   },
   {
     id: "a44",
+    hocKy: "1A",
     lop: "A44",
     nhom: "Nhóm 3",
     ten: "UniRent",
@@ -590,13 +556,12 @@ window.PROJECTS = [
     anhNho: "img/a44-nho.jpg",
     video: "",
     phu: "Góc cho thuê thiết bị và đạo cụ",
-    tomTat: "UniRent cho sinh viên UEF thuê ngắn hạn máy tính Casio, clicker, tripod, micro và đạo cụ sự kiện ngay tại trường. Quy trình mượn trả rõ ràng giúp tiết kiệm chi phí, còn việc dùng chung thiết bị góp phần giảm lãng phí.",
-    vanDe: "Sinh viên và câu lạc bộ thường cần thiết bị trong thời gian ngắn nhưng mua mới tốn kém.",
-    noiBat: ["Thuê theo giờ hoặc theo ngày", "Kiểm tra tình trạng thiết bị khi mượn trả", "Đặt trước đạo cụ theo mùa lễ hội"],
-    en: {"phu": "A rental corner for equipment and props", "tomTat": "UniRent offers UEF students short-term rental of calculators, clickers, tripods, microphones and event props on campus. A clear borrow-and-return process saves money, and sharing equipment helps cut waste.", "vanDe": "Students and clubs often need equipment briefly, but buying new is costly.", "noiBat": ["Hourly or daily rental", "Condition checks at pick-up and return", "Seasonal props available to pre-order"]}
+    tomTat: "UniRent là dự án xây dựng dịch vụ cho thuê thiết bị học tập ngắn hạn dành cho sinh viên UEF, giúp giải quyết nhu cầu sử dụng dụng cụ học tập, thuyết trình, làm bài tập và các chương trình sự kiện văn hoá ngay tại trường. Hệ thống cung cấp các thiết bị thiết yếu phục vụ cho việc học tập và các chương trình văn hoá văn nghệ của trường. Thông qua quy trình mượn trả chuẩn hóa và kiểm tra tình trạng thiết bị rõ ràng, dự án giúp sinh viên dễ dàng tiếp cận dụng cụ cần thiết mà không phải tốn chi phí mua mới đắt đỏ. Hệ thống tích hợp cơ chế theo dõi và quản lý tài sản minh bạch nhằm tối ưu hóa quy trình vận hành cũng như đảm bảo tính an tâm cho người dùng.",
+    en: {"phu": "A rental corner for equipment and props", "tomTat": "UniRent offers UEF students short-term rental of calculators, clickers, tripods, microphones and event props on campus. A clear borrow-and-return process saves money, and sharing equipment helps cut waste."}
   },
   {
     id: "a45",
+    hocKy: "1A",
     lop: "A45",
     nhom: "Nhóm 6",
     ten: "Campus 24H",
@@ -606,13 +571,12 @@ window.PROJECTS = [
     anhNho: "img/a45-nho.jpg",
     video: "",
     phu: "Cùng học, cùng làm, cùng gìn giữ bản sắc Việt",
-    tomTat: "Campus 24H kết nối sinh viên, nhà trường và doanh nghiệp. Các vấn đề thực tế được thiết kế thành thử thách mang chất liệu văn hóa truyền thống, để sinh viên vận dụng kiến thức, rèn kỹ năng và tạo ra giải pháp có tính ứng dụng.",
-    vanDe: "Sinh viên thiếu cơ hội giải quyết vấn đề thực tế thông qua sáng tạo gắn với văn hóa Việt.",
-    noiBat: ["Thử thách từ vấn đề thực tế", "Kết nối liên ngành", "87% trong 54 người khảo sát đánh giá phù hợp với sinh viên"],
-    en: {"phu": "Learn, work and keep Vietnamese identity together", "tomTat": "Campus 24H connects students, the university and businesses. Real problems become challenges built on traditional culture, so students can apply knowledge, practise skills and create workable solutions.", "vanDe": "Students lack chances to solve real problems through creativity rooted in Vietnamese culture.", "noiBat": ["Challenges based on real problems", "Cross-major connections", "87% of 54 respondents found it suitable for students"]}
+    tomTat: "Nền tảng cùng học, cùng làm, cùng giữ gìn bản sắc Việt được xây dựng nhằm kết nối sinh viên với môi trường đại học, đồng thời giải quyết tình trạng thiếu cơ hội tham gia xử lý các vấn đề thực tế thông qua những hoạt động sáng tạo gắn với văn hóa Việt Nam. Dự án phát triển một hệ sinh thái kết nối sinh viên, nhà trường và doanh nghiệp, trong đó các vấn đề được tiếp nhận, thiết kế thành thử thách gắn với chất liệu văn hóa truyền thống và phát triển thành những giải pháp có tính ứng dụng. Thông qua quá trình tham gia thử thách, sinh viên có cơ hội vận dụng kiến thức, rèn luyện kỹ năng mềm, tư duy sáng tạo và khám phá các giá trị văn hóa dân tộc theo cách gần gũi với đời sống hiện đại. Kết quả khảo sát của nhóm ghi nhận 87% người tham gia đánh giá CAMPUS 24H phù hợp với sinh viên, cho thấy tiềm năng triển khai và phát triển của mô hình. Qua đó, dự án hướng đến xây dựng môi trường học tập thực tiễn, thúc đẩy giáo dục chất lượng, phát triển năng lực nghề nghiệp và mở rộng cơ hội tham gia cho sinh viên, đồng thời đóng góp vào các mục tiêu phát triển bền vững SDG 4 – Giáo dục có chất lượng, SDG 8 – Việc làm tốt và tăng trưởng kinh tế, SDG 10 – Giảm bất bình đẳng.",
+    en: {"phu": "Learn, work and keep Vietnamese identity together", "tomTat": "Campus 24H connects students, the university and businesses. Real problems become challenges built on traditional culture, so students can apply knowledge, practise skills and create workable solutions."}
   },
   {
     id: "a46",
+    hocKy: "1A",
     lop: "A46",
     nhom: "Nhóm 2",
     ten: "EduVision",
@@ -623,12 +587,11 @@ window.PROJECTS = [
     video: "",
     phu: "Nền tảng học tập dành cho sinh viên UEF",
     tomTat: "EduVision tập hợp học liệu đã kiểm duyệt theo khoa, ngành, môn và chương. Sinh viên xem video, đọc tài liệu, ôn tập với hỗ trợ AI, còn hệ thống lưu lịch sử học để đề xuất nội dung tiếp theo phù hợp với từng người.",
-    vanDe: "Học liệu phân tán, khó tìm đúng môn và chưa được kiểm chứng.",
-    noiBat: ["Tìm học liệu theo khoa, môn, chương", "Tài liệu được kiểm duyệt", "AI hỗ trợ và đề xuất lộ trình học"],
-    en: {"phu": "A learning platform for UEF students", "tomTat": "EduVision organises reviewed learning materials by faculty, major, course and chapter. Students watch videos, read documents and revise with AI support, while the system saves their history and suggests what to study next.", "vanDe": "Learning materials are scattered, hard to match to a course and unverified.", "noiBat": ["Search by faculty, course and chapter", "Reviewed materials", "AI support and study suggestions"]}
+    en: {"phu": "A learning platform for UEF students", "tomTat": "EduVision organises reviewed learning materials by faculty, major, course and chapter. Students watch videos, read documents and revise with AI support, while the system saves their history and suggests what to study next."}
   },
   {
     id: "a47",
+    hocKy: "1A",
     lop: "A47",
     nhom: "Nhóm 6",
     ten: "UEF InnoConnect",
@@ -638,13 +601,12 @@ window.PROJECTS = [
     anhNho: "img/a47-nho.jpg",
     video: "",
     phu: "Nền tảng kết nối học tập và hướng nghiệp",
-    tomTat: "UEF InnoConnect ghép nhóm đồ án liên ngành bằng thuật toán, dựa trên kỹ năng bổ trợ và thời khóa biểu. Trạm gặp gỡ InnoHub với bộ thẻ mở lời giúp các bạn bớt ngại, còn đánh giá chéo tạo nên hồ sơ năng lực để kết nối với doanh nghiệp.",
-    vanDe: "Sinh viên khó tìm bạn cùng nhóm phù hợp và hay gặp cảnh nhóm bỏ dở giữa chừng.",
-    noiBat: ["Ghép nhóm thông minh theo kỹ năng, lịch học", "Trạm gặp gỡ InnoHub và thẻ mở lời", "Đánh giá chéo năng lực minh bạch"],
-    en: {"phu": "A platform for study and career connections", "tomTat": "UEF InnoConnect forms cross-major project teams by algorithm, using complementary skills and timetables. The InnoHub meeting corner with icebreaker cards eases first contact, and peer review builds a skills profile that connects students with companies.", "vanDe": "Students struggle to find suitable teammates and often see groups fall apart midway.", "noiBat": ["Smart matching by skills and schedule", "InnoHub corner with icebreaker cards", "Transparent peer review"]}
+    tomTat: "Dự án “Nền tảng kết nối học thuật và hướng nghiệp trực tiếp - trực tuyến – UEF Innoconnect” được xây dựng nhằm tối ưu hóa việc phân bổ đội ngũ đồ án liên ngành, giúp sinh viên dễ dàng tìm kiếm cộng sự có kỹ năng bổ trợ và thời khóa biểu tương thích, đồng thời giải quyết triệt để đùn đẩy trách nhiệm, bỏ rơi bài tập và tâm lý e ngại khi làm việc nhóm với người lạ. Với các giải pháp cốt lõi gồm thuật toán ghép nhóm AI tối ưu ràng buộc, trạm gặp gỡ thực tế InnoHub với bộ thẻ mở lời và hệ thống đánh giá chéo năng lực minh bạch, nền tảng tạo môi trường học tập cộng tác năng động, kỷ luật và gắn kết bền chặt. Giải pháp góp phần thúc đẩy giáo dục chất lượng, nâng cao kỹ năng làm việc thực chiến và mở rộng cơ hội việc làm đến các mục tiêu phát triển bền vững SDG 4 và SDG 9. Qua đó, dự án hướng tới mục tiêu giảm e ngại trong các đồ án học phần từ 76% xuống dưới 30%, đồng thời đồng hành cùng sinh viên UEF xây dựng hồ sơ năng lực có kiểm chứng để kết nối trực tiếp với các doanh nghiệp đối tác trong môi trường đại học.",
+    en: {"phu": "A platform for study and career connections", "tomTat": "UEF InnoConnect forms cross-major project teams by algorithm, using complementary skills and timetables. The InnoHub meeting corner with icebreaker cards eases first contact, and peer review builds a skills profile that connects students with companies."}
   },
   {
     id: "a48",
+    hocKy: "1A",
     lop: "A48",
     nhom: "Nhóm 1",
     ten: "Tài tử GenZ",
@@ -654,13 +616,12 @@ window.PROJECTS = [
     anhNho: "img/a48-nho.jpg",
     video: "",
     phu: "Đánh thức di sản, kết nối thế hệ",
-    tomTat: "Tài tử GenZ đưa Đờn ca tài tử Nam Bộ đến gần hơn với sinh viên và Gen Z. Dự án kết hợp ba hướng: video ngắn giới thiệu nhạc cụ, nghệ nhân và câu chuyện di sản; workshop để giao lưu, trải nghiệm trực tiếp; và thư viện số lưu trữ tư liệu văn hóa. Nội dung dựa trên tư liệu được kiểm chứng, giúp người trẻ hiểu di sản và nâng cao ý thức bảo tồn.",
-    vanDe: "Đờn ca tài tử còn khó tiếp cận với một bộ phận người trẻ, trong khi họ cần nội dung dễ hiểu, sinh động và có trải nghiệm thực tế.",
-    noiBat: ["Video ngắn phù hợp với thói quen xem của Gen Z", "Kết hợp nội dung số với workshop thực tế", "Định hướng xây dựng thư viện số về di sản", "Triển khai trong bốn tháng, từ chuẩn bị tư liệu đến đo lường KPI"],
-    en: {"phu": "Awakening heritage, connecting generations", "tomTat": "Tài tử GenZ brings Đờn ca tài tử, the traditional chamber music of Southern Vietnam, closer to students and Gen Z. The project combines three approaches: short videos introducing instruments, artists and heritage stories; workshops for exchange and hands-on experience; and a digital library that preserves cultural materials. Built on verified sources, the content helps young people understand this heritage and care about preserving it.", "vanDe": "Đờn ca tài tử remains hard to access for some young people, who need content that is easy to understand, lively and hands-on.", "noiBat": ["Short videos suited to Gen Z viewing habits", "Digital content combined with in-person workshops", "A planned digital library of heritage materials", "A four-month rollout, from gathering materials to measuring KPIs"]}
+    tomTat: "Gen Z ít hiểu biết và trải nghiệm đờn ca tài tử Nam Bộ. Cần truyền tinh thần văn hóa dân tộc cho gen Z tiếp tục phát huy.",
+    en: {"phu": "Awakening heritage, connecting generations", "tomTat": "Tài tử GenZ brings Đờn ca tài tử, the traditional chamber music of Southern Vietnam, closer to students and Gen Z. The project combines three approaches: short videos introducing instruments, artists and heritage stories; workshops for exchange and hands-on experience; and a digital library that preserves cultural materials. Built on verified sources, the content helps young people understand this heritage and care about preserving it."}
   },
   {
     id: "a49",
+    hocKy: "1A",
     lop: "A49",
     nhom: "Nhóm 1",
     ten: "Đèn Xưa Sáng Mới",
@@ -670,13 +631,12 @@ window.PROJECTS = [
     anhNho: "img/a49-nho.jpg",
     video: "",
     phu: "Bộ kit làm lồng đèn từ làng nghề Phú Bình",
-    tomTat: "Đèn Xưa Sáng Mới là bộ DIY giúp người dùng tự lắp ráp, trang trí chiếc lồng đèn mang dấu ấn cá nhân. Dự án kết hợp workshop cùng nghệ nhân và mã QR kể lịch sử, quy trình chế tác, để nghề xưa có thêm sức sống mới.",
-    vanDe: "Nghề làm lồng đèn Phú Bình cần cách mới để đến gần giới trẻ.",
-    noiBat: ["Tự lắp ráp và trang trí lồng đèn", "Workshop cùng nghệ nhân Phú Bình", "Mã QR kể lịch sử làng nghề"],
-    en: {"phu": "A lantern-making kit from Phú Bình craft village", "tomTat": "Đèn Xưa Sáng Mới is a DIY kit for assembling and decorating a lantern with a personal touch. Workshops with artisans and QR codes on the village’s history and process give an old craft new life.", "vanDe": "Phú Bình lantern making needs new ways to reach young people.", "noiBat": ["Assemble and decorate your own lantern", "Workshops with Phú Bình artisans", "QR codes on the village’s history"]}
+    tomTat: "Đèn Xưa Sáng Mới là bộ kit DIY lấy cảm hứng từ làng nghề làm lồng đèn truyền thống Phú Bình, cho phép người dùng tự tay lắp ráp và trang trí những chiếc lồng đèn mang dấu ấn cá nhân. Dự án kết hợp nghệ thuật thủ công với trải nghiệm tương tác hiện đại thông qua workshop cùng nghệ nhân và mã QR cung cấp thông tin về lịch sử, quy trình chế tác của làng nghề. Qua đó, sản phẩm không chỉ mang đến hoạt động sáng tạo hấp dẫn cho giới trẻ mà còn góp phần quảng bá, bảo tồn và lan tỏa giá trị văn hóa truyền thống Phú Bình theo cách gần gũi và phù hợp với đời sống hiện đại.",
+    en: {"phu": "A lantern-making kit from Phú Bình craft village", "tomTat": "Đèn Xưa Sáng Mới is a DIY kit for assembling and decorating a lantern with a personal touch. Workshops with artisans and QR codes on the village’s history and process give an old craft new life."}
   },
   {
     id: "a50",
+    hocKy: "1A",
     lop: "A50",
     nhom: "Nhóm 3",
     ten: "Moni",
@@ -686,13 +646,12 @@ window.PROJECTS = [
     anhNho: "img/a50-nho.jpg",
     video: "",
     phu: "Robot mini hướng dẫn viên du lịch",
-    tomTat: "Moni là robot nhỏ gọn đi cùng du khách tự túc. Robot nhận biết vị trí bằng GPS để thuyết minh từng điểm di tích, trò chuyện hai chiều bằng giọng nói với AI, hỗ trợ 10 ngôn ngữ, kèm cập nhật thời tiết và nhắc lịch trình.",
-    vanDe: "Bảng thông tin tại di tích chủ yếu bằng tiếng Việt hoặc tiếng Anh tóm tắt, gây rào cản cho du khách.",
-    noiBat: ["Hỗ trợ 10 ngôn ngữ", "4 nút bấm đơn giản và trò chuyện bằng giọng nói", "Nặng dưới 1 kg, có thể mua hoặc thuê"],
-    en: {"phu": "A mini robot tour guide", "tomTat": "Moni is a compact robot companion for independent travellers. It uses GPS to explain each site, holds two-way voice conversations with AI and supports 10 languages, with weather updates and schedule reminders.", "vanDe": "Signs at heritage sites are mostly in Vietnamese or brief English, a barrier for visitors.", "noiBat": ["Supports 10 languages", "4 simple buttons plus voice chat", "Under 1 kg, to buy or rent"]}
+    tomTat: "Du khách quốc tế và nội địa khi tham quan các di tích lịch sử, bảo tàng và làng nghề tại Việt Nam thường gặp rào cản lớn trong việc tiếp cận và thấu hiểu giá trị văn hóa. Các bảng thông tin cố định tại điểm tham quan phần lớn chỉ có tiếng Việt hoặc bản tóm tắt tiếng Anh, kết hợp với việc chi phí thuê hướng dẫn viên truyền thống đắt đỏ và thiếu trải nghiệm đa phương tiện khiến du khách gặp nhiều khó khăn. Giải pháp \"Moni – Robot mini hướng dẫn viên du lịch\" giúp du khách tự túc dễ dàng tiếp cận thông tin di sản bằng chính ngôn ngữ mẹ đẻ một cách chủ động, nhỏ gọn với chi phí hợp lý nhằm khắc phục rào cản ngôn ngữ và sự gò bó về thời gian. Khi sử dụng thiết bị, du khách có thể dễ dàng tương tác thông qua 4 nút bấm vật lý hoặc trò chuyện hai chiều bằng giọng nói với AI. Robot hỗ trợ 10 ngôn ngữ phổ biến và sử dụng GPS kết hợp mô hình RAG với dữ liệu đám mây để tự động nhận diện vị trí, thuyết minh chính xác theo từng điểm di tích, đồng thời tích hợp thêm các tính năng hữu ích như cập nhật thời tiết trực quan, nhắc nhở lịch trình thông minh và robot có thể tùy chọn theo phong cách cá nhân.",
+    en: {"phu": "A mini robot tour guide", "tomTat": "Moni is a compact robot companion for independent travellers. It uses GPS to explain each site, holds two-way voice conversations with AI and supports 10 languages, with weather updates and schedule reminders."}
   },
   {
     id: "a52",
+    hocKy: "1A",
     lop: "A52",
     nhom: "Nhóm 4",
     ten: "Pháp Lam",
@@ -702,13 +661,12 @@ window.PROJECTS = [
     anhNho: "img/a52-nho.jpg",
     video: "",
     phu: "Kinh kỳ tân sắc",
-    tomTat: "Dự án làm mới trang sức Pháp Lam Huế: giữ tông men và họa tiết cung đình triều Nguyễn, nhưng tinh giản thành đường nét hình học để đeo hằng ngày. Khách xem lookbook 3D, đeo thử bằng bộ lọc AR và xem video kể quy trình chế tác.",
-    vanDe: "Trang sức Pháp Lam Huế có giá trị cao nhưng khó tiếp cận khách hàng trẻ.",
-    noiBat: ["Mặt dây chuyền, khuyên tai, trâm cài", "Đeo thử bằng bộ lọc AR", "Lookbook 3D và video kể chuyện"],
-    en: {"phu": "New colours of the imperial capital", "tomTat": "This project renews Huế’s Pháp Lam jewellery, keeping the enamel tones and Nguyễn court motifs but simplifying them into geometric lines for daily wear. Customers browse a 3D lookbook, try pieces on with an AR filter and watch videos of how they are made.", "vanDe": "Huế’s Pháp Lam enamel jewellery is highly valued but struggles to reach young customers.", "noiBat": ["Pendants, earrings and hairpins", "AR try-on filter", "3D lookbook and storytelling videos"]}
+    tomTat: "Trang sức Pháp Lam Huế có giá trị lịch sử và nghệ thuật cao nhưng gặp rào cản lớn khi tiếp cận nhóm khách hàng trẻ phân khúc trung - cao cấp. PHÁP LAM - KINH KỲ TÂN SẮC Phát triển hệ sinh thái trang sức di sản Pháp Lam ứng dụng Công nghệ 3D và Trải nghiệm tiếp thị số, hiện đại hóa hoa văn: Giữ nguyên các tông màu men nguyên bản (như xanh ngọc, đỏ lam, hoàng kim) và dấu ấn họa tiết biểu tượng cung đình Triều Nguyễn (mây, sóng nước, hoa văn cách điệu), tinh giản thành các đường nét hình học phù hợp cho trang sức đeo hằng ngày (mặt dây chuyền, khuyên tai, trâm cài). Số hóa Trải nghiệm & Tiếp thị Số:\n• Digital Lookbook 3D: Xây dựng lookbook số trình diễn trang sức sinh động trên TikTok/Instagram.\n• AR Try-On Filter: Phát triển bộ lọc thực tế ảo AR cho phép người dùng \"đeo thử\" trang sức ảo trên điện thoại để hình dung phom dáng, màu men trước khi mua từ xa.\n• Video Storytelling: Sản xuất chuỗi video ngắn kể câu chuyện di sản và quy trình nung 12-15 bước nhằm tăng giá trị cảm nhận.",
+    en: {"phu": "New colours of the imperial capital", "tomTat": "This project renews Huế’s Pháp Lam jewellery, keeping the enamel tones and Nguyễn court motifs but simplifying them into geometric lines for daily wear. Customers browse a 3D lookbook, try pieces on with an AR filter and watch videos of how they are made."}
   },
   {
     id: "a53",
+    hocKy: "1A",
     lop: "A53",
     nhom: "Nhóm 6",
     ten: "Thám Văn",
@@ -718,13 +676,12 @@ window.PROJECTS = [
     anhNho: "img/a53-nho.jpg",
     video: "",
     phu: "Chạm để hiểu di sản Việt",
-    tomTat: "Thám Văn biến những điều bắt gặp nhưng không biết thành hành trình khám phá. Người dùng chụp ảnh để nhận diện kiến trúc, hoa văn, hiện vật và đọc câu chuyện phía sau. Bản đồ gợi ý địa điểm gần đó, kèm thử thách và huy hiệu.",
-    vanDe: "Người trẻ thường bắt gặp công trình, hoa văn văn hóa nhưng khó nhận diện và hiểu ý nghĩa.",
-    noiBat: ["Nhận diện văn hóa qua một bức ảnh", "Gợi ý địa điểm văn hóa gần bạn", "Giao diện tiếng Việt, Anh và Trung"],
-    en: {"phu": "Touch to understand Vietnamese heritage", "tomTat": "Thám Văn turns things you see but do not recognise into a journey of discovery. Users take a photo to identify architecture, motifs and artefacts and read the story behind them. A map suggests nearby places, with challenges and badges.", "vanDe": "Young people often see cultural buildings and motifs but cannot identify or understand them.", "noiBat": ["Identify culture from one photo", "Suggestions for cultural places nearby", "Interface in Vietnamese, English and Chinese"]}
+    tomTat: "THÁM VĂN – Chạm để hiểu di sản Việt là ứng dụng khám phá văn hóa và nghệ thuật Việt Nam, dành cho giới trẻ, người yêu văn hóa và du khách trong nước, quốc tế biến những điều “bắt gặp nhưng không biết” thành một hành trình khám phá đầy thú vị. Ứng dụng giúp người dùng nhận diện các công trình kiến trúc, hoa văn, hiện vật và chi tiết văn hóa chỉ qua một bức ảnh, đồng thời tìm hiểu ý nghĩa, câu chuyện lịch sử và những giá trị ẩn sau mỗi hình ảnh. Thông qua bản đồ tương tác, ứng dụng gợi ý địa điểm văn hóa gần đó, gửi thông báo khi người dùng đến trong phạm vi đã chọn và kết hợp các thử thách, huy hiệu, hành trình khám phá để khuyến khích trải nghiệm thực tế. Với giao diện hỗ trợ tiếng Việt, tiếng Anh và tiếng Trung, THÁM VĂN mang đến cách khám phá di sản chủ động, trực quan và thú vị hơn, biến những điều bắt gặp trên đường phố thành cơ hội tìm hiểu văn hóa Việt Nam.",
+    en: {"phu": "Touch to understand Vietnamese heritage", "tomTat": "Thám Văn turns things you see but do not recognise into a journey of discovery. Users take a photo to identify architecture, motifs and artefacts and read the story behind them. A map suggests nearby places, with challenges and badges."}
   },
   {
     id: "a54",
+    hocKy: "1A",
     lop: "A54",
     nhom: "Nhóm 2",
     ten: "Gốm Việt - Trạm tương lai",
@@ -734,13 +691,12 @@ window.PROJECTS = [
     anhNho: "img/a54-nho.jpg",
     video: "",
     phu: "Trải nghiệm sáng tạo, lưu giữ kỷ niệm, lan tỏa giá trị",
-    tomTat: "Dự án là trạm làm gốm tự phục vụ có màn hình cảm ứng tích hợp AI. Khách chọn mẫu và kích thước, thanh toán, nhận đất sét từ máy như máy bán hàng tự động, rồi quét mã QR xem nghệ nhân hướng dẫn và tự tạo hình sản phẩm.",
-    vanDe: "Người trẻ khó tiếp cận nghề gốm vì trải nghiệm thường chỉ có tại làng nghề.",
-    noiBat: ["Máy tự động nhả đất sét sau khi thanh toán", "Video hướng dẫn từ nghệ nhân", "Trạm linh hoạt, đặt được ở nhiều nơi"],
-    en: {"phu": "Create, keep memories, share values", "tomTat": "This is a self-service pottery station with an AI touchscreen. Guests pick a design and size, pay, receive clay from the machine like a vending machine, then scan a QR code to follow an artisan’s guide and shape their own piece.", "vanDe": "Young people have little access to pottery because experiences are mostly limited to craft villages.", "noiBat": ["Clay dispensed automatically after payment", "Video guidance from artisans", "A flexible station for many locations"]}
+    tomTat: "Dự án là hệ thống máy tích hợp AI có màn hình cảm ứng, cho phép khách hàng lựa chọn mẫu mã, kích thước sản phẩm và quét mã QR để xem hướng dẫn làm gốm từ nghệ nhân. Sau khi hoàn tất thanh toán, máy sẽ tự động nhả ra một khối đất sét tương tự cơ chế của máy bán hàng tự động. Khách hàng nhận đất sét và di chuyển đến khu vực trải nghiệm để bắt đầu tạo hình sản phẩm theo ý thích. Qua đó, khách hàng có thể tự tay sáng tạo những sản phẩm mang dấu ấn riêng một cách dễ dàng và thú vị. Dự án không chỉ mang đến trải nghiệm mới mẻ mà còn góp phần gìn giữ và lan tỏa giá trị văn hóa gốm Việt",
+    en: {"phu": "Create, keep memories, share values", "tomTat": "This is a self-service pottery station with an AI touchscreen. Guests pick a design and size, pay, receive clay from the machine like a vending machine, then scan a QR code to follow an artisan’s guide and shape their own piece."}
   },
   {
     id: "a55",
+    hocKy: "1A",
     lop: "A55",
     nhom: "Nhóm 1",
     ten: "Việt Phục",
@@ -750,13 +706,12 @@ window.PROJECTS = [
     anhNho: "img/a55-nho.jpg",
     video: "",
     phu: "Tra cứu, kiểm chứng và trải nghiệm trang phục lịch sử",
-    tomTat: "Việt Phục số hóa và hệ thống hóa tư liệu trang phục lịch sử theo từng triều đại, kèm nguồn tham khảo và nhãn độ tin cậy do chuyên gia thẩm định. Người dùng tải ảnh để AI đối chiếu với tư liệu, rồi mặc thử bằng AR.",
-    vanDe: "Tư liệu về trang phục lịch sử phân tán, khó kiểm chứng.",
-    noiBat: ["Thư viện sắp xếp theo triều đại", "Nhãn độ tin cậy cho từng tư liệu", "AI đối chiếu ảnh và AR mặc thử"],
-    en: {"phu": "Look up, verify and experience historical dress", "tomTat": "Việt Phục digitises and organises historical dress by dynasty, with references and reliability labels reviewed by experts. Users upload a photo for AI to compare with the records, then try outfits on in AR.", "vanDe": "Sources on historical dress are scattered and hard to verify.", "noiBat": ["A library organised by dynasty", "Reliability labels on every source", "AI photo comparison and AR try-on"]}
+    tomTat: "Dự án VIỆT PHỤC là nền tảng số hóa và hệ thống hóa tư liệu trang phục lịch sử Việt Nam, giúp người trẻ tìm hiểu cổ phục thay vì tra cứu rời rạc từ nhiều nguồn. Dự án gồm thư viện dữ liệu theo triều đại, kèm nguồn tham khảo và nhãn độ tin cậy, do chuyên gia thẩm định. Người dùng có thể tra cứu trang phục, tải ảnh lên để AI đối chiếu với tư liệu lịch sử, rồi mặc thử bằng công nghệ AR. Qua đó, dự án góp phần giúp người dùng hiểu đúng về trang phục lịch sử, bảo tồn và lan tỏa giá trị văn hóa dân tộc.",
+    en: {"phu": "Look up, verify and experience historical dress", "tomTat": "Việt Phục digitises and organises historical dress by dynasty, with references and reliability labels reviewed by experts. Users upload a photo for AI to compare with the records, then try outfits on in AR."}
   },
   {
     id: "a56",
+    hocKy: "1A",
     lop: "A56",
     nhom: "Nhóm 4",
     ten: "Heritage Quest RPG",
@@ -766,13 +721,12 @@ window.PROJECTS = [
     anhNho: "",
     video: "",
     phu: "Game nhập vai 3D kết nối di tích thật",
-    tomTat: "Heritage Quest RPG là game phiêu lưu 3D miễn phí trên điện thoại. Người chơi khám phá thế giới lấy cảm hứng từ lịch sử, rồi đến di tích thật quét mã QR để mở khóa cổ phục độc bản và cốt truyện ẩn, nối trò chơi với du lịch di sản.",
-    vanDe: "Dữ liệu di sản số còn thiếu, người trẻ ít có game hay về văn hóa Việt.",
-    noiBat: ["Quét QR tại di tích để mở nội dung ẩn", "Miễn phí và không quảng cáo", "Kho dữ liệu 3D dùng chung cho studio game"],
-    en: {"phu": "A 3D role-playing game linked to real heritage sites", "tomTat": "Heritage Quest RPG is a free 3D mobile adventure game. Players explore a world inspired by history, then visit real heritage sites and scan QR codes to unlock unique costumes and hidden storylines, linking play with heritage travel.", "vanDe": "Digital heritage data is lacking and young people have few good games about Vietnamese culture.", "noiBat": ["Scan QR codes on site to unlock hidden content", "Free with no ads", "A shared 3D library for game studios"]}
+    tomTat: "Dự án Heritage Quest RPG là hệ sinh thái game nhập vai phiêu lưu 3D trên thiết bị di động kết hợp công nghệ tương tác thực địa O2O (Online-to-Offline), giải quyết triệt để bài toán thiếu hụt dữ liệu di sản số và mang lại trải nghiệm giải trí hoàn toàn miễn phí 100%, \"sạch\" quảng cáo cho thế hệ trẻ (Gen Z & Gen Alpha). Thông qua đồ họa sắc nét được thẩm định chính xác 100% lịch sử và cơ chế quét mã QR tại các di tích thực tế để mở khóa cổ phục độc bản cùng cốt truyện ẩn, dự án không chỉ truyền cảm hứng học tập văn hóa mà còn hỗ trợ các studio game tối ưu chi phí nhờ Kho dữ liệu 3D dùng chung, góp phần thúc đẩy kinh tế du lịch di sản bền vững và lan tỏa tự hào dân tộc.",
+    en: {"phu": "A 3D role-playing game linked to real heritage sites", "tomTat": "Heritage Quest RPG is a free 3D mobile adventure game. Players explore a world inspired by history, then visit real heritage sites and scan QR codes to unlock unique costumes and hidden storylines, linking play with heritage travel."}
   },
   {
     id: "a57",
+    hocKy: "1A",
     lop: "A57",
     nhom: "Nhóm 2",
     ten: "Chạm Vào Nét Việt",
@@ -782,13 +736,12 @@ window.PROJECTS = [
     anhNho: "",
     video: "",
     phu: "Đánh thức trò chơi dân gian",
-    tomTat: "Đây là game online phiêu lưu kết hợp kể chuyện, đưa người chơi qua làng quê, miền sông nước và vùng cao nguyên. Các mini-game mô phỏng ô ăn quan, kéo co, bịt mắt bắt dê, nhảy dây; mỗi thử thách mang về một Mảnh Ký Ức Việt để mở vùng đất mới.",
-    vanDe: "Trò chơi dân gian ngày càng vắng bóng trong đời sống người trẻ.",
-    noiBat: ["Ba vùng đất văn hóa để khám phá", "Mini-game từ trò chơi dân gian", "Chơi một mình hoặc theo nhóm"],
-    en: {"phu": "Reawakening folk games", "tomTat": "This online adventure game with storytelling leads players through the countryside, river region and highlands. Mini-games recreate ô ăn quan, tug of war, blind man’s buff and skipping; each challenge earns a Vietnamese Memory Piece that unlocks new lands.", "vanDe": "Folk games are fading from young people’s lives.", "noiBat": ["Three cultural lands to explore", "Mini-games based on folk games", "Play solo or in groups"]}
+    tomTat: "“Chạm Vào Nét Việt – Đánh Thức Tuổi Thơ” là một tựa game online phiêu lưu kết hợp kể chuyện tương tác, mang đến cho người chơi hành trình nhập vai khám phá các vùng đất văn hóa đặc trưng như “Tuổi thơ làng quê”, “Miền sông nước” và “Vùng cao nguyên”. Trải nghiệm văn hóa Việt được tái hiện sinh động thông qua các mini-game tương tác mô phỏng những trò chơi dân gian quen thuộc như ô ăn quan, kéo co, bịt mắt bắt dê hay nhảy dây. Hoàn thành mỗi thử thách, người chơi sẽ thu thập các “Mảnh Ký Ức Việt” để mở khóa thêm nhân vật, vùng đất và cốt truyện mới. Bên cạnh trải nghiệm cá nhân, game còn đề cao tinh thần cộng đồng thông qua chế độ chơi nhiều người, đồng thời hướng tới việc mở rộng kết nối thực tế với các sự kiện offline và workshop trong tương lai.",
+    en: {"phu": "Reawakening folk games", "tomTat": "This online adventure game with storytelling leads players through the countryside, river region and highlands. Mini-games recreate ô ăn quan, tug of war, blind man’s buff and skipping; each challenge earns a Vietnamese Memory Piece that unlocks new lands."}
   },
   {
     id: "a58",
+    hocKy: "1A",
     lop: "A58",
     nhom: "Nhóm 3",
     ten: "Vương Triều Cuối",
@@ -798,13 +751,12 @@ window.PROJECTS = [
     anhNho: "img/a58-nho.jpg",
     video: "",
     phu: "Game nhập vai về triều đại cuối cùng của Việt Nam",
-    tomTat: "Vương Triều Cuối đưa người chơi vào hai chương, trước và sau khi vị vua cuối cùng của Việt Nam đăng quang. Qua nhiệm vụ, lựa chọn phân nhánh và các nhân vật cùng thời, người chơi tìm hiểu sự kiện, lễ nghi và cách đối nhân xử thế xưa.",
-    vanDe: "Còn thiếu game lịch sử, văn hóa Việt có đồ họa hiện đại và lối chơi cuốn hút.",
-    noiBat: ["Hai chương theo dòng lịch sử", "Cốt truyện phân nhánh theo lựa chọn", "Cơ chế Dấu Vết Việt thu thập manh mối"],
-    en: {"phu": "A role-playing game about Vietnam’s last dynasty", "tomTat": "Vương Triều Cuối takes players through two chapters, before and after the enthronement of Vietnam’s last king. Through missions, branching choices and figures of the era, players learn about events, rituals and manners of the past.", "vanDe": "There are few games on Vietnamese history with modern graphics and engaging play.", "noiBat": ["Two chapters following history", "A storyline that branches with your choices", "A clue-collecting mechanic called Dấu Vết Việt"]}
+    tomTat: "Dự án là sản phẩm game nhập vai với bổi cảnh được chia làm 2 chương, từ trước khi đăng quan và sau khi đăng quan của vị vua cuối cùng của phong kiến Việt Nam. Dự án mong muốn mang lại cho người chơi những kiến thức lịch sử được tái hiện sinh động trong game cùng những nhiệm vụ và các nhân vật lịch sử cùng thời. Vương triều cuối sẽ mang đến trải nghiệm thú vị khiến người chơi hiểu hơn về đạo lý ông cha, các khung cảnh văn hóa xưa, đối nhân xử thế người xưa và các sự kiện được tái hiện chân thực qua thực hiện các nhiệm vụ trong game.",
+    en: {"phu": "A role-playing game about Vietnam’s last dynasty", "tomTat": "Vương Triều Cuối takes players through two chapters, before and after the enthronement of Vietnam’s last king. Through missions, branching choices and figures of the era, players learn about events, rituals and manners of the past."}
   },
   {
     id: "a59",
+    hocKy: "1A",
     lop: "A59",
     nhom: "Nhóm 3",
     ten: "Một Ngày Làm Người Bản Địa",
@@ -814,13 +766,12 @@ window.PROJECTS = [
     anhNho: "img/a59-nho.jpg",
     video: "",
     phu: "Tour trải nghiệm chân thực cùng người dân địa phương",
-    tomTat: "Dự án mời du khách sống như người địa phương trong một buổi: tham gia sinh hoạt, làm nghề truyền thống, giao lưu với người dân và tự tay làm món lưu niệm. Hoạt động được chọn theo sở thích, thời gian và ngân sách, tạo thêm thu nhập cho cộng đồng.",
-    vanDe: "Du lịch truyền thống thiên về tham quan thụ động, du khách khó hiểu sâu văn hóa địa phương.",
-    noiBat: ["Trải nghiệm 2–4 giờ cùng người bản địa", "Cá nhân hóa theo sở thích và ngân sách", "Tự tay làm quà lưu niệm"],
-    en: {"phu": "An authentic tour with local people", "tomTat": "The project invites visitors to live like locals for part of a day: joining daily activities, trying traditional crafts, meeting residents and making a souvenir. Activities fit each person’s interests, time and budget, and bring income to the community.", "vanDe": "Traditional tourism is mostly passive sightseeing, so visitors rarely understand local culture.", "noiBat": ["2–4 hours with local hosts", "Tailored to interests and budget", "Make your own souvenir"]}
+    tomTat: "Dự án \"Một Ngày Làm Người Bản Địa” là dự án du lịch trải nghiệm văn hóa, giúp du khách trực tiếp tham gia các hoạt động đời sống địa phương, giao lưu với người dân và khám phá văn hóa bản địa. Qua đó, dự án hướng đến việc mang lại trải nghiệm chân thực, góp phần gìn giữ bản sắc văn hóa và tạo thêm thu nhập cho cộng đồng.",
+    en: {"phu": "An authentic tour with local people", "tomTat": "The project invites visitors to live like locals for part of a day: joining daily activities, trying traditional crafts, meeting residents and making a souvenir. Activities fit each person’s interests, time and budget, and bring income to the community."}
   },
   {
     id: "a60",
+    hocKy: "1A",
     lop: "A60",
     nhom: "Nhóm 1",
     ten: "Sợi Kết Mỹ A",
@@ -830,9 +781,7 @@ window.PROJECTS = [
     anhNho: "",
     video: "",
     phu: "Công nghệ cho làng nghề dệt Lãnh Mỹ A, An Giang",
-    tomTat: "Sợi Kết Mỹ A dùng công nghệ để bảo tồn nghề dệt Lãnh Mỹ A ở An Giang. Mỗi sản phẩm có mã QR truy xuất nguồn gốc, kể chuyện nghệ nhân và quy trình làm ra; khách còn phối thử sản phẩm bằng AR trước khi mua.",
-    vanDe: "Làng nghề dệt cần cách mới để chứng minh nguồn gốc và mở rộng thị trường.",
-    noiBat: ["Mã QR truy xuất nguồn gốc", "Câu chuyện nghệ nhân trên từng sản phẩm", "Phối thử bằng AR trước khi mua"],
-    en: {"phu": "Technology for the Lãnh Mỹ A weaving village, An Giang", "tomTat": "Sợi Kết Mỹ A uses technology to preserve Lãnh Mỹ A weaving in An Giang. Each product has a QR code for tracing its origin, the artisan’s story and the making process; customers can also style items in AR before buying.", "vanDe": "The weaving village needs new ways to prove origin and widen its market.", "noiBat": ["QR codes to trace origin", "An artisan’s story with every product", "AR styling before you buy"]}
+    tomTat: "Sợi Kết Mỹ A là dự án ứng dụng công nghệ để bảo tồn và phát triển làng nghề dệt thổ cẩm Lãnh Mỹ A tại An Giang. Mỗi sản phẩm được gắn mã QR giúp khách hàng truy xuất nguồn gốc, tìm hiểu câu chuyện của nghệ nhân và quy trình sản xuất chính hãng. Dự án còn tích hợp công nghệ AR, cho phép người dùng trải nghiệm, phối thử sản phẩm trực tuyến trước khi mua. Bằng cách kết hợp giá trị truyền thống với chuyển đổi số, Sợi Kết Mỹ A góp phần quảng bá văn hóa bản địa, mở rộng thị trường tiêu thụ và tạo sinh kế bền vững cho cộng đồng làng nghề.",
+    en: {"phu": "Technology for the Lãnh Mỹ A weaving village, An Giang", "tomTat": "Sợi Kết Mỹ A uses technology to preserve Lãnh Mỹ A weaving in An Giang. Each product has a QR code for tracing its origin, the artisan’s story and the making process; customers can also style items in AR before buying."}
   }
 ];
