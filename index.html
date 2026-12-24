@@ -135,24 +135,25 @@ dialog{width:100vw;height:100%;max-width:none;max-height:none;border:0;padding:0
 dialog::backdrop{background:#062f2f}
 .tools{position:fixed;z-index:1;right:12px;top:12px;display:flex;gap:8px}
 .tools button{min-width:48px;height:48px;border:0;border-radius:8px;background:#fff;color:var(--teal);font-weight:800;padding:0 14px;box-shadow:0 2px 10px #0006}
+.zmsg{position:fixed;z-index:1;left:12px;top:12px;margin:0;background:#fff;color:var(--teal);border-radius:8px;padding:11px 14px;font-weight:600;font-size:15px}
 .pan{height:100%;overflow:auto;padding:72px 0 16px}
 .pan img{max-width:none;margin:auto}
 </style>
 <div class="bar" id="bar"></div>
 <footer><div class="in"><div><strong>InnoCulture, 24th Project Design Poster Show</strong><p id="ftInfo"></p></div><a id="ftFb" target="_blank" rel="noopener" data-t="fb">Facebook của trung tâm</a></div></footer>
 
-<dialog id="zoom" aria-label="Poster phóng to"><div class="tools"><button id="zo" aria-label="Thu nhỏ">−</button><button id="zi" aria-label="Phóng to">+</button><button id="zx" data-t="close">Đóng</button></div><div class="pan" id="pan" tabindex="0"><img id="zimg" alt=""></div></dialog>
+<dialog id="zoom" aria-label="Poster phóng to"><p class="zmsg" id="zmsg" role="status" data-t="hd" hidden>Đang tải ảnh nét…</p><div class="tools"><button id="zo" aria-label="Thu nhỏ">−</button><button id="zi" aria-label="Phóng to">+</button><button id="zx" data-t="close">Đóng</button></div><div class="pan" id="pan" tabindex="0"><img id="zimg" alt=""></div></dialog>
 
-<script src="config.js?v=202612241440"></script>
-<script src="projects.js?v=202612241440"></script>
+<script src="config.js?v=20261224144620"></script>
+<script src="projects.js?v=20261224144620"></script>
 <script>
 {
 const P=window.PROJECTS,$=i=>document.getElementById(i);
 const S=[,["Xóa nghèo","#e5243b"],["Không còn nạn đói","#8f6d1f"],["Sức khỏe và cuộc sống tốt","#3a7d2c"],["Giáo dục có chất lượng","#c5192d"],["Bình đẳng giới","#d9301a"],["Nước sạch và vệ sinh","#0f7f99"],["Năng lượng sạch với giá hợp lý","#8f6b00"],["Công việc tốt và tăng trưởng kinh tế","#a21942"],["Công nghiệp, sáng tạo và hạ tầng","#c24a12"],["Giảm bất bình đẳng","#dd1367"],["Đô thị và cộng đồng bền vững","#a86200"],["Tiêu thụ và sản xuất có trách nhiệm","#8a6215"],["Hành động về khí hậu","#3f7e44"],["Tài nguyên và môi trường biển","#0a78b5"],["Tài nguyên và môi trường trên đất liền","#357f1f"],["Hòa bình, công lý và thể chế vững mạnh","#00689d"],["Quan hệ đối tác vì các mục tiêu","#19486a"]];
 const SE=[,"No poverty","Zero hunger","Good health and well-being","Quality education","Gender equality","Clean water and sanitation","Affordable and clean energy","Decent work and economic growth","Industry, innovation and infrastructure","Reduced inequalities","Sustainable cities and communities","Responsible consumption and production","Climate action","Life below water","Life on land","Peace, justice and strong institutions","Partnerships for the goals"];
 const T={
-vi:{h:"Poster dự án sinh viên",intro:"Trưng bày poster dự án của sinh viên học phần Thiết kế dự án, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.",find:"Tìm theo tên dự án hoặc mã lớp",ph:"Ví dụ: A48",close:"Đóng",home:"Về trang đầu",filter:"Lọc theo mục tiêu phát triển bền vững",out:"Thu nhỏ",in:"Phóng to",all:"Tất cả",n:k=>k+" dự án",goal:" thuộc mục tiêu ",none:"Không tìm thấy dự án nào. Thử từ khóa khác hoặc chọn Tất cả.",go:"Xem poster và tóm tắt",cls:"Lớp ",sem:"học kỳ",when:"Thời gian",where:"Địa điểm",follow:"Theo dõi trên Facebook",fb:"Facebook của trung tâm",nav:"Điều hướng dự án",back:"Tất cả poster",next:"Dự án tiếp theo: ",zoom:"Phóng to poster",sum:"Tóm tắt",sdg:"Mục tiêu phát triển bền vững",alt:"Poster dự án ",rand:"Xem một poster ngẫu nhiên",again:"Xem ngẫu nhiên dự án khác",sdgL:"Mục tiêu phát triển bền vững",kindL:"Lọc theo loại sản phẩm",wait:"Poster đang được cập nhật",video:"Video thuyết trình",yt:"Mở video trên YouTube"},
-en:{h:"Student project posters",intro:"An exhibition of student posters from the Project Design course, bringing Vietnamese culture into creative and sustainable solutions.",find:"Search by project name or class code",ph:"Example: A48",close:"Close",home:"Back to start",filter:"Filter by Sustainable Development Goal",out:"Zoom out",in:"Zoom in",all:"All",n:k=>k+(k===1?" project":" projects"),goal:" under the goal ",none:"No projects found. Try another keyword or choose All.",go:"View poster and summary",cls:"Class ",sem:"semester",when:"Date and time",where:"Venue",follow:"Follow on Facebook",fb:"The center on Facebook",nav:"Project navigation",back:"All posters",next:"Next project: ",zoom:"Enlarge poster",sum:"Summary",sdg:"Sustainable Development Goals",alt:"Project poster: ",rand:"Show me a random poster",again:"Another random project",sdgL:"Sustainable Development Goal",kindL:"Filter by product type",wait:"Poster coming soon",video:"Presentation video",yt:"Watch on YouTube"}};
+vi:{h:"Poster dự án sinh viên",intro:"Trưng bày poster dự án của sinh viên học phần Thiết kế dự án, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.",find:"Tìm theo tên dự án hoặc mã lớp",ph:"Ví dụ: A48",close:"Đóng",home:"Về trang đầu",filter:"Lọc theo mục tiêu phát triển bền vững",out:"Thu nhỏ",in:"Phóng to",all:"Tất cả",n:k=>k+" dự án",goal:" thuộc mục tiêu ",none:"Không tìm thấy dự án nào. Thử từ khóa khác hoặc chọn Tất cả.",go:"Xem poster và tóm tắt",cls:"Lớp ",sem:"học kỳ",when:"Thời gian",where:"Địa điểm",follow:"Theo dõi trên Facebook",fb:"Facebook của trung tâm",nav:"Điều hướng dự án",back:"Tất cả poster",next:"Dự án tiếp theo: ",hd:"Đang tải ảnh nét…",zoom:"Phóng to poster",sum:"Tóm tắt",sdg:"Mục tiêu phát triển bền vững",alt:"Poster dự án ",rand:"Xem một poster ngẫu nhiên",again:"Xem ngẫu nhiên dự án khác",sdgL:"Mục tiêu phát triển bền vững",kindL:"Lọc theo loại sản phẩm",wait:"Poster đang được cập nhật",video:"Video thuyết trình",yt:"Mở video trên YouTube"},
+en:{h:"Student project posters",intro:"An exhibition of student posters from the Project Design course, bringing Vietnamese culture into creative and sustainable solutions.",find:"Search by project name or class code",ph:"Example: A48",close:"Close",home:"Back to start",filter:"Filter by Sustainable Development Goal",out:"Zoom out",in:"Zoom in",all:"All",n:k=>k+(k===1?" project":" projects"),goal:" under the goal ",none:"No projects found. Try another keyword or choose All.",go:"View poster and summary",cls:"Class ",sem:"semester",when:"Date and time",where:"Venue",follow:"Follow on Facebook",fb:"The center on Facebook",nav:"Project navigation",back:"All posters",next:"Next project: ",hd:"Loading full quality…",zoom:"Enlarge poster",sum:"Summary",sdg:"Sustainable Development Goals",alt:"Project poster: ",rand:"Show me a random poster",again:"Another random project",sdgL:"Sustainable Development Goal",kindL:"Filter by product type",wait:"Poster coming soon",video:"Presentation video",yt:"Watch on YouTube"}};
 const K={app:["App và nền tảng","Apps and platforms"],game:["Game và trò chơi","Games"],tour:["Du lịch và trải nghiệm","Travel and experiences"],craft:["Thủ công, thời trang, quà tặng","Crafts, fashion and gifts"],device:["Thiết bị và máy","Devices and machines"],campus:["Đời sống sinh viên","Campus life"]};
 const kn=k=>K[k][L==="en"?1:0];
 let kind="";
@@ -208,11 +209,15 @@ function route(first){
   ${yid(p.video)?`<section><h2>${t.video}</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${yid(p.video)}" title="${t.video}: ${esc(p.ten)}" allowfullscreen loading="lazy"></iframe></div><a href="https://www.youtube.com/watch?v=${yid(p.video)}" target="_blank" rel="noopener">${t.yt}</a></section>`:""}
   <div class="act"><button class="alt" id="again">${t.again}</button></div></div></div>`;
   $("again").onclick=random;
-  if($("open"))$("open").onclick=()=>{$("zimg").src=p.anh;$("zimg").alt=t.alt+p.ten;$("zoom").showModal();size(Math.min(innerWidth,1100));$("pan").scrollTo(0,0)};
+  if($("open"))$("open").onclick=()=>{
+    const z=$("zimg");z.src=p.anh;z.alt=t.alt+p.ten;$("zoom").showModal();size(Math.min(innerWidth,1100));$("pan").scrollTo(0,0);
+    $("zmsg").hidden=!p.anhNet;if(!p.anhNet)return;
+    const n=new Image();n.src=p.anhNet;n.decode().then(()=>{if(z.src.endsWith(p.anh))z.src=p.anhNet}).catch(()=>{}).finally(()=>{$("zmsg").hidden=true});
+  };
   scrollTo(0,first===true?0:d.offsetTop);d.focus({preventScroll:true});
 }
 let w=0;
-function size(v){const a=$("pan"),x=(a.scrollLeft+a.clientWidth/2)/(w||1),y=(a.scrollTop+a.clientHeight/2)/(w||1);w=Math.max(280,Math.min(3200,v));$("zimg").style.width=w+"px";a.scrollLeft=x*w-a.clientWidth/2;a.scrollTop=y*w-a.clientHeight/2}
+function size(v){const a=$("pan"),x=(a.scrollLeft+a.clientWidth/2)/(w||1),y=(a.scrollTop+a.clientHeight/2)/(w||1);w=Math.max(280,Math.min(4200,v));$("zimg").style.width=w+"px";a.scrollLeft=x*w-a.clientWidth/2;a.scrollTop=y*w-a.clientHeight/2}
 $("zi").onclick=()=>size(w*1.4);$("zo").onclick=()=>size(w/1.4);$("zx").onclick=()=>$("zoom").close();
 addEventListener("hashchange",route);
 $("lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.l===L)return;L=b.dataset.l;try{localStorage.setItem("lang",L)}catch{}const y=scrollY;words();list();if(!$("detail").hidden)route(true);scrollTo(0,y);b.focus({preventScroll:true})});
