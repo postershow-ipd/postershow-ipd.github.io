@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InnoCulture Poster Show</title>
+<meta name="claude:search" content="Thư viện poster trực tuyến của 24th Project Design Poster Show, chủ đề InnoCulture. Người xem tìm dự án, lọc theo loại sản phẩm hoặc mục tiêu phát triển bền vững (SDG), xem ngẫu nhiên, đổi ngôn ngữ Việt/Anh, mở từng dự án để xem poster bên cạnh phần tóm tắt và phóng to poster. Nền kem, xanh ngọc, nhấn đỏ. Online poster gallery, student project showcase.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fffdf3;--ink:#17393a;--teal:#0b5a59;--mint:#cfeae1;--red:#d3242b;--line:#b9d8cf}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}h1,h2{line-height:1.12;font-weight:800;color:var(--teal);text-wrap:balance}
+img{display:block;max-width:100%}a{color:inherit}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.banner{width:100%;height:auto;aspect-ratio:1958/745}
+.top{background:var(--teal);color:#fff}
+.top .in{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between;padding-block:clamp(24px,3.5vw,44px)}
+.top h1{color:#fff;font-size:clamp(28px,4vw,44px)}
+.top p{max-width:56ch;margin-top:10px}
+.top>div>div{flex:1 1 380px}
+.find{flex:0 1 380px}
+.find label{display:block;font-weight:600;margin-bottom:8px}
+.rand{margin-top:10px;width:100%;min-height:48px;border:1.5px solid #fff;border-radius:8px;background:none;color:#fff;font-weight:600}
+.rand:hover{background:#ffffff1f}
+.find input{width:100%;height:50px;border:0;border-radius:8px;padding:0 16px;font-size:16px;background:#fff;color:var(--ink)}
+.top :focus-visible{outline-color:#ffd54a}
+.hero{position:relative}
+.lang{position:absolute;top:clamp(6px,1.6vw,24px);right:max(8px,2.4vw);display:flex;background:#fff;border:1.5px solid var(--teal);border-radius:8px;overflow:hidden}
+.lang button{min-width:44px;height:44px;border:0;background:none;color:var(--teal);font-weight:800;font-size:15px}
+.lang button[aria-pressed=true]{background:var(--teal);color:#fff}
+.lang :focus-visible{outline-offset:-4px}
+</style>
+<div class="hero"><a href="#" id="logo" aria-label="Về trang đầu"><img class="banner" src="img/banner.jpg" width="1958" height="745" alt="InnoCulture, 24th Project Design Poster Show"></a>
+<div class="lang" id="lang" role="group" aria-label="Ngôn ngữ / Language"><button data-l="vi" lang="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button><button data-l="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div></div>
+
+<main>
+<div id="home">
+  <header class="top"><div class="in">
+    <div><h1 data-t="h">Poster dự án sinh viên</h1>
+    <p data-t="intro">Các dự án của học phần Thiết kế dự án, học kỳ 1A năm học 2026–2027, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.</p></div>
+    <div class="find"><label for="q" data-t="find">Tìm theo tên dự án hoặc mã lớp</label><input id="q" type="search" placeholder="Ví dụ: A48" autocomplete="off"><button class="rand" id="rand" data-t="rand">Xem một poster ngẫu nhiên</button></div>
+  </div></header>
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:6px 16px;border-radius:8px;border:1.5px solid var(--line);background:none;font-weight:500;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+#n{padding-bottom:20px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:28px;padding-bottom:72px}
+.kinds{padding-block:28px 0}
+.sel{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding-block:16px 14px}
+.sel label{font-weight:600}
+.sel select{height:44px;max-width:100%;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:16px;padding:0 10px}
+@media(max-width:680px){.kinds{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(-1*max(16px,4vw));padding-inline:max(16px,4vw)}.kinds button{flex:none}}
+.none{background:var(--teal);color:#fff;display:grid;place-content:center;text-align:center;gap:6px;padding:16px;min-height:220px}
+.none strong{font-size:clamp(36px,5vw,64px);line-height:1}.none small{font-size:14px}
+.pos.none{cursor:default;aspect-ratio:3/4;border-radius:8px}
+.tag{display:flex;flex-wrap:wrap;gap:6px}.tag i{font-style:normal;font-size:13px;font-weight:600;border:1.5px solid var(--teal);color:var(--teal);border-radius:6px;padding:2px 8px}
+.card{display:grid;grid-template-columns:42% 1fr;background:var(--mint);border-radius:12px;overflow:hidden;text-decoration:none}
+.card img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;transition:transform .35s}
+.card:hover img{transform:scale(1.03)}
+.card>span{overflow:hidden}
+.card div{padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;gap:8px}
+.card h2{font-size:clamp(21px,2.4vw,28px)}
+.card p{font-size:15px}
+.go{margin-top:auto;font-weight:600;color:var(--red);padding-top:8px}
+.sd{display:flex;flex-wrap:wrap;gap:6px}
+.sd b{min-width:32px;height:32px;border-radius:5px;display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
+</style>
+  <div class="in">
+    <div class="chips kinds" id="kinds" role="group" aria-label="Lọc theo loại sản phẩm"></div>
+    <div class="sel"><label for="sdg" data-t="sdgL">Mục tiêu phát triển bền vững</label><select id="sdg"></select></div>
+    <p id="n" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </div>
+</div>
+
+<style>
+.det{padding-block:20px 72px}
+.det nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;margin-bottom:16px}
+.det nav a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;color:var(--teal)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:start}
+.pos{border:0;padding:0;background:none;width:100%;text-align:left;cursor:zoom-in}
+.pos img{width:100%;height:auto;border-radius:8px;box-shadow:0 10px 34px #0b5a5933}
+.det .pos.none{background:var(--teal);text-align:center}
+.pos span{display:block;margin-top:12px;background:var(--teal);color:#fff;border-radius:8px;padding:11px 16px;text-align:center;font-weight:600}
+.txt{display:grid;gap:22px;position:sticky;top:24px}
+.txt h1{font-size:clamp(32px,4.4vw,52px)}
+.txt h2{font-size:20px;margin-bottom:8px}
+.who{font-weight:600;color:var(--red)}
+.sub{font-size:19px;line-height:1.45;font-weight:500;margin-top:10px}
+.txt ul{padding-left:20px;display:grid;gap:6px}.txt li::marker{color:var(--red)}
+.need{background:var(--mint);border-radius:10px;padding:20px 22px}
+.act{display:flex;flex-wrap:wrap;gap:10px}
+.act a,.act button{min-height:48px;padding:10px 20px;border-radius:8px;border:1.5px solid var(--red);background:var(--red);color:#fff;font-weight:600;text-decoration:none;display:inline-flex;align-items:center}
+.act .alt{background:none;border-color:var(--teal);color:var(--teal)}
+.soon{flex-basis:100%;font-size:15px}
+.vid{position:relative;aspect-ratio:16/9;background:#062f2f;border-radius:8px;overflow:hidden;margin-bottom:8px}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.goals{display:grid;gap:8px}.goals div{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center}
+.goals b{height:40px;border-radius:6px;display:grid;place-items:center;color:#fff;font-weight:800}
+@media(max-width:680px){.two{grid-template-columns:minmax(0,1fr)}.txt{position:static}}
+</style>
+<article id="detail" class="in det" hidden tabindex="-1"></article>
+</main>
+
+<style>
+.bar{display:flex;height:12px}.bar i{flex:1}
+footer{background:var(--teal);color:#fff}
+footer .in{padding-block:32px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+dialog{width:100vw;height:100%;max-width:none;max-height:none;border:0;padding:0;background:#062f2f}
+dialog::backdrop{background:#062f2f}
+.tools{position:fixed;z-index:1;right:12px;top:12px;display:flex;gap:8px}
+.tools button{min-width:48px;height:48px;border:0;border-radius:8px;background:#fff;color:var(--teal);font-weight:800;padding:0 14px;box-shadow:0 2px 10px #0006}
+.pan{height:100%;overflow:auto;padding:72px 0 16px}
+.pan img{max-width:none;margin:auto}
+</style>
+<div class="bar" id="bar"></div>
+<footer><div class="in"><strong>InnoCulture, 24th Project Design Poster Show</strong><span data-t="foot">52 dự án sinh viên, học kỳ 1A năm học 2026–2027</span></div></footer>
+
+<dialog id="zoom" aria-label="Poster phóng to"><div class="tools"><button id="zo" aria-label="Thu nhỏ">−</button><button id="zi" aria-label="Phóng to">+</button><button id="zx" data-t="close">Đóng</button></div><div class="pan" id="pan" tabindex="0"><img id="zimg" alt=""></div></dialog>
+
+<script src="config.js"></script>
+<script src="projects.js"></script>
+<script>
+{
+const P=window.PROJECTS,$=i=>document.getElementById(i);
+const S=[,["Xóa nghèo","#e5243b"],["Không còn nạn đói","#8f6d1f"],["Sức khỏe và cuộc sống tốt","#3a7d2c"],["Giáo dục có chất lượng","#c5192d"],["Bình đẳng giới","#d9301a"],["Nước sạch và vệ sinh","#0f7f99"],["Năng lượng sạch với giá hợp lý","#8f6b00"],["Công việc tốt và tăng trưởng kinh tế","#a21942"],["Công nghiệp, sáng tạo và hạ tầng","#c24a12"],["Giảm bất bình đẳng","#dd1367"],["Đô thị và cộng đồng bền vững","#a86200"],["Tiêu thụ và sản xuất có trách nhiệm","#8a6215"],["Hành động về khí hậu","#3f7e44"],["Tài nguyên và môi trường biển","#0a78b5"],["Tài nguyên và môi trường trên đất liền","#357f1f"],["Hòa bình, công lý và thể chế vững mạnh","#00689d"],["Quan hệ đối tác vì các mục tiêu","#19486a"]];
+const SE=[,"No poverty","Zero hunger","Good health and well-being","Quality education","Gender equality","Clean water and sanitation","Affordable and clean energy","Decent work and economic growth","Industry, innovation and infrastructure","Reduced inequalities","Sustainable cities and communities","Responsible consumption and production","Climate action","Life below water","Life on land","Peace, justice and strong institutions","Partnerships for the goals"];
+const T={
+vi:{h:"Poster dự án sinh viên",intro:"Các dự án của học phần Thiết kế dự án, học kỳ 1A năm học 2026–2027, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.",find:"Tìm theo tên dự án hoặc mã lớp",ph:"Ví dụ: A48",foot:"52 dự án sinh viên, học kỳ 1A năm học 2026–2027",close:"Đóng",home:"Về trang đầu",filter:"Lọc theo mục tiêu phát triển bền vững",out:"Thu nhỏ",in:"Phóng to",all:"Tất cả",n:k=>k+" dự án",goal:" thuộc mục tiêu ",none:"Không tìm thấy dự án nào. Thử từ khóa khác hoặc chọn Tất cả.",go:"Xem poster và tóm tắt",cls:"Lớp ",nav:"Điều hướng dự án",back:"Tất cả poster",next:"Dự án tiếp theo: ",zoom:"Phóng to poster",sum:"Tóm tắt",need:"Vấn đề cần giải quyết",hi:"Điểm nổi bật",sdg:"Mục tiêu phát triển bền vững",alt:"Poster dự án ",rand:"Xem một poster ngẫu nhiên",again:"Xem ngẫu nhiên dự án khác",sdgL:"Mục tiêu phát triển bền vững",kindL:"Lọc theo loại sản phẩm",wait:"Poster đang được cập nhật",vote:"Bình chọn poster này",soon:"Bình chọn chưa mở. Bạn quay lại sau nhé.",video:"Video thuyết trình",yt:"Mở video trên YouTube"},
+en:{h:"Student project posters",intro:"Projects from the Project Design course, semester 1A of the 2026–2027 academic year, bringing Vietnamese culture into creative and sustainable solutions.",find:"Search by project name or class code",ph:"Example: A48",foot:"52 student projects, semester 1A, 2026–2027",close:"Close",home:"Back to start",filter:"Filter by Sustainable Development Goal",out:"Zoom out",in:"Zoom in",all:"All",n:k=>k+(k===1?" project":" projects"),goal:" under the goal ",none:"No projects found. Try another keyword or choose All.",go:"View poster and summary",cls:"Class ",nav:"Project navigation",back:"All posters",next:"Next project: ",zoom:"Enlarge poster",sum:"Summary",need:"The problem",hi:"Highlights",sdg:"Sustainable Development Goals",alt:"Project poster: ",rand:"Show me a random poster",again:"Another random project",sdgL:"Sustainable Development Goal",kindL:"Filter by product type",wait:"Poster coming soon",vote:"Vote for this poster",soon:"Voting is not open yet. Please check back later.",video:"Presentation video",yt:"Watch on YouTube"}};
+const K={app:["App và nền tảng","Apps and platforms"],game:["Game và trò chơi","Games"],tour:["Du lịch và trải nghiệm","Travel and experiences"],craft:["Thủ công, thời trang, quà tặng","Crafts, fashion and gifts"],device:["Thiết bị và máy","Devices and machines"],campus:["Đời sống sinh viên","Campus life"]};
+const kn=k=>K[k][L==="en"?1:0];
+let kind="";
+const yid=u=>(String(u||"").match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/)||[])[1];
+let L="vi";try{if(localStorage.getItem("lang")==="en")L="en"}catch{}
+let t=T[L];
+const goal=k=>L==="en"?SE[k]:S[k][0];
+const tr=p=>L==="en"&&p.en?{...p,...p.en}:p;
+const grp=p=>L==="en"?p.nhom.replace(/nhóm/i,"Group"):p.nhom;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const flat=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");
+let pick=0;
+const used=[...new Set(P.flatMap(p=>p.sdg))].sort((a,b)=>a-b);
+$("bar").innerHTML=S.slice(1).map(s=>`<i style="background:${s[1]}"></i>`).join("");
+function words(){
+  t=T[L];document.documentElement.lang=L;
+  for(const e of document.querySelectorAll("[data-t]"))e.textContent=t[e.dataset.t];
+  $("q").placeholder=t.ph;$("logo").setAttribute("aria-label",t.home);$("kinds").setAttribute("aria-label",t.kindL);$("zo").setAttribute("aria-label",t.out);$("zi").setAttribute("aria-label",t.in);
+  for(const x of $("lang").children)x.setAttribute("aria-pressed",x.dataset.l===L);
+  $("kinds").innerHTML=["",...Object.keys(K)].map(k=>`<button data-k="${k}" aria-pressed="${k===kind}">${k?kn(k):t.all} (${k?P.filter(p=>p.loai.includes(k)).length:P.length})</button>`).join("");
+  $("sdg").innerHTML=[0,...used].map(k=>`<option value="${k}" ${k===pick?"selected":""}>${k?"SDG "+k+": "+goal(k):t.all}</option>`).join("");
+}
+function list(){
+  const q=flat($("q").value.trim());
+  const r=P.filter(p=>(!pick||p.sdg.includes(pick))&&(!kind||p.loai.includes(kind))&&flat([p.lop,p.nhom,p.ten,p.phu,p.tomTat,...(p.en?[p.en.phu,p.en.tomTat]:[])].join(" ")).includes(q));
+  $("n").textContent=r.length?t.n(r.length)+(pick?t.goal+goal(pick).toLowerCase():""):t.none;
+  $("grid").innerHTML=r.map(tr).map(p=>`<a class="card" href="#${p.id}">${p.anhNho?`<span><img src="${p.anhNho}" alt="${t.alt+esc(p.ten)}" loading="lazy"></span>`:`<span class="none"><strong>${esc(p.lop)}</strong><small>${t.wait}</small></span>`}<div><span class="who">${esc(p.lop)}, ${esc(grp(p))}</span><h2>${esc(p.ten)}</h2><p>${esc(p.phu)}</p><span class="tag">${p.loai.map(k=>`<i>${kn(k)}</i>`).join("")}</span><span class="sd">${p.sdg.map(k=>`<b style="background:${S[k][1]}" title="${goal(k)}">${k}</b>`).join("")}</span><span class="go">${t.go}</span></div></a>`).join("");
+}
+$("q").addEventListener("input",list);
+$("kinds").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;kind=b.dataset.k;for(const x of $("kinds").children)x.setAttribute("aria-pressed",x===b);list()});
+$("sdg").addEventListener("change",e=>{pick=+e.target.value;list()});
+let seen=[];
+function random(){const now=location.hash.slice(1);let c=P.filter(p=>p.anh&&p.id!==now&&!seen.includes(p.id));if(!c.length){seen=[];c=P.filter(p=>p.anh&&p.id!==now)}const p=c[Math.floor(Math.random()*c.length)];seen.push(p.id);location.hash=p.id}
+$("rand").onclick=random;
+let homeY=0;
+const vote=/^https:\/\//.test(window.CONFIG?.voteForm||"")?window.CONFIG.voteForm:"";
+function route(first){
+  const i=P.findIndex(p=>"#"+p.id===location.hash.toLowerCase()),p=P[i]&&tr(P[i]),d=$("detail");
+  if($("zoom").open)$("zoom").close();
+  if(p&&!$("home").hidden)homeY=scrollY;
+  $("home").hidden=!!p;d.hidden=!p;
+  document.title=p?p.ten+", InnoCulture Poster Show":"InnoCulture Poster Show";
+  if(!p){if(first!==true)scrollTo(0,homeY);return}
+  const nx=P[(i+1)%P.length];
+  d.innerHTML=`<nav aria-label="${t.nav}"><a href="#">${t.back}</a><a href="#${nx.id}">${t.next}${esc(nx.ten)}</a></nav>
+  <div class="two">${p.anh?`<button class="pos" id="open"><img src="${p.anh}" alt="${t.alt+esc(p.ten)}"><span>${t.zoom}</span></button>`:`<div class="pos none"><strong>${esc(p.lop)}</strong><small>${t.wait}</small></div>`}
+  <div class="txt"><div><p class="who">${t.cls}${esc(p.lop)}, ${esc(grp(p))}</p><h1>${esc(p.ten)}</h1><p class="sub">${esc(p.phu)}</p></div>
+  <span class="tag">${p.loai.map(k=>`<i>${kn(k)}</i>`).join("")}</span>
+  <section><h2>${t.sum}</h2><p>${esc(p.tomTat)}</p></section>
+  <section class="need"><h2>${t.need}</h2><p>${esc(p.vanDe)}</p></section>
+  <section><h2>${t.hi}</h2><ul>${p.noiBat.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>
+  ${p.sdg.length?`<section><h2>${t.sdg}</h2><div class="goals">${p.sdg.map(k=>`<div><b style="background:${S[k][1]}">${k}</b><span>${goal(k)}</span></div>`).join("")}</div></section>`:""}
+  ${yid(p.video)?`<section><h2>${t.video}</h2><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/${yid(p.video)}" title="${t.video}: ${esc(p.ten)}" allowfullscreen loading="lazy"></iframe></div><a href="https://www.youtube.com/watch?v=${yid(p.video)}" target="_blank" rel="noopener">${t.yt}</a></section>`:""}
+  <div class="act">${vote?`<a href="${esc(vote.replace(/DUAN/g,encodeURIComponent(p.lop+" - "+p.ten)))}" target="_blank" rel="noopener">${t.vote}</a>`:`<button id="vote">${t.vote}</button>`}<button class="alt" id="again">${t.again}</button><p class="soon" id="soon" role="status"></p></div></div></div>`;
+  $("again").onclick=random;if($("vote"))$("vote").onclick=()=>{$("soon").textContent=t.soon};
+  if($("open"))$("open").onclick=()=>{$("zimg").src=p.anh;$("zimg").alt=t.alt+p.ten;$("zoom").showModal();size(Math.min(innerWidth,1100));$("pan").scrollTo(0,0)};
+  scrollTo(0,first===true?0:d.offsetTop);d.focus({preventScroll:true});
+}
+let w=0;
+function size(v){const a=$("pan"),x=(a.scrollLeft+a.clientWidth/2)/(w||1),y=(a.scrollTop+a.clientHeight/2)/(w||1);w=Math.max(280,Math.min(3200,v));$("zimg").style.width=w+"px";a.scrollLeft=x*w-a.clientWidth/2;a.scrollTop=y*w-a.clientHeight/2}
+$("zi").onclick=()=>size(w*1.4);$("zo").onclick=()=>size(w/1.4);$("zx").onclick=()=>$("zoom").close();
+addEventListener("hashchange",route);
+$("lang").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.l===L)return;L=b.dataset.l;try{localStorage.setItem("lang",L)}catch{}const y=scrollY;words();list();if(!$("detail").hidden)route(true);scrollTo(0,y);b.focus({preventScroll:true})});
+words();list();route(true);
+}
+</script>
+</body>
+</html>
