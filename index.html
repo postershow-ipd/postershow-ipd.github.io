@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InnoCulture Poster Show</title>
-<meta name="claude:search" content="Thư viện poster trực tuyến của 24th Project Design Poster Show, chủ đề InnoCulture. Người xem tìm dự án, lọc theo mục tiêu phát triển bền vững (SDG), xem ngẫu nhiên, đổi ngôn ngữ Việt/Anh, mở từng dự án để xem poster bên cạnh phần tóm tắt và phóng to poster. Nền kem, xanh ngọc, nhấn đỏ. Online poster gallery, student project showcase.">
+<meta name="claude:search" content="Thư viện poster trực tuyến của 24th Project Design Poster Show, chủ đề InnoCulture. Người xem tìm dự án, xem ngẫu nhiên, đổi ngôn ngữ Việt/Anh, mở từng dự án để xem poster bên cạnh phần tóm tắt và phóng to poster. Nền kem, xanh ngọc, nhấn đỏ. Online poster gallery, student project showcase.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap">
 <style>
 :root{color-scheme:light;--bg:#fffdf3;--ink:#17393a;--teal:#0b5a59;--mint:#cfeae1;--red:#d3242b;--line:#b9d8cf}
@@ -58,10 +58,10 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 .lead h1{font-size:clamp(32px,4.6vw,52px)}
 .lead p{max-width:62ch;margin:14px auto 0;font-size:17px;text-wrap:balance}
 .lead .note{font-size:15px;color:var(--red);font-weight:500}
-.tool{display:grid;grid-template-columns:1.3fr 1.3fr auto;gap:14px;align-items:end;background:var(--mint);border-radius:14px;padding:clamp(16px,2vw,24px)}
+.tool{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:end;background:var(--mint);border-radius:14px;padding:clamp(16px,2vw,24px)}
 .tool label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
-.tool input,.tool select{width:100%;height:48px;border:1.5px solid transparent;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:16px;padding:0 14px}
-@media(max-width:900px){.tk{grid-template-columns:auto 1fr}.tkb{grid-column:1/-1;grid-template-columns:1fr 1fr;padding-top:20px}.tool{grid-template-columns:1fr 1fr}.tool .btn{grid-column:1/-1}}
+.tool input{width:100%;height:48px;border:1.5px solid transparent;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:16px;padding:0 14px}
+@media(max-width:900px){.tk{grid-template-columns:auto 1fr}.tkb{grid-column:1/-1;grid-template-columns:1fr 1fr;padding-top:20px}}
 @media(max-width:600px){.tk{grid-template-columns:minmax(0,1fr)}.tkd{border-right:0;border-bottom:3px dashed #fff;grid-template-columns:auto auto;gap:0 16px;justify-content:center;align-items:center;text-align:left;padding-block:14px}.tkd b{grid-row:1/3}.tki{grid-template-columns:minmax(0,1fr);gap:14px}.tkb{grid-template-columns:minmax(0,1fr)}.tool{grid-template-columns:minmax(0,1fr)}}
 </style>
   <div class="in"><section class="tk" aria-label="Thông tin sự kiện">
@@ -74,7 +74,6 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
   <header class="lead in" id="posters"><h1 data-t="h">Poster dự án sinh viên</h1><p data-t="intro"></p><p class="note" id="note" hidden></p></header>
   <div class="in"><div class="tool">
     <div><label for="q" data-t="find">Tìm theo tên dự án hoặc mã lớp</label><input id="q" type="search" placeholder="Ví dụ: A48" autocomplete="off"></div>
-    <div><label for="sdg" data-t="sdgL">Mục tiêu phát triển bền vững</label><select id="sdg"></select></div>
     <button class="btn on" id="rand" data-t="rand">Xem một poster ngẫu nhiên</button>
   </div></div>
 <style>
@@ -94,10 +93,8 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 .team b{background:var(--teal);color:#fff;font-weight:800}
 .team span{background:var(--mint);color:var(--teal)}
 .card h2{font-size:clamp(21px,2.1vw,27px);margin-top:16px;overflow-wrap:anywhere}
-.card p{font-size:15px;margin-top:8px}
-.sd{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:16px}
-.sd b{width:30px;height:30px;border-radius:5px;display:grid;place-items:center;color:#fff;font-size:14px;font-weight:800}
-.go{font-weight:600;color:var(--red);padding-top:14px;margin-top:14px;border-top:1px solid var(--line);font-size:15px}
+.card p{font-size:15px;margin:8px 0 18px}
+.go{font-weight:600;color:var(--red);padding-top:14px;margin-top:auto;border-top:1px solid var(--line);font-size:15px}
 .card:hover .go{text-decoration:underline;text-underline-offset:4px}
 </style>
   <div class="in">
@@ -176,26 +173,22 @@ dialog::backdrop{background:#062f2f}
 
 <dialog id="zoom" aria-label="Poster phóng to"><p class="zmsg" id="zmsg" role="status" data-t="hd" hidden>Đang tải ảnh nét…</p><div class="tools"><button id="zo" aria-label="Thu nhỏ">−</button><button id="zi" aria-label="Phóng to">+</button><button id="zx" data-t="close">Đóng</button></div><div class="pan" id="pan" tabindex="0"><img id="zimg" alt=""></div></dialog>
 
-<script src="config.js?v=20261224150441"></script>
-<script src="projects.js?v=20261224150441"></script>
+<script src="config.js?v=20261224154151"></script>
+<script src="projects.js?v=20261224154151"></script>
 <script>
 {
 const P=window.PROJECTS,$=i=>document.getElementById(i);
 const S=[,["Xóa nghèo","#e5243b"],["Không còn nạn đói","#8f6d1f"],["Sức khỏe và cuộc sống tốt","#3a7d2c"],["Giáo dục có chất lượng","#c5192d"],["Bình đẳng giới","#d9301a"],["Nước sạch và vệ sinh","#0f7f99"],["Năng lượng sạch với giá hợp lý","#8f6b00"],["Công việc tốt và tăng trưởng kinh tế","#a21942"],["Công nghiệp, sáng tạo và hạ tầng","#c24a12"],["Giảm bất bình đẳng","#dd1367"],["Đô thị và cộng đồng bền vững","#a86200"],["Tiêu thụ và sản xuất có trách nhiệm","#8a6215"],["Hành động về khí hậu","#3f7e44"],["Tài nguyên và môi trường biển","#0a78b5"],["Tài nguyên và môi trường trên đất liền","#357f1f"],["Hòa bình, công lý và thể chế vững mạnh","#00689d"],["Quan hệ đối tác vì các mục tiêu","#19486a"]];
-const SE=[,"No poverty","Zero hunger","Good health and well-being","Quality education","Gender equality","Clean water and sanitation","Affordable and clean energy","Decent work and economic growth","Industry, innovation and infrastructure","Reduced inequalities","Sustainable cities and communities","Responsible consumption and production","Climate action","Life below water","Life on land","Peace, justice and strong institutions","Partnerships for the goals"];
 const T={
-vi:{center:"Trung tâm Đổi mới sáng tạo, Khởi nghiệp và Thiết kế dự án UEF",mPoster:"Poster",mContact:"Liên hệ",mEvent:"Sự kiện",h:"Poster dự án sinh viên",intro:"Trưng bày poster dự án của sinh viên học phần Thiết kế dự án, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.",find:"Tìm theo tên dự án hoặc mã lớp",ph:"Ví dụ: A48",close:"Đóng",home:"Về trang đầu",filter:"Lọc theo mục tiêu phát triển bền vững",out:"Thu nhỏ",in:"Phóng to",all:"Tất cả",n:k=>k+" dự án",goal:" thuộc mục tiêu ",none:"Không tìm thấy dự án nào. Thử từ khóa khác hoặc chọn Tất cả.",go:"Xem poster và tóm tắt",cls:"Lớp ",semC:"Học kỳ",when:"Thời gian",where:"Địa điểm",map:"Xem bản đồ",follow:"Theo dõi trên Facebook",nav:"Điều hướng dự án",back:"Tất cả poster",next:"Dự án tiếp theo: ",hd:"Đang tải ảnh nét…",zoom:"Phóng to poster",sum:"Tóm tắt",alt:"Poster dự án ",rand:"Xem một poster ngẫu nhiên",again:"Xem ngẫu nhiên dự án khác",sdgL:"Mục tiêu phát triển bền vững",wait:"Poster đang được cập nhật",video:"Video thuyết trình",yt:"Mở video trên YouTube"},
-en:{center:"UEF Center for Innovation, Entrepreneurship and Project Design",mPoster:"Posters",mContact:"Contact",mEvent:"Event",h:"Student project posters",intro:"An exhibition of student posters from the Project Design course, bringing Vietnamese culture into creative and sustainable solutions.",find:"Search by project name or class code",ph:"Example: A48",close:"Close",home:"Back to start",filter:"Filter by Sustainable Development Goal",out:"Zoom out",in:"Zoom in",all:"All",n:k=>k+(k===1?" project":" projects"),goal:" under the goal ",none:"No projects found. Try another keyword or choose All.",go:"View poster and summary",cls:"Class ",semC:"Semester",when:"Date and time",where:"Venue",map:"View map",follow:"Follow on Facebook",nav:"Project navigation",back:"All posters",next:"Next project: ",hd:"Loading full quality…",zoom:"Enlarge poster",sum:"Summary",alt:"Project poster: ",rand:"Show me a random poster",again:"Another random project",sdgL:"Sustainable Development Goal",wait:"Poster coming soon",video:"Presentation video",yt:"Watch on YouTube"}};
+vi:{center:"Trung tâm Đổi mới sáng tạo, Khởi nghiệp và Thiết kế dự án UEF",mPoster:"Poster",mContact:"Liên hệ",mEvent:"Sự kiện",h:"Poster dự án sinh viên",intro:"Trưng bày poster dự án của sinh viên học phần Thiết kế dự án, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.",find:"Tìm theo tên dự án hoặc mã lớp",ph:"Ví dụ: A48",close:"Đóng",home:"Về trang đầu",out:"Thu nhỏ",in:"Phóng to",n:k=>k+" dự án",none:"Không tìm thấy dự án nào. Thử từ khóa khác.",go:"Xem poster và tóm tắt",cls:"Lớp ",semC:"Học kỳ",when:"Thời gian",where:"Địa điểm",map:"Xem bản đồ",follow:"Theo dõi trên Facebook",nav:"Điều hướng dự án",back:"Tất cả poster",next:"Dự án tiếp theo: ",hd:"Đang tải ảnh nét…",zoom:"Phóng to poster",sum:"Tóm tắt",alt:"Poster dự án ",rand:"Xem một poster ngẫu nhiên",again:"Xem ngẫu nhiên dự án khác",wait:"Poster đang được cập nhật",video:"Video thuyết trình",yt:"Mở video trên YouTube"},
+en:{center:"UEF Center for Innovation, Entrepreneurship and Project Design",mPoster:"Posters",mContact:"Contact",mEvent:"Event",h:"Student project posters",intro:"An exhibition of student posters from the Project Design course, bringing Vietnamese culture into creative and sustainable solutions.",find:"Search by project name or class code",ph:"Example: A48",close:"Close",home:"Back to start",out:"Zoom out",in:"Zoom in",n:k=>k+(k===1?" project":" projects"),none:"No projects found. Try another keyword.",go:"View poster and summary",cls:"Class ",semC:"Semester",when:"Date and time",where:"Venue",map:"View map",follow:"Follow on Facebook",nav:"Project navigation",back:"All posters",next:"Next project: ",hd:"Loading full quality…",zoom:"Enlarge poster",sum:"Summary",alt:"Project poster: ",rand:"Show me a random poster",again:"Another random project",wait:"Poster coming soon",video:"Presentation video",yt:"Watch on YouTube"}};
 const yid=u=>(String(u||"").match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/)||[])[1];
 let L="vi";try{if(localStorage.getItem("lang")==="en")L="en"}catch{}
 let t=T[L];
-const goal=k=>L==="en"?SE[k]:S[k][0];
 const tr=p=>L==="en"&&p.en?{...p,...p.en}:p;
 const grp=p=>L==="en"?p.nhom.replace(/nhóm/i,"Group"):p.nhom;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
 const flat=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");
-let pick=0;
-const used=[...new Set(P.flatMap(p=>p.sdg))].sort((a,b)=>a-b);
 $("bar").innerHTML=S.slice(1).map(s=>`<i style="background:${s[1]}"></i>`).join("");
 function words(){
   t=T[L];document.documentElement.lang=L;
@@ -206,16 +199,14 @@ function words(){
   const g=C.ghiChu?.[L];$("note").hidden=!g;$("note").textContent=g||"";
   $("q").placeholder=t.ph;$("logo").setAttribute("aria-label",t.home);$("zo").setAttribute("aria-label",t.out);$("zi").setAttribute("aria-label",t.in);
   for(const x of $("lang").children)x.setAttribute("aria-pressed",x.dataset.l===L);
-  $("sdg").innerHTML=[0,...used].map(k=>`<option value="${k}" ${k===pick?"selected":""}>${k?"SDG "+k+": "+goal(k):t.all}</option>`).join("");
 }
 function list(){
   const q=flat($("q").value.trim());
-  const r=P.filter(p=>(!pick||p.sdg.includes(pick))&&flat([p.lop,p.nhom,p.ten,p.phu,p.tomTat,...(p.en?[p.en.phu,p.en.tomTat]:[])].join(" ")).includes(q));
-  $("n").textContent=r.length?t.n(r.length)+(pick?t.goal+goal(pick).toLowerCase():""):t.none;
-  $("grid").innerHTML=r.map(tr).map(p=>`<a class="card" href="#${p.id}">${p.anhNho?`<span><img src="${p.anhNho}" alt="${t.alt+esc(p.ten)}" loading="lazy"></span>`:`<span class="none"><strong>${esc(p.lop)}</strong><small>${t.wait}</small></span>`}<div><span class="team"><b>${esc(p.lop)}</b><span>${esc(grp(p))}</span></span><h2>${esc(p.ten)}</h2><p>${esc(p.phu)}</p><span class="sd">${p.sdg.map(k=>`<b style="background:${S[k][1]}" title="${goal(k)}">${k}</b>`).join("")}</span><span class="go">${t.go}</span></div></a>`).join("");
+  const r=P.filter(p=>flat([p.lop,p.nhom,p.ten,p.phu,p.tomTat,...(p.en?[p.en.phu,p.en.tomTat]:[])].join(" ")).includes(q));
+  $("n").textContent=r.length?t.n(r.length):t.none;
+  $("grid").innerHTML=r.map(tr).map(p=>`<a class="card" href="#${p.id}">${p.anhNho?`<span><img src="${p.anhNho}" alt="${t.alt+esc(p.ten)}" loading="lazy"></span>`:`<span class="none"><strong>${esc(p.lop)}</strong><small>${t.wait}</small></span>`}<div><span class="team"><b>${esc(p.lop)}</b><span>${esc(grp(p))}</span></span><h2>${esc(p.ten)}</h2><p>${esc(p.phu)}</p><span class="go">${t.go}</span></div></a>`).join("");
 }
 $("q").addEventListener("input",list);
-$("sdg").addEventListener("change",e=>{pick=+e.target.value;list()});
 let seen=[];
 function random(){const now=location.hash.slice(1);let c=P.filter(p=>p.anh&&p.id!==now&&!seen.includes(p.id));if(!c.length){seen=[];c=P.filter(p=>p.anh&&p.id!==now)}const p=c[Math.floor(Math.random()*c.length)];seen.push(p.id);location.hash=p.id}
 $("rand").onclick=random;
