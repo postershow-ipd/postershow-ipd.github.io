@@ -550,7 +550,7 @@ window.PROJECTS = [
     id: "a44",
     hocKy: "1A",
     lop: "A44",
-    nhom: "Nhóm 3",
+    nhom: "Nhóm 5",
     ten: "UniRent",
     sdg: [4, 12],
     anh: "img/a44.jpg",

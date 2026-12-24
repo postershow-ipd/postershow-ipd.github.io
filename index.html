@@ -21,61 +21,65 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 </head>
 <body>
 <style>
-.banner{width:100%;height:auto;aspect-ratio:1958/745}
-.top{background:var(--teal);color:#fff}
-.top .in{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between;padding-block:clamp(24px,3.5vw,44px)}
-.top h1{color:#fff;font-size:clamp(28px,3.4vw,42px)}
-.top p{max-width:56ch;margin-top:10px}
-.top>div>div{flex:1 1 380px}
-.find{flex:0 1 380px}
-.find label{display:block;font-weight:600;margin-bottom:8px}
-.rand{margin-top:10px;width:100%;min-height:48px;border:1.5px solid #fff;border-radius:8px;background:none;color:#fff;font-weight:600}
-.rand:hover{background:#ffffff1f}
-.find input{width:100%;height:50px;border:0;border-radius:8px;padding:0 16px;font-size:16px;background:#fff;color:var(--ink)}
-.top :focus-visible{outline-color:#ffd54a}
-.hero{position:relative}
-.lang{position:absolute;top:clamp(6px,1.6vw,24px);right:max(8px,2.4vw);display:flex;background:#fff;border:1.5px solid var(--teal);border-radius:8px;overflow:hidden}
-.lang button{min-width:44px;height:44px;border:0;background:none;color:var(--teal);font-weight:800;font-size:15px}
+.bar1{border-bottom:1px solid var(--line);background:#fff}
+.bar1 .in{display:flex;align-items:center;gap:8px 24px;min-height:60px}
+.bar1 strong{flex:1;color:var(--teal);font-size:15px;line-height:1.3}
+.bar1 nav{display:flex;gap:4px 20px}
+.bar1 nav a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;text-decoration:none;font-size:15px}
+.bar1 nav a:hover{color:var(--red)}
+.lang{display:flex;flex:none;border:1.5px solid var(--teal);border-radius:8px;overflow:hidden}
+.lang button{min-width:44px;height:42px;border:0;background:none;color:var(--teal);font-weight:800;font-size:15px}
 .lang button[aria-pressed=true]{background:var(--teal);color:#fff}
 .lang :focus-visible{outline-offset:-4px}
+.banner{width:100%;height:auto;aspect-ratio:1958/745}
+@media(max-width:680px){.bar1 nav{display:none}.bar1 strong{font-size:13px}}
 </style>
-<div class="hero"><a href="#" id="logo" aria-label="Về trang đầu"><img class="banner" src="img/banner.jpg" width="1958" height="745" alt="InnoCulture, 24th Project Design Poster Show"></a>
-<div class="lang" id="lang" role="group" aria-label="Ngôn ngữ / Language"><button data-l="vi" lang="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button><button data-l="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div></div>
+<div class="bar1"><div class="in"><strong data-t="center">Trung tâm Đổi mới sáng tạo, Khởi nghiệp và Thiết kế dự án UEF</strong>
+<nav id="menu"><a href="#" id="toPosters" data-t="mPoster">Poster</a><a href="#" id="toContact" data-t="mContact">Liên hệ</a></nav>
+<div class="lang" id="lang" role="group" aria-label="Ngôn ngữ / Language"><button data-l="vi" lang="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button><button data-l="en" lang="en" aria-label="English" aria-pressed="false">EN</button></div></div></div>
+<a href="#" id="logo" aria-label="Về trang đầu"><img class="banner" src="img/banner.jpg" width="1958" height="745" alt="InnoCulture, 24th Project Design Poster Show"></a>
 
 <main>
 <div id="home">
 <style>
-.ev{display:grid;grid-template-columns:auto 1fr auto;gap:20px clamp(28px,5vw,72px);align-items:start;padding-block:clamp(26px,3.4vw,42px)}
-.ev h2{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:6px}
-.ev strong{display:block;font-size:clamp(21px,2.3vw,28px);line-height:1.2;color:var(--teal);font-weight:800}
-.ev .day{color:var(--red)}
-.ev p{margin-top:4px}
-.ev .sem{grid-column:1/-1;font-weight:600;margin:0}
-.ev .map{display:inline-flex;align-items:center;min-height:44px;color:var(--teal);font-weight:600}
-.ev .fb{min-height:48px;display:inline-flex;align-items:center;padding:8px 20px;border-radius:8px;background:var(--teal);color:#fff;font-weight:600;text-decoration:none;align-self:center}
-.note{background:var(--mint)}.note p{padding-block:12px;font-size:15px}
-@media(max-width:820px){.ev{grid-template-columns:minmax(0,1fr)}.ev .fb{justify-self:start}}
+.tk{display:grid;grid-template-columns:auto 1fr auto;margin-block:clamp(20px,3vw,36px) 0;background:#fff;border-radius:18px;box-shadow:0 14px 44px #0b5a5926;overflow:hidden}
+.tkd{background:var(--red);color:#fff;padding:22px clamp(22px,3vw,40px);display:grid;align-content:center;text-align:center;border-right:3px dashed #fff}
+.tkd b{font-size:clamp(60px,7vw,92px);line-height:.95;font-weight:800}
+.tkd span{font-weight:600}
+.tki{padding:clamp(20px,2.6vw,34px);display:grid;grid-template-columns:auto 1fr;gap:18px clamp(24px,4vw,56px);align-content:center}
+.tki .sem{grid-column:1/-1;font-weight:600;color:var(--red)}
+.tki h2{font-size:15px;font-weight:500;color:var(--ink);margin-bottom:4px}
+.tki strong{display:block;font-size:clamp(21px,2.2vw,28px);line-height:1.2;color:var(--teal);font-weight:800}
+.tki p{margin-top:4px}
+.tkb{padding:clamp(20px,2.6vw,34px);display:grid;gap:10px;align-content:center;min-width:220px}
+.btn{min-height:48px;display:flex;align-items:center;justify-content:center;padding:8px 20px;border-radius:8px;border:1.5px solid var(--teal);background:none;color:var(--teal);font-weight:600;text-decoration:none;text-align:center}
+.btn.on{background:var(--teal);color:#fff}
+.lead{text-align:center;padding-block:clamp(40px,5vw,68px) 24px}
+.lead h1{font-size:clamp(32px,4.6vw,52px)}
+.lead p{max-width:62ch;margin:14px auto 0;font-size:17px;text-wrap:balance}
+.lead .note{font-size:15px;color:var(--red);font-weight:500}
+.tool{display:grid;grid-template-columns:1.3fr 1.3fr auto;gap:14px;align-items:end;background:var(--mint);border-radius:14px;padding:clamp(16px,2vw,24px)}
+.tool label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.tool input,.tool select{width:100%;height:48px;border:1.5px solid transparent;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:16px;padding:0 14px}
+@media(max-width:900px){.tk{grid-template-columns:auto 1fr}.tkb{grid-column:1/-1;grid-template-columns:1fr 1fr;padding-top:20px}.tool{grid-template-columns:1fr 1fr}.tool .btn{grid-column:1/-1}}
+@media(max-width:600px){.tk{grid-template-columns:minmax(0,1fr)}.tkd{border-right:0;border-bottom:3px dashed #fff;grid-template-columns:auto auto;gap:0 16px;justify-content:center;align-items:center;text-align:left;padding-block:14px}.tkd b{grid-row:1/3}.tki{grid-template-columns:minmax(0,1fr);gap:14px}.tkb{grid-template-columns:minmax(0,1fr)}.tool{grid-template-columns:minmax(0,1fr)}}
 </style>
-  <section class="in ev" aria-label="Thông tin sự kiện"><p class="sem" id="evSem"></p>
-    <div><h2 data-t="when">Thời gian</h2><strong class="day" id="evDay"></strong><p id="evTime"></p></div>
-    <div><h2 data-t="where">Địa điểm</h2><strong id="evPlace"></strong><p id="evAddr"></p><a class="map" id="evMap" target="_blank" rel="noopener" data-t="map">Xem bản đồ</a></div>
-    <a class="fb" id="evFb" target="_blank" rel="noopener" data-t="follow">Theo dõi trên Facebook</a>
-  </section>
-  <div class="note" id="note" hidden><p class="in"></p></div>
-  <header class="top"><div class="in">
-    <div><h1 data-t="h">Poster dự án sinh viên</h1>
-    <p data-t="intro">Trưng bày poster dự án của sinh viên học phần Thiết kế dự án, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.</p></div>
-    <div class="find"><label for="q" data-t="find">Tìm theo tên dự án hoặc mã lớp</label><input id="q" type="search" placeholder="Ví dụ: A48" autocomplete="off"><button class="rand" id="rand" data-t="rand">Xem một poster ngẫu nhiên</button></div>
-  </div></header>
+  <div class="in"><section class="tk" aria-label="Thông tin sự kiện">
+    <div class="tkd"><b id="evNum"></b><span id="evDow"></span><span id="evMonth"></span></div>
+    <div class="tki"><p class="sem" id="evSem"></p>
+      <div><h2 data-t="when">Thời gian</h2><strong id="evTime"></strong><p id="evDay"></p></div>
+      <div><h2 data-t="where">Địa điểm</h2><strong id="evPlace"></strong><p id="evAddr"></p></div></div>
+    <div class="tkb"><a class="btn on" id="evMap" target="_blank" rel="noopener" data-t="map">Xem bản đồ</a><a class="btn" id="evFb" target="_blank" rel="noopener" data-t="follow">Theo dõi trên Facebook</a></div>
+  </section></div>
+  <header class="lead in" id="posters"><h1 data-t="h">Poster dự án sinh viên</h1><p data-t="intro"></p><p class="note" id="note" hidden></p></header>
+  <div class="in"><div class="tool">
+    <div><label for="q" data-t="find">Tìm theo tên dự án hoặc mã lớp</label><input id="q" type="search" placeholder="Ví dụ: A48" autocomplete="off"></div>
+    <div><label for="sdg" data-t="sdgL">Mục tiêu phát triển bền vững</label><select id="sdg"></select></div>
+    <button class="btn on" id="rand" data-t="rand">Xem một poster ngẫu nhiên</button>
+  </div></div>
 <style>
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips button{min-height:44px;padding:6px 16px;border-radius:8px;border:1.5px solid var(--line);background:none;font-weight:500;font-size:15px}
-.chips button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
-#n{padding-bottom:20px;font-size:15px}
+#n{padding-block:20px 16px;font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:28px;padding-bottom:72px}
-.sel{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding-block:28px 14px}
-.sel label{font-weight:600}
-.sel select{height:44px;max-width:100%;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:16px;padding:0 10px}
 .none{background:var(--teal);color:#fff;display:grid;place-content:center;text-align:center;gap:6px;padding:16px;min-height:220px}
 .none strong{font-size:clamp(36px,5vw,64px);line-height:1}.none small{font-size:14px}
 .pos.none{cursor:default;aspect-ratio:3/4;border-radius:8px}
@@ -91,7 +95,6 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 .sd b{min-width:32px;height:32px;border-radius:5px;display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
 </style>
   <div class="in">
-    <div class="sel"><label for="sdg" data-t="sdgL">Mục tiêu phát triển bền vững</label><select id="sdg"></select></div>
     <p id="n" aria-live="polite"></p>
     <div class="grid" id="grid"></div>
   </div>
@@ -126,8 +129,17 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 
 <style>
 .bar{display:flex;height:12px}.bar i{flex:1}
-footer{background:var(--teal);color:#fff}
-footer .in{padding-block:32px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+footer{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(#fffdf3,#e2f3ea)}
+footer::before{content:"";position:absolute;z-index:-1;left:0;bottom:0;width:clamp(300px,36vw,520px);aspect-ratio:430/372;background:url(img/banner.jpg) left bottom/455.35% auto no-repeat;mask-image:linear-gradient(100deg,#000 44%,#0000 74%),linear-gradient(#0000,#000 24%);mask-composite:intersect}
+.ft{display:grid;grid-template-columns:1.35fr 1fr;gap:28px clamp(28px,4vw,64px);padding-block:clamp(44px,5vw,72px);padding-left:max(38vw,16px)}
+.ft h2{font-size:clamp(21px,2vw,26px);line-height:1.25}
+.ft h3{font-size:16px;color:var(--teal);margin-bottom:8px}
+.ft .alt{margin-top:8px}
+.ft ul{list-style:none;padding:0}
+.ft li a{min-height:44px;display:inline-flex;align-items:center;font-weight:600;overflow-wrap:anywhere}
+.ft a:hover{color:var(--red)}
+.ft .wide{grid-column:1/-1;border-top:1.5px solid var(--line);padding-top:18px;font-size:15px}
+@media(max-width:900px){.ft{grid-template-columns:minmax(0,1fr);padding-left:max(16px,4vw);padding-bottom:min(68vw,400px)}footer::before{width:min(78vw,460px)}}
 dialog{width:100vw;height:100%;max-width:none;max-height:none;border:0;padding:0;background:#062f2f}
 dialog::backdrop{background:#062f2f}
 .tools{position:fixed;z-index:1;right:12px;top:12px;display:flex;gap:8px}
@@ -136,21 +148,24 @@ dialog::backdrop{background:#062f2f}
 .pan{height:100%;overflow:auto;padding:72px 0 16px}
 .pan img{max-width:none;margin:auto}
 </style>
-<div class="bar" id="bar"></div>
-<footer><div class="in"><div><strong>InnoCulture, 24th Project Design Poster Show</strong><p id="ftInfo"></p></div><a id="ftFb" target="_blank" rel="noopener" data-t="fb">Facebook của trung tâm</a></div></footer>
+<footer id="contact"><div class="in ft">
+  <div><h2 data-t="center">Trung tâm Đổi mới sáng tạo, Khởi nghiệp và Thiết kế dự án UEF</h2><p class="alt" id="ftAlt"></p></div>
+  <div><h3 data-t="mContact">Liên hệ</h3><ul><li><a id="ftTel"></a></li><li><a id="ftMail"></a></li><li><a id="ftMsg" target="_blank" rel="noopener" data-t="msg">Nhắn qua Messenger</a></li><li><a id="ftFb" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  <p class="wide"><strong>InnoCulture, 24th Project Design Poster Show.</strong> <span id="ftInfo"></span></p>
+</div><div class="bar" id="bar"></div></footer>
 
 <dialog id="zoom" aria-label="Poster phóng to"><p class="zmsg" id="zmsg" role="status" data-t="hd" hidden>Đang tải ảnh nét…</p><div class="tools"><button id="zo" aria-label="Thu nhỏ">−</button><button id="zi" aria-label="Phóng to">+</button><button id="zx" data-t="close">Đóng</button></div><div class="pan" id="pan" tabindex="0"><img id="zimg" alt=""></div></dialog>
 
-<script src="config.js?v=20261224145155"></script>
-<script src="projects.js?v=20261224145155"></script>
+<script src="config.js?v=20261224145740"></script>
+<script src="projects.js?v=20261224145740"></script>
 <script>
 {
 const P=window.PROJECTS,$=i=>document.getElementById(i);
 const S=[,["Xóa nghèo","#e5243b"],["Không còn nạn đói","#8f6d1f"],["Sức khỏe và cuộc sống tốt","#3a7d2c"],["Giáo dục có chất lượng","#c5192d"],["Bình đẳng giới","#d9301a"],["Nước sạch và vệ sinh","#0f7f99"],["Năng lượng sạch với giá hợp lý","#8f6b00"],["Công việc tốt và tăng trưởng kinh tế","#a21942"],["Công nghiệp, sáng tạo và hạ tầng","#c24a12"],["Giảm bất bình đẳng","#dd1367"],["Đô thị và cộng đồng bền vững","#a86200"],["Tiêu thụ và sản xuất có trách nhiệm","#8a6215"],["Hành động về khí hậu","#3f7e44"],["Tài nguyên và môi trường biển","#0a78b5"],["Tài nguyên và môi trường trên đất liền","#357f1f"],["Hòa bình, công lý và thể chế vững mạnh","#00689d"],["Quan hệ đối tác vì các mục tiêu","#19486a"]];
 const SE=[,"No poverty","Zero hunger","Good health and well-being","Quality education","Gender equality","Clean water and sanitation","Affordable and clean energy","Decent work and economic growth","Industry, innovation and infrastructure","Reduced inequalities","Sustainable cities and communities","Responsible consumption and production","Climate action","Life below water","Life on land","Peace, justice and strong institutions","Partnerships for the goals"];
 const T={
-vi:{h:"Poster dự án sinh viên",intro:"Trưng bày poster dự án của sinh viên học phần Thiết kế dự án, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.",find:"Tìm theo tên dự án hoặc mã lớp",ph:"Ví dụ: A48",close:"Đóng",home:"Về trang đầu",filter:"Lọc theo mục tiêu phát triển bền vững",out:"Thu nhỏ",in:"Phóng to",all:"Tất cả",n:k=>k+" dự án",goal:" thuộc mục tiêu ",none:"Không tìm thấy dự án nào. Thử từ khóa khác hoặc chọn Tất cả.",go:"Xem poster và tóm tắt",cls:"Lớp ",sem:"học kỳ",when:"Thời gian",where:"Địa điểm",map:"Xem bản đồ",follow:"Theo dõi trên Facebook",fb:"Facebook của trung tâm",nav:"Điều hướng dự án",back:"Tất cả poster",next:"Dự án tiếp theo: ",hd:"Đang tải ảnh nét…",zoom:"Phóng to poster",sum:"Tóm tắt",sdg:"Mục tiêu phát triển bền vững",alt:"Poster dự án ",rand:"Xem một poster ngẫu nhiên",again:"Xem ngẫu nhiên dự án khác",sdgL:"Mục tiêu phát triển bền vững",wait:"Poster đang được cập nhật",video:"Video thuyết trình",yt:"Mở video trên YouTube"},
-en:{h:"Student project posters",intro:"An exhibition of student posters from the Project Design course, bringing Vietnamese culture into creative and sustainable solutions.",find:"Search by project name or class code",ph:"Example: A48",close:"Close",home:"Back to start",filter:"Filter by Sustainable Development Goal",out:"Zoom out",in:"Zoom in",all:"All",n:k=>k+(k===1?" project":" projects"),goal:" under the goal ",none:"No projects found. Try another keyword or choose All.",go:"View poster and summary",cls:"Class ",sem:"semester",when:"Date and time",where:"Venue",map:"View map",follow:"Follow on Facebook",fb:"The center on Facebook",nav:"Project navigation",back:"All posters",next:"Next project: ",hd:"Loading full quality…",zoom:"Enlarge poster",sum:"Summary",sdg:"Sustainable Development Goals",alt:"Project poster: ",rand:"Show me a random poster",again:"Another random project",sdgL:"Sustainable Development Goal",wait:"Poster coming soon",video:"Presentation video",yt:"Watch on YouTube"}};
+vi:{center:"Trung tâm Đổi mới sáng tạo, Khởi nghiệp và Thiết kế dự án UEF",mPoster:"Poster",mContact:"Liên hệ",msg:"Nhắn qua Messenger",h:"Poster dự án sinh viên",intro:"Trưng bày poster dự án của sinh viên học phần Thiết kế dự án, đưa văn hóa Việt Nam vào những giải pháp sáng tạo và bền vững.",find:"Tìm theo tên dự án hoặc mã lớp",ph:"Ví dụ: A48",close:"Đóng",home:"Về trang đầu",filter:"Lọc theo mục tiêu phát triển bền vững",out:"Thu nhỏ",in:"Phóng to",all:"Tất cả",n:k=>k+" dự án",goal:" thuộc mục tiêu ",none:"Không tìm thấy dự án nào. Thử từ khóa khác hoặc chọn Tất cả.",go:"Xem poster và tóm tắt",cls:"Lớp ",sem:"học kỳ",when:"Thời gian",where:"Địa điểm",map:"Xem bản đồ",follow:"Theo dõi trên Facebook",nav:"Điều hướng dự án",back:"Tất cả poster",next:"Dự án tiếp theo: ",hd:"Đang tải ảnh nét…",zoom:"Phóng to poster",sum:"Tóm tắt",sdg:"Mục tiêu phát triển bền vững",alt:"Poster dự án ",rand:"Xem một poster ngẫu nhiên",again:"Xem ngẫu nhiên dự án khác",sdgL:"Mục tiêu phát triển bền vững",wait:"Poster đang được cập nhật",video:"Video thuyết trình",yt:"Mở video trên YouTube"},
+en:{center:"UEF Center for Innovation, Entrepreneurship and Project Design",mPoster:"Posters",mContact:"Contact",msg:"Message us on Messenger",h:"Student project posters",intro:"An exhibition of student posters from the Project Design course, bringing Vietnamese culture into creative and sustainable solutions.",find:"Search by project name or class code",ph:"Example: A48",close:"Close",home:"Back to start",filter:"Filter by Sustainable Development Goal",out:"Zoom out",in:"Zoom in",all:"All",n:k=>k+(k===1?" project":" projects"),goal:" under the goal ",none:"No projects found. Try another keyword or choose All.",go:"View poster and summary",cls:"Class ",sem:"semester",when:"Date and time",where:"Venue",map:"View map",follow:"Follow on Facebook",nav:"Project navigation",back:"All posters",next:"Next project: ",hd:"Loading full quality…",zoom:"Enlarge poster",sum:"Summary",sdg:"Sustainable Development Goals",alt:"Project poster: ",rand:"Show me a random poster",again:"Another random project",sdgL:"Sustainable Development Goal",wait:"Poster coming soon",video:"Presentation video",yt:"Watch on YouTube"}};
 const yid=u=>(String(u||"").match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/)||[])[1];
 let L="vi";try{if(localStorage.getItem("lang")==="en")L="en"}catch{}
 let t=T[L];
@@ -165,9 +180,10 @@ $("bar").innerHTML=S.slice(1).map(s=>`<i style="background:${s[1]}"></i>`).join(
 function words(){
   t=T[L];document.documentElement.lang=L;
   for(const e of document.querySelectorAll("[data-t]"))e.textContent=t[e.dataset.t];
-  const c=window.CONFIG[L];$("evSem").textContent=c.hocKy;$("evDay").textContent=c.ngay;$("evTime").textContent=c.gio;$("evPlace").textContent=c.noi;$("evAddr").textContent=c.diaChi;
-  $("ftInfo").textContent=`${c.gio}, ${c.ngay}. ${c.noi}, ${c.diaChi}`;$("evMap").href=window.CONFIG.banDo;$("evFb").href=$("ftFb").href=window.CONFIG.facebook;
-  const g=window.CONFIG.ghiChu?.[L];$("note").hidden=!g;$("note").firstElementChild.textContent=g||"";
+  const C=window.CONFIG,c=C[L];$("evSem").textContent=c.hocKy;$("evNum").textContent=c.so;$("evDow").textContent=c.thu;$("evMonth").textContent=c.thang;$("evDay").textContent=c.ngay;$("evTime").textContent=c.gio;$("evPlace").textContent=c.noi;$("evAddr").textContent=c.diaChi;
+  $("ftInfo").textContent=`${c.gio}, ${c.ngay}. ${c.noi}, ${c.diaChi}.`;$("ftAlt").textContent=T[L==="en"?"vi":"en"].center;$("evMap").href=C.banDo;$("evFb").href=$("ftFb").href=C.facebook;$("ftMsg").href=C.messenger;
+  $("ftTel").textContent=C.dienThoai;$("ftTel").href="tel:"+C.dienThoai.replace(/\D/g,"").replace(/^0/,"+84");$("ftMail").textContent=C.email;$("ftMail").href="mailto:"+C.email;
+  const g=C.ghiChu?.[L];$("note").hidden=!g;$("note").textContent=g||"";
   $("q").placeholder=t.ph;$("logo").setAttribute("aria-label",t.home);$("zo").setAttribute("aria-label",t.out);$("zi").setAttribute("aria-label",t.in);
   for(const x of $("lang").children)x.setAttribute("aria-pressed",x.dataset.l===L);
   $("sdg").innerHTML=[0,...used].map(k=>`<option value="${k}" ${k===pick?"selected":""}>${k?"SDG "+k+": "+goal(k):t.all}</option>`).join("");
@@ -183,6 +199,8 @@ $("sdg").addEventListener("change",e=>{pick=+e.target.value;list()});
 let seen=[];
 function random(){const now=location.hash.slice(1);let c=P.filter(p=>p.anh&&p.id!==now&&!seen.includes(p.id));if(!c.length){seen=[];c=P.filter(p=>p.anh&&p.id!==now)}const p=c[Math.floor(Math.random()*c.length)];seen.push(p.id);location.hash=p.id}
 $("rand").onclick=random;
+$("toContact").onclick=e=>{e.preventDefault();$("contact").scrollIntoView({behavior:"smooth"})};
+$("toPosters").onclick=e=>{e.preventDefault();homeY=0;const go=()=>$("posters").scrollIntoView({behavior:"smooth"});if(location.hash.length>1){location.hash="";setTimeout(go,60)}else go()};
 let homeY=0;
 function route(first){
   const i=P.findIndex(p=>"#"+p.id===location.hash.toLowerCase()),p=P[i]&&tr(P[i]),d=$("detail");
