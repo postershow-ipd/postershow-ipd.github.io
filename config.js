@@ -4,7 +4,6 @@ window.CONFIG = {
   en: { so: "08", thu: "Friday", thang: "January 2027", hocKy: "Semester 1B, 2026–2027", ngay: "Friday, 8 January 2027", gio: "From 2:00 PM", noi: "15th-floor lobby, Campus A", diaChi: "141–145 Điện Biên Phủ, Gia Định Ward, Ho Chi Minh City" },
   banDo: "https://maps.app.goo.gl/nSBwRCq5L2hDmsqCA",
   facebook: "https://www.facebook.com/ttpd.uef",
-  messenger: "https://m.me/ttpd.uef",
   dienThoai: "028 5422 6666",
   email: "pdec@uef.edu.vn",
   // Dòng ghi chú về poster đang hiển thị. Để "" khi đã thay bằng poster học kỳ 1B.
