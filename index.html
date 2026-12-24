@@ -144,9 +144,12 @@ footer{background:var(--teal);color:#fff}
 .ft h3{font-size:16px;font-weight:600;color:#a9e2d4;margin-bottom:10px}
 .ft .alt{margin-top:10px;color:#d8efe8}
 .ft ul{list-style:none;padding:0}
-.ft li a,.ft .map{min-height:44px;display:inline-flex;align-items:center;font-weight:600;overflow-wrap:anywhere;text-underline-offset:4px}
-.ft li a:hover,.ft .map:hover{color:#a9e2d4}
-.ft .day{font-weight:600;font-size:18px}
+.ft ul{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;min-height:44px;line-height:1.45;text-decoration:none;overflow-wrap:anywhere}
+a.row{font-weight:600}
+.row svg{width:44px;height:44px;padding:11px;border-radius:12px;background:#ffffff1f;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:background .2s,color .2s}
+a.row:hover svg{background:#fff;color:var(--teal)}
+a.row:hover span{text-decoration:underline;text-underline-offset:4px}
 .end{border-top:1px solid #ffffff38}.end p{padding-block:18px;font-size:15px;color:#d8efe8}
 footer :focus-visible{outline-color:#ffd54a}
 @media(max-width:900px){.ft{grid-template-columns:1fr 1fr}.ft>:first-child{grid-column:1/-1}}
@@ -162,8 +165,16 @@ dialog::backdrop{background:#062f2f}
 <div class="bar" id="bar"></div>
 <footer id="contact"><div class="in ft">
   <div><h2 data-t="center">Trung tâm Đổi mới sáng tạo, Khởi nghiệp và Thiết kế dự án UEF</h2><p class="alt" id="ftAlt"></p></div>
-  <div><h3 data-t="mContact">Liên hệ</h3><ul><li><a id="ftTel"></a></li><li><a id="ftMail"></a></li><li><a id="ftFb" target="_blank" rel="noopener">Facebook</a></li></ul></div>
-  <div><h3 data-t="mEvent">Sự kiện</h3><p class="day" id="ftDay"></p><p id="ftPlace"></p><p id="ftAddr"></p><a class="map" id="ftMap" target="_blank" rel="noopener" data-t="map">Xem bản đồ</a></div>
+  <div><h3 data-t="mContact">Liên hệ</h3><ul>
+    <li><a class="row" id="ftTel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5 9.6 4l1.3 4-2 1.6a12 12 0 0 0 5.5 5.5l1.6-2 4 1.3.5 2.6c0 1.9-1.4 3.5-3.2 3.5C10 20.500 3.500 14 3.500 6.700 3.500 4.900 5.100 3.500 7 3.500Z"/></svg><span></span></a></li>
+    <li><a class="row" id="ftMail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="m4 7.500 8 6 8-6"/></svg><span></span></a></li>
+    <li><a class="row" id="ftFb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h2.800l.5-3.200H14V8c0-1 .5-1.800 1.900-1.800h1.500V3.400A15 15 0 0 0 15 3.200c-2.700 0-4.300 1.600-4.300 4.400v2.200H8V13h2.700v8Z" fill="currentColor" stroke="none"/></svg><span>Facebook</span></a></li>
+  </ul></div>
+  <div><h3 data-t="mEvent">Sự kiện</h3><ul>
+    <li><p class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 2.800v4M16 2.800v4"/></svg><span id="ftDay"></span></p></li>
+    <li><p class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500s7-6.300 7-11.700a7 7 0 0 0-14 0c0 5.400 7 11.700 7 11.700Z"/><circle cx="12" cy="9.800" r="2.600"/></svg><span><b id="ftPlace"></b><br><span id="ftAddr"></span></span></p></li>
+    <li><a class="row" id="ftMap" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 6.500 6-2.500 6 2.500 6-2.500v13.500l-6 2.500-6-2.500-6 2.500ZM9 4v13.500M15 6.500V20"/></svg><span data-t="map">Xem bản đồ</span></a></li>
+  </ul></div>
 </div><div class="end"><p class="in">InnoCulture, 24th Project Design Poster Show</p></div></footer>
 
 <dialog id="zoom" aria-label="Poster phóng to"><p class="zmsg" id="zmsg" role="status" data-t="hd" hidden>Đang tải ảnh nét…</p><div class="tools"><button id="zo" aria-label="Thu nhỏ">−</button><button id="zi" aria-label="Phóng to">+</button><button id="zx" data-t="close">Đóng</button></div><div class="pan" id="pan" tabindex="0"><img id="zimg" alt=""></div></dialog>
@@ -194,7 +205,7 @@ function words(){
   for(const e of document.querySelectorAll("[data-t]"))e.textContent=t[e.dataset.t];
   const C=window.CONFIG,c=C[L];$("evSem").textContent=c.hocKy;$("evNum").textContent=c.so;$("evDow").textContent=c.thu;$("evMonth").textContent=c.thang;$("evDay").textContent=c.ngay;$("evTime").textContent=c.gio;$("evPlace").textContent=c.noi;$("evAddr").textContent=c.diaChi;
   $("ftDay").textContent=`${c.gio}, ${c.ngay}`;$("ftPlace").textContent=c.noi;$("ftAddr").textContent=c.diaChi;$("ftMap").href=C.banDo;$("ftAlt").textContent=T[L==="en"?"vi":"en"].center;$("evMap").href=C.banDo;$("evFb").href=$("ftFb").href=C.facebook;
-  $("ftTel").textContent=C.dienThoai;$("ftTel").href="tel:"+C.dienThoai.replace(/\D/g,"").replace(/^0/,"+84");$("ftMail").textContent=C.email;$("ftMail").href="mailto:"+C.email;
+  $("ftTel").lastElementChild.textContent=C.dienThoai;$("ftTel").href="tel:"+C.dienThoai.replace(/\D/g,"").replace(/^0/,"+84");$("ftMail").lastElementChild.textContent=C.email;$("ftMail").href="mailto:"+C.email;
   const g=C.ghiChu?.[L];$("note").hidden=!g;$("note").textContent=g||"";
   $("q").placeholder=t.ph;$("logo").setAttribute("aria-label",t.home);$("zo").setAttribute("aria-label",t.out);$("zi").setAttribute("aria-label",t.in);
   for(const x of $("lang").children)x.setAttribute("aria-pressed",x.dataset.l===L);
